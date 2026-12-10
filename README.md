@@ -43,5 +43,6 @@ This repository was split out of getbale/bale-for-silo on 2026-12-09 with its fu
 
 ## Licence
 
-GNU Affero General Public License v3.0, as Bale (`LICENSE`). The fonts in `fonts/` are under the SIL Open Font
+GNU Affero General Public License v3.0, as Bale (`LICENSE`). Contributions are also licensed so the project can
+later move to a more permissive licence (never a more restrictive one); see `CONTRIBUTING.md`. The fonts in `fonts/` are under the SIL Open Font
 License 1.1 (their licence files sit next to them); the icons in `icons/lucide` are under the ISC licence noted there.
