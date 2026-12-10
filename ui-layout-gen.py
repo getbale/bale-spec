@@ -230,7 +230,7 @@ def infobox():
 
 IB=infobox()
 S=1920/W
-FONTS=Path(__file__).resolve().parents[2]/'src'/'Bale.Xbox'/'Assets'/'Fonts'
+FONTS=Path(__file__).resolve().with_name('fonts')  # Inter and Plus Jakarta Sans (OFL 1.1), bundled for reproducible renders
 # Card badges, ui-spec §2.3 rule 5 (web preset Classic at the 185-unit reference poster, × card width ÷ 185).
 # Plus Jakarta Sans metrics (font units; Bale.Core CardOverlayMetrics, checked against the font by a test):
 JAKARTA_UPM, JAKARTA_ASC, JAKARTA_DESC, JAKARTA_CAP = 1000, 1038, 222, 745

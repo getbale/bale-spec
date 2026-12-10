@@ -1,6 +1,7 @@
 # UI spec workflow
 
-This folder holds the UI specification and its tools. It is written to be platform-neutral: Part A of the spec
+This repository (getbale/bale-spec) holds the UI specification and its tools. Bale includes it as a Git submodule at
+`docs/ui`, so the paths below are written as seen from Bale's root; in this repository alone, drop the `docs/ui/` prefix. It is written to be platform-neutral: Part A of the spec
 (platform inputs, tokens, formulas) can serve any app or surface; Part B is one app's surface (Bale's TV pages).
 
 ## Files
