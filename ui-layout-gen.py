@@ -374,8 +374,8 @@ def art_shadow():
             f"0 0 {t['contact_blur']}px rgba({rgb},{c['contact_alpha']});")
 # Rating boxes (ui-pages B.1 "Ratings on the metadata line", owner 12-08): the source's two colours, contrast outline.
 DEFAULT_RATINGS = [("imdb", "7.6", None), ("tmdb", "7.4", None)]
-RATING_SAMPLES = {"imdb": "4.4", "tmdb": "4.4", "letterboxd": "4.4", "rt_critic": "44%", "rt_audience": "44%",
-                  "trakt": "44%", "metacritic": "44"}
+RATING_SAMPLES = {"imdb": "4.4", "tmdb": "4.4", "letterboxd": "4.4", "rt_critic": "100%", "rt_audience": "100%",
+                  "trakt": "100%", "metacritic": "100"}
 def rating_box(source, score, name=None):
     b, c = TOK["rating_box"], COLORS["rating"].get(source, COLORS["rating"]["other"])
     if source not in COLORS["rating"]: name = name or source.upper()

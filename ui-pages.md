@@ -63,10 +63,14 @@ the source's contrast colour), the score in bold Inter, no star and no source na
 then TMDB). Sources Bale has no colours for use `other` and show the server's plain-text source name before the score
 inside the box; so do two shown sources that share colours (Rotten Tomatoes critic and audience). No third-party
 logos. Scores keep the server's scale (7.6, 95%), but a perfect "10.0" reads "10".
-Each source's box has one width, the score centred in it (owner 12-11): room for the widest usual score in that font
-plus the side padding: "4.4" for IMDb, TMDB and Letterboxd, "44%" for Rotten Tomatoes and Trakt, "44" for Metacritic
-(4 is Inter's widest figure). A longer score (100%) stretches its box, a shorter one ("9%", never "09%") doesn't
-shrink it; a box showing a source name fits its text. The list is always the server's: the title's `ratings` (IMDb, TMDB and the sources its administrator turned
+Each source's box has one width, the score centred in it (owner 12-11): room for its longest score in that font
+plus the side padding: "4.4" for IMDb, TMDB and Letterboxd (4 is Inter's widest figure), "100%" for Rotten Tomatoes
+and Trakt, "100" for Metacritic. Shorter scores keep that width and gain no zeros ("9%", never "09%"); a longer one
+stretches its box; a box showing a source name fits its text. When both Rotten Tomatoes scores show, their names are
+"RT" (critics) and "RTA" (audience) whatever the server calls them (owner 12-11). A line too long for its width keeps
+at least one of each attribute (year, length, rating, genre, score) where possible: first the second score is left
+out whole, with its dot (a score is never cut off or shown as "…"), then the genres after the first; only then does
+the text before the score end in "…" (owner 12-11). The list is always the server's: the title's `ratings` (IMDb, TMDB and the sources its administrator turned
 on), never one Bale picks (owner 12-08). Every hero (Home, library landings, Detail, episodes) shows the `ratings` of the
 title's detail once it has loaded; the raw IMDb/TMDB scores of a list row stand in only until then, and only on a server
 that sends no `ratings` at all. Box text is bold caption size (5u), a dot separator before each box, the outline inside the
