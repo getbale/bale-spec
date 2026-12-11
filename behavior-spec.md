@@ -229,14 +229,16 @@ Layout: `ui-spec.md` B.2 item 6.
   failed month shows the error state in the grid's place (ST-2) and keeps the strip usable.
 - **PM-Cal-6 Picker** (opens on Select on the month button; ST/overlay rules of §8 apply).
   - Opens on the days level of the selected day's month, focus on the selected day.
-  - Directions move between cells; Up from the first row reaches the title, Down from the last row the Today
-    button. Moving past a grid's left or right end, or the shoulder buttons where the platform has them, pages: a
+  - Directions move between cells; Up from the first row reaches the title: the button on that half of the
+    grid when there are two (the middle column takes the first), nothing on the years level. Left and Right move
+    between the title's buttons and do not page there. Down from the last row reaches the Today button. Moving past a grid's left or right end, or the shoulder buttons where the platform has them, pages: a
     month on the days level, a year on the
     months level, a decade on the years level (bounded by 1900–2100). Focus keeps its column when it pages.
-  - Select on the title zooms out (days → months → years); Select on a month or year zooms back in to it.
+  - Select on the title's month opens the months level, on its year the years level. Select on a month or a year
+    returns straight to the days level with it (owner 12-11).
   - Select on a day selects it (empty or not); the picker closes and focus returns to the strip.
   - Today selects today and closes, from any level.
-  - B steps back one level (years → months → days); on the days level it closes the picker without a change and
+  - B returns to the level this one was opened from; on the days level it closes the picker without a change and
     focus returns to the month button.
 - **PM-Cal-7 Filter** menu (B.3 item 3): Select on a choice reloads the loaded months for it and keeps the
   selected day.

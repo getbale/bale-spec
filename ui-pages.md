@@ -198,18 +198,22 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      {date} = CLDR `MMMMEEEEd` (or `MMMMEd` with the weekday widened to `EEEE`), e.g. "Saturday, December 5".
    - **Picker** (opens from the month button): a menu panel (panel surface, corner 8u, 40 % menu scrim, the
      floating-surface shadow), its left edge on the content's left edge, its top one S under the month button
-     (over the strip). Width = 7 cells + 6 gaps + 2 S of padding (Xbox 292); height follows its content (it's a popup, owner
-     12-05).
-     - Title: a pill with the pill fill at rest and a white label (it is pressable), centred: CLDR `yMMMM` on the
-       days level ("December 2026"; worst case Latvian "2026. gada septembris" 127 epx), the year on the months level,
-       the decade range ("2020 – 2029") on the years level.
+     (over the strip). Width = 7 cells + 6 gaps + 2 S of padding (Xbox 292). The same height on every level and in every
+     month, so the title and Today never move (owner 12-11).
+     - Title, centred, on the days level: two pills one S apart, the month (CLDR `LLLL`) and the year, in the order
+       the language's `yMMMM` puts them (year first in hu, ja, ko, lt, lv, zh). Pill fill at rest, white label (they
+       are pressable). Months level: the year's pill alone. Years level: the decade range ("2020 – 2029") as plain
+       text, weight 600, in a line as tall as the pills; it takes no focus. (owner 12-11)
      - Days level: a weekday row (CLDR stand-alone short `cccccc`, caption size, secondary text), Monday first (ISO, as
-       the official apps' weeks), then only the weeks the month needs (4–6 rows). Cells 36 × 28 epx (Xbox; 18u ×
+       the official apps' weeks), then always six weeks. Cells 36 × 28 epx (Xbox; 18u ×
        tab height), 2u gaps, plain numbers (no 日/일 suffix). Days outside the month dimmed to 35 %; release days of
        the shown month only in accent text. Today has the selected pill; focus is the ring. No mark for the
        selected day (one mark per meaning, owner 12-05).
      - Months level: 3 × 4 grid, CLDR `LLL` (worst case Vietnamese "Tháng 10" 51 epx). Years level: 3 × 4 grid, the
-       decade with its two neighbouring years dimmed. On these two levels the month or year you came from has a faint
+       decade with its two neighbouring years dimmed. Both: cells as high as the tab height (focus is the pill
+       shape), an S between columns, the row gap g that makes the four rows as tall as the days level's weekdays and
+       weeks: g = (6 × 2u + caption line + 2 × tab height − S) / 4 (Xbox 22), with g / 2 more above the first row and
+       below the last. On these two levels the month or year you came from has a faint
        band (white 7 %); no current-month or current-year mark.
      - Today: a full-width pill under the grid, pill fill with a white label (upstream `calendar_today`), one S
        under the last row.

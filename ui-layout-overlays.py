@@ -1,15 +1,15 @@
 # /// script
 # dependencies = ["babel"]
 # ///
-from calendar import Calendar
-from datetime import date
+from datetime import date, timedelta
 
 from babel import Locale
-from babel.dates import format_date, format_skeleton
+from babel.dates import format_date
 
 from importlib import import_module
 from pathlib import Path
 import json
+import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -152,8 +152,12 @@ def calendar_picker(level, shown, focus, *, locale=Locale("en")):
                 f"{look}{origin_fill}{ink}font-weight:600'>{C.E(label)}</div>")
 
     if level == "days":
-        heading = format_skeleton("yMMMM", shown, locale=locale)
-        weeks = Calendar().monthdatescalendar(shown.year, shown.month)
+        titles = [format_date(shown, "LLLL", locale=locale), format_date(shown, "y", locale=locale)]
+        if re.sub(r"'[^']*'", "", str(locale.datetime_skeletons["yMMMM"])).lstrip().startswith("y"):
+            titles.reverse()
+        first = shown.replace(day=1)
+        first -= timedelta(first.weekday())
+        weeks = [[first + timedelta(7 * week + day) for day in range(7)] for week in range(6)]
         weekdays = "".join(f"<div>{C.E(format_date(day, 'cccccc', locale=locale))}</div>" for day in weeks[0])
         columns = f"repeat(7,{C.TOK['calendar_picker_cell_width']}px)"
         body = (f"<div class=cap style='display:grid;grid-template-columns:{columns};gap:{day_gap}px;"
@@ -163,28 +167,36 @@ def calendar_picker(level, shown, focus, *, locale=Locale("en")):
                  today=day == PAGES.CALENDAR_TODAY, release=day.month == shown.month and day in PAGES.CALENDAR_RELEASE_DAYS)
             for week in weeks for day in week
         )
-        gap = day_gap
+        gap, inset = f"{day_gap}px", 0
     else:
         body = ""
         columns = "repeat(3, 1fr)"
-        gap = C.G_S
+        # As tall as the days level, so the title and Today never move.
+        row_gap = (6 * day_gap + C.TXT["cap"][1] + 2 * C.TAB_H - C.G_S) / 4
+        gap, inset = f"{row_gap}px {C.G_S}px", row_gap / 2
         if level == "months":
-            heading = format_date(shown, "y", locale=locale)
+            titles = [format_date(shown, "y", locale=locale)]
             cells = "".join(cell(format_date(shown.replace(month=month, day=1), "LLL", locale=locale), month,
                                  origin=month == shown.month) for month in range(1, 13))
         else:
             decade = shown.year // 10 * 10
-            heading = f"{decade} – {decade + 9}"
+            titles = []
+            decade_title = f"{decade} – {decade + 9}"
             cells = "".join(cell(str(year), year, dim=not decade <= year <= decade + 9, origin=year == shown.year)
                             for year in range(decade - 1, decade + 11))
 
-    grid = (f"<div style='display:grid;grid-template-columns:{columns};gap:{gap}px;margin-top:{C.G_S}px'>"
-            f"{cells}</div>")
+    grid = (f"<div style='display:grid;grid-template-columns:{columns};gap:{gap};"
+            f"margin:{C.G_S + inset}px 0 {inset}px'>{cells}</div>")
+    if titles:
+        head = "".join(pill(title, "0") for title in titles)
+    else:
+        head = (f"<div class=t style='height:{C.TAB_H}px;line-height:{C.TAB_H}px;font-weight:600'>"
+                f"{C.E(decade_title)}</div>")
     return (f"<div class=a style='inset:0;background:{C.fill('scrim.menu')}'></div>"
             f"<div class=a dir='{direction}' style='inset-inline-start:{C.L}px;top:{y}px;width:{layout['picker_width']}px;"
             f"padding:{C.G_S}px;background:{C.color('surface.panel')};border-radius:{C.TOK['radius']['panel']}px;"
             f"box-shadow:{FLOATING_SHADOW}'>"
-            f"<div style='display:flex;justify-content:center'>{pill(heading, '0')}</div>"
+            f"<div style='display:flex;justify-content:center;gap:{C.G_S}px'>{head}</div>"
             f"{body}{grid}{pill('Today', f'{C.G_S}px 0 0')}</div>")
 
 
