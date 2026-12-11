@@ -212,7 +212,7 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      - Months level: 3 × 4 grid, CLDR `LLL` (worst case Vietnamese "Tháng 10" 51 epx). Years level: 3 × 4 grid, the
        decade with its two neighbouring years dimmed. Both: cells as high as the tab height (focus is the pill
        shape), an S between columns, the row gap g that makes the four rows as tall as the days level's weekdays and
-       weeks: g = (6 × 2u + caption line + 2 × tab height − S) / 4 (Xbox 22), with g / 2 more above the first row and
+       weeks: g = (6 × 2u + caption line + 2 × tab height) / 4 (Xbox 22), with g / 2 more above the first row and
        below the last. On these two levels the month or year you came from has a faint
        band (white 7 %); no current-month or current-year mark.
      - Today: a full-width pill under the grid, pill fill with a white label (upstream `calendar_today`), one S

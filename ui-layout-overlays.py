@@ -172,7 +172,7 @@ def calendar_picker(level, shown, focus, *, locale=Locale("en")):
         body = ""
         columns = "repeat(3, 1fr)"
         # As tall as the days level, so the title and Today never move.
-        row_gap = (6 * day_gap + C.TXT["cap"][1] + 2 * C.TAB_H - C.G_S) / 4
+        row_gap = (6 * day_gap + C.TXT["cap"][1] + 2 * C.TAB_H) / 4
         gap, inset = f"{row_gap}px {C.G_S}px", row_gap / 2
         if level == "months":
             titles = [format_date(shown, "y", locale=locale)]
