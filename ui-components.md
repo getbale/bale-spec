@@ -185,6 +185,16 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
 | E77B Contact | Search and Detail person placeholder | `user` |
 | (none) | back bar's Back button (B.4 Back bar) | `undo-2` |
 
+- **Profile menu** (owner 12-10; render x-signin-menu): the menu panel (§B.3 item 3: 128u wide, panel surface, corners,
+  floating shadow) without scrim, right edge on the content edge, top one S gap under the top bar. Header: 14u
+  avatar, the profile's name (body, semibold) over the **server's name** (caption; not its address). Rows as
+  one-line menu rows (20u, pill focus, no divider) with a leading 7u Lucide icon: History `history`, Requests
+  `inbox`, Settings `settings`, Switch profile `users` or Add profile `user-plus`, Change account `arrow-left-right`,
+  Sign out `log-out` (Destructive colours). Which rows show, and focus, are unchanged.
+- **Sign-out dialog** (owner 12-10; render x-signin-signout): one dialog everywhere (profile menu, Settings, Who's
+  watching, Accounts), the Accounts page's: "Sign out of {user}?", "This account and its settings will be removed
+  from this Xbox." or, for a server's only account, "… from this Xbox, along with its server."; Cancel (focused) and
+  Sign out (destructive). Signing out of a server's only account removes the server, as Apple TV.
 - **Top-bar menu** (tvOS dropdowns): no scrim, 120 ms fade and scale both ways,
   mono spaced uppercase header, leading icons; library menus show the library column and the section flyout at once
   (flyout follows after 150 ms rest, Right enters it); For You order Watchlist, Favorites, Recommendations; Up at

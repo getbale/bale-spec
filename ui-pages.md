@@ -328,3 +328,35 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
        order keep reaching the profile. A failed save keeps the page open with an error notice.
      Focus enters on the first row. Directions, Select and Back only (no bumpers or triggers). Library page
      layouts (scope library) use the same page later.
+9. **Sign-in pages** (owner 12-10; renders x-signin-signin, -password, -server; generator `ui-layout-signin.py`).
+   Wordmark in its Back bar place followed by "a client for Silo" (body, quaternary) one top-bar-tab gap after it; the Back
+   button only when Back leads somewhere inside the app. Accent gradient background (§2.2). Two parts, both
+   centred vertically between the top bar and the safe bottom:
+   - **Left column** on the content edge, at most four poster slots wide (Xbox 418; text wraps balanced): page
+     title; one secondary line; controls. A field is a button-height pill, rest fill with a quaternary Lucide icon
+     and placeholder; focused: white fill, focus ring, #6B6F77 placeholder, #111 text. Fields S apart; the first
+     field and the button row sit L below what precedes them; buttons M apart. A button that can't act yet is at
+     40 % opacity. An error shows in the Destructive colour, body size, S under the fields.
+   - **Card** over the last three poster slots (Xbox 309.5 × 348, all three pages the same box, so nothing moves
+     between them): panel surface, panel corners, no border or shadow.
+   Pages:
+   - **Sign in** (code): title "Sign in to {server}"; "Scan the code with your phone, or go to {host}/activate and
+     enter it."; a quaternary line "Have Silo on your phone? Open it on the same Wi‑Fi to sign in this Xbox."; buttons
+     "Sign in with a password" (focused first) and "Change server". The card: QR code (156 in a white box, 14
+     padding, 12 corner), the code (page-title size, bold, 3 epx tracking), {host}/activate (tertiary), and the
+     status line (inline Bale mark + quaternary text). A code problem replaces the QR with its icon and adds
+     "Show a new code" as the first button.
+   - **Password**: the same title; "Enter your username and password, or scan the code with your phone."; Username
+     (focused first), Password with a round show/hide button; "Sign in", "Change server". **The card stays the
+     live code**: both ways work at once and either one signs in, so there is no "Use your phone instead" button.
+     A server without code sign-in has no card and says "This server only supports password sign-in." When
+     the server names a sign-in provider, a quaternary line under the fields says "If you sign in with {provider},
+     use the code." Back returns to the code page.
+   - **Server address**: "Connect to your server"; "Type the address you use for Silo. Bale tries a secure connection
+     first."; the address field; "Connect", "Advanced" (opens the scheme pills and port field under the row, as
+     before); then FOUND NEARBY (group header) with one Settings-style row per server found (name; address ›).
+     The card: Lucide `smartphone`, "Easier with a phone" (heading), its one tertiary sentence.
+   - **Notices** (signed out, session expired): one body line above the title, secondary, with an `info` icon.
+     An unencrypted server shows "Not encrypted" (Destructive) after its address in that place; a secure one says
+     nothing (the old server card and SECURE badge are gone).
+   Still in the v1 look, to be designed next: Who's watching, profile editor, Change account.

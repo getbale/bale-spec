@@ -152,6 +152,12 @@ generator outputs (not in Git). Newest decisions are added under their area.
   Chosen: keep the server accent as is and add a per-profile override in Settings (owner: "the easiest way
   forward"). Xbox colour filters cover colour blindness; a games-style colour-blind preset was not needed.
 
+- **Sign-in pages, profile menu, sign-out, accent gradient** (owner 12-10): first v2 design of the sign-in pages,
+  approved from renders. The password page's "Use your phone" help panel became the live code. Accent gradient:
+  asked for pages without a backdrop; compared on Settings and Watch History with blue, red and amber accents;
+  chosen for the mostly empty pages only, because posters bring their own colour. Signing out of a server's only
+  account forgets the server: Apple TV does (one warning, two buttons); Android TV keeps it behind a separate
+  "Sign out and remove", which was Bale's three-button dialog.
 - **Season tabs** (owner 12-06): the "8 episodes" caption after the tabs existed only in the generator (never in
   the app or the spec) and scrolled out of sight on long series. Compared: a counter pinned to the row's right end
   ("10 episodes" / "2 / 10"), the count in the focused episode's caption, a position bar under the rail, and the
@@ -268,19 +274,19 @@ Add each concern as the owner raises it. Once decided, put the rule in the spec 
 | # | Date | Screen | Concern | Decision | Moved to |
 |---|---|---|---|---|---|
 | 1 | 12-01 | All | Small text: tvOS sizes vs Microsoft's minimum (D10) | tvOS sizes | §2 |
-| 2 | 12-01 | Home vs Detail | Title case differs between screens (upstream inconsistency) | open | |
-| 3 | 12-01 | Settings | "Ghost" focus marker left on General when moving to a profile | open: check tvOS | |
+| 2 | 12-01 | Home vs Detail | Title case differs between screens (upstream inconsistency) | Fixed by the shared title block; console-checked 12-10 | B.1 |
+| 3 | 12-01 | Settings | "Ghost" focus marker left on General when moving to a profile | Superseded by Settings v2 (selected category = 20 % pill); console-checked 12-10 | B.2 |
 | 4 | 12-01 | Top-bar library menu | Section column's top edge sits lower than the library column's | Match tvOS for now (owner 12-01): tvOS aligns the first section row with the focused library row (`TVCascadeSelector.swift:156-213`), not the panel tops; may revisit (same padding and header size in both panels) | §B.4 Top-bar menu |
-| 5 | 12-01 | Sign Out dialog | Third button truncated "Sign Out & Remove Se…" at tvOS's 130 epx buttons (the three-button form looks Android-TV-derived; check tvOS) | open | |
-| 6 | 12-01 | Sign-in (password) | Right-hand "Use your phone" panel is a tall mostly empty box | open: compare tvOS | |
+| 5 | 12-01 | Sign Out dialog | Third button truncated "Sign Out & Remove Se…" at tvOS's 130 epx buttons (the three-button form looks Android-TV-derived; check tvOS) | Owner 12-10: two buttons, as Apple TV | B.4 |
+| 6 | 12-01 | Sign-in (password) | Right-hand "Use your phone" panel is a tall mostly empty box | Owner 12-10: the panel is the live sign-in code | B.2 item 9 |
 | 7 | 12-01 | Profile picker via Switch Profile | Back quits the app; tvOS reopens the previous profile on the page it was on | Fixed ad0065e8, console-checked 0.2.880 (Settings card, profile menu) | behavior-spec |
 | 8 | 12-01 | All rails (Calendar first) | Safe zone is a boundary for critical info; rails should rest on a fixed, symmetric slot grid and scroll in whole slots. Measured 0.2.880 Calendar (130 epx cards, 20 gap): start = cards 48..928 epx (6th 16 epx past the right line); focus on card 6 jumps to the end; end = 12..892 (first 36 epx past the left line, last 68 from the edge). 6 cards = 880 epx > 864 epx between the 48 lines (tvOS fits at its 40 inset) | Done c624644c, console-checked 0.2.881; replaced by the v2 tokens | §1, §2 |
 | 9 | 12-01 | Detail (owner reference screenshots, demo title) | Top area is an empty void: no wordmark, top bar or avatar | Owner 12-02: no bar; superseded by the v2 hero (B.1) | B.1 |
 | 10 | 12-01 | Landing marquee vs Detail hero | Title block looks different per page | Superseded by the shared v2 info box (B.1) | B.1 |
-| 11 | 12-01 | Detail rails | Rails start on the 48 line and end off-grid; series episode Detail shows a tall empty gap | v2 rows (B.1, §2.3); check the episode gap on the console | |
+| 11 | 12-01 | Detail rails | Rails start on the 48 line and end off-grid; series episode Detail shows a tall empty gap | v2 rows (B.1, §2.3); gap gone, console-checked 12-10 | |
 | 12 | 12-02 | Search | When the results are scrolled, the People header and photo draw over the top bar (console 0.2.885) | Fixed by the grid mask's header stop (B.2, 12-04) | B.2 |
-| 13 | 12-02 | History | "YOUR LIBRARY / Watch History" header sits lower than other pushed-page titles | G1 header (B.2, 12-04); check History on the console | |
-| 14 | 12-02 | Detail cast rail (movie) | At rest the cast rail's role line falls below the bottom safe line | open: check on v2 | |
+| 13 | 12-02 | History | "YOUR LIBRARY / Watch History" header sits lower than other pushed-page titles | G1 header (B.2, 12-04); console-checked 12-10 (its background was pure black instead of the page background; being fixed) | |
+| 14 | 12-02 | Detail cast rail (movie) | At rest the cast rail's role line falls below the bottom safe line | Fixed by the v2 rows; console-checked 12-10 | §2.3 |
 | 15 | 12-02 | Parity process | D8 copied a tvOS removal that upstream made only as a side fix for touch-remote stray Up (silo-apple 89c015ca) | Rule: read the upstream commit before copying a removal (ui-spec §0) | §0 |
 | 16 | 12-02 | Home and library cards | No way to read a title's full details without opening its page | Owner 12-02: "Details" entry in the card menu opening the synopsis reader. A Y shortcut is a possible later step | B.3 |
 | 17 | 12-07 | Library Collections (console 0.2.988) | No page header, tvOS's six larger posters, and the first card's focus ring cut off at the left edge | Owner 12-07 chose option A of renders x-collections-a/b: grid-page rules with the header "<library> · N collections" | B.2 |
