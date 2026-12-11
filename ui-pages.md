@@ -30,6 +30,8 @@ Buttons and pills with an icon: the icon box is the body text size (6u, 12 epx).
 optical centre sit on the button's centre line. Labels stay in mixed case; the optical centre is halfway
 between the middle of the capitals and the middle of the lowercase, (cap height + x-height) / 4 above the baseline,
 with both heights read from the font (§2.2 Font), never a hand-tuned margin.
+Two numbers (ui-tokens.yaml `derived.label`): the true centre, the middle of the line box, (ascent − descent) / 2
+above the baseline; and the optical correction (`box_lift`), how far a label is raised so its optical centre sits there.
 
 Resume progress: the Resume/Play button keeps the standard 20u height
 like every other button. Its watched share is shown as a tint inside the button: from the left edge to

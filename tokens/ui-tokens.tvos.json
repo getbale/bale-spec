@@ -235,7 +235,8 @@
     "label": {
       "box_lift": 1.08984375,
       "margin_bottom": 2,
-      "optical_centre_above_baseline": 7.640625
+      "optical_centre_above_baseline": 7.640625,
+      "true_centre_above_baseline": 8.73046875
     },
     "pill_radius": 28,
     "poster_ring_radius": 20,

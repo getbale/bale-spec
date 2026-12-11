@@ -190,7 +190,8 @@ derived:
   poster_ring_radius: "radius.poster + focus.offset"
   label:
     optical_centre_above_baseline: "(inter.cap_height + inter.x_height) / (4 * inter.units_per_em) * text.body.size"
-    box_lift: "(inter.ascent - inter.descent) / (2 * inter.units_per_em) * text.body.size - label.optical_centre_above_baseline"
+    true_centre_above_baseline: "(inter.ascent - inter.descent) / (2 * inter.units_per_em) * text.body.size" # The line box's middle.
+    box_lift: "label.true_centre_above_baseline - label.optical_centre_above_baseline"
     margin_bottom: "snap(2 * label.box_lift)"
   fade:
     row: {start: ["safe_left", 0], end: ["safe_right", "W"]}

@@ -42,6 +42,7 @@ TOK, D, P, COLORS, ACCENT = (SPEC[key] for key in ("tokens", "derived", "pages",
 W,H = SPEC["platform"]["canvas"]
 STEP = SPEC["platform"]["step"]
 u = SPEC["unit"]
+LABEL_LIFT = D["label"]["margin_bottom"] / 2  # What every button label is raised by.
 MODE = sys.argv[2] if len(sys.argv) > 2 else "peek"
 PEEK = MODE in ("peek", "cut", "safe")
 
@@ -315,8 +316,8 @@ def topbar(o, sel, focus=TOPBAR_FOCUS, library_tabs=("Movies", "Series")):
             end_padding = TOK["top_bar_label_end_padding"]
             layout = (f"gap:{label_gap}px;padding:0 {end_padding}px 0 {inset}px;"
                       f"box-shadow:inset 0 0 0 {TOK['top_bar_cursor']}px {tb['cursor']};")
-            underline = mark(0, (BAR_H - baseline - mark_height) / 2 + ascent) if current else ""
-            content = f"{icon}<span style='position:relative;white-space:nowrap'>{E(label)}{underline}</span>"
+            underline = mark(0, (BAR_H - baseline - mark_height) / 2 + ascent + LABEL_LIFT) if current else ""
+            content = f"{icon}<span style='position:relative;top:{-LABEL_LIFT}px;white-space:nowrap'>{E(label)}{underline}</span>"
         else:
             layout = f"width:{BAR_H}px;justify-content:center;"
             # Reserve the 4–20 span on the 24-unit grid and centre the mark below the Lucide ink.
@@ -355,7 +356,7 @@ def backbar(o, focus=False):
     if focus:
         layout = (f"gap:{TOK['top_bar_label_gap']}px;padding:0 {TOK['top_bar_label_end_padding']}px 0 {inset}px;"
                   f"box-shadow:inset 0 0 0 {TOK['top_bar_cursor']}px {tb['cursor']};")
-        content = f"{icon}<span style='white-space:nowrap'>Back</span>"
+        content = f"{icon}<span style='position:relative;top:{-LABEL_LIFT}px;white-space:nowrap'>Back</span>"
     else:
         layout = f"width:{BAR_H}px;justify-content:center;"
         content = icon

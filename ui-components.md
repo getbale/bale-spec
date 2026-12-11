@@ -132,7 +132,8 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
   screen, so its outer edges stay symmetric. Order: Search, Home, the library-type tabs, For You, Calendar (B.7).
   - Each tab is a circle of tab height (Xbox 28) of #2A2C31 holding its Lucide icon (B.4 Icons) at 8u (16 epx),
     centred; S gap between tabs. Only the focused tab expands into a labelled pill: icon 3u from its left edge (the
-    circle's own inset), 3u gap, the label (upstream `topBar_*` strings, regular weight), 6u right padding. The group
+    circle's own inset), 3u gap, the label (upstream `topBar_*` strings, regular weight, on its
+    optical centre like a button's label, §B.1), 6u right padding. The group
     re-centres as it grows; nothing else changes size or position. Labels never show at rest, so no language can
     overflow the bar (the widest expanded tab, Russian, was measured in the 12-05 render).
   - Two looks, one per bar state (when each applies and the fade between them: behavior-spec TB-7, TM-13). At rest:
