@@ -129,6 +129,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
 4. **Empty states.** The message (heading, and its one-line hint in caption colour) is centred on the screen
    (W/2, H/2), not in the area under the header; the header stays as on the full page. An empty state's one action
    (e.g. Clear filters) sits one M under the centred text block, which stays centred on the screen.
+   **Errors** (owner 12-11) look the same on every page: the message is the heading, with no hint, and Retry is the
+   action. A second action (Clear filters) sits one S under Retry.
 5. **Search.** Field (half width) and type filters on one line (the result count as caption text after the field
    when it fits), results grid with the grid pages' rows. The People rail, when there is one, sits between the
    header and the results and scrolls away with them (it fades out at the header stop like any grid content), after
