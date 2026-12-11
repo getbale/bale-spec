@@ -168,6 +168,9 @@ generator outputs (not in Git). Newest decisions are added under their area.
   Back replaced Cancel; the PIN and Kids badges came off the pictures (the PIN is a lock by the name).
   Change account's rows (owner 12-11): the pane-wide two-line rows became one line, as wide as the widest account
   needs. Also drawn: the rows at the right edge, and the text right-aligned in the row.
+- **Grid Down onto a short last row** (owner 12-11, behavior-spec PM-Grid-2): stays put. The official clients
+  move to the short row's last card, and the spec said so since 12-02, but Bale's grids always stayed put (the rule
+  that a vertical key never moves focus sideways). The owner kept staying put when the Rust grid raised the conflict.
 - **Season tabs** (owner 12-06): the "8 episodes" caption after the tabs existed only in the generator (never in
   the app or the spec) and scrolled out of sight on long series. Compared: a counter pinned to the row's right end
   ("10 episodes" / "2 / 10"), the count in the focused episode's caption, a position bar under the rail, and the

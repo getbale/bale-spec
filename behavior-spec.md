@@ -245,10 +245,11 @@ Layout: `ui-spec.md` B.2 item 6.
 
 ### Grids (Library Browse, History, Watchlist, Favorites, Collections, Section, Person)
 - **PM-Grid-1** header controls [first, Sort on Browse] → grid [remembered].
-- **PM-Grid-2** Down from a card with nothing directly below goes to the last card of the short last row; Down
-  on the last row stops, except onto a shown "load more" Retry below the grid. In Collections with shelves
-  (sections start new rows) a section's short last row works the same way: Down lands on its last card.
-  (all official clients; owner 12-02; shelves owner 12-08)
+- **PM-Grid-2** Down from a card with nothing directly below stays put: it never moves sideways onto a short last
+  row (owner 12-11; deviation: the official clients land on that row's last card). Down on the last row stops,
+  except onto a shown "load more" Retry below the grid. In Collections with shelves (sections start new rows) a
+  section's short last row works the same way: Down from a card with nothing directly below in the next section
+  stays put. (owner 12-02, 12-11; shelves owner 12-08)
 - **PM-Grid-3** Library Browse: Right from the last card of a row (its last occupied column, so a short last row
   counts) → the A–Z column, the same one "Jump to letter" opens (ui-spec B.2, A–Z column);
   Left or Back from the column returns to that card or button (named exception to FR-2). The chosen entry is the
