@@ -200,10 +200,13 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      floating-surface shadow), its left edge on the content's left edge, its top one S under the month button
      (over the strip). Width = 7 cells + 6 gaps + 2 S of padding (Xbox 292). The same height on every level and in every
      month, so the title and Today never move (owner 12-11).
-     - Title, centred, on the days level: two pills one S apart, the month (CLDR `LLLL`) and the year, in the order
-       the language's `yMMMM` puts them (year first in hu, ja, ko, lt, lv, zh). Pill fill at rest, white label (they
-       are pressable). Months level: the year's pill alone. Years level: the decade range ("2020 – 2029") as plain
-       text, weight 600, in a line as tall as the pills; it takes no focus. (owner 12-11)
+     - Title, as wide as Today (owner 12-11): on the days level one bar, tab height, pill fill, outer ends rounded like
+       a pill, split into two equal buttons: the month (CLDR `LLLL`) and the year, each centred in its half, white
+       labels, in the order the language's `yMMMM` puts them (year first in hu, ja, ko, lt, lv, zh). Between the
+       halves a centred line 1 epx wide (u / 2), half the bar high, white 20 %; hidden while either half has focus.
+       The focused half has the selected-pill fill and the focus ring in its own shape: round on the outer side,
+       square on the inner one. Months level: the year alone, one full-width pill. Years level: the decade range
+       ("2020 – 2029") as plain centred text, weight 600, in a line as tall as the bar; it takes no focus.
      - Days level: a weekday row (CLDR stand-alone short `cccccc`, caption size, secondary text), Monday first (ISO, as
        the official apps' weeks), then always six weeks. Cells 36 × 28 epx (Xbox; 18u ×
        tab height), 2u gaps, plain numbers (no 日/일 suffix). Days outside the month dimmed to 35 %; release days of

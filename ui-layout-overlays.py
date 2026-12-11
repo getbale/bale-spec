@@ -186,17 +186,30 @@ def calendar_picker(level, shown, focus, *, locale=Locale("en")):
                             for year in range(decade - 1, decade + 11))
 
     grid = (f"<div style='display:grid;grid-template-columns:{columns};gap:{gap};"
-            f"margin:{C.G_S + inset}px 0 {inset}px'>{cells}</div>")
+            f"margin-top:{C.G_S + inset}px;padding-bottom:{inset}px'>{cells}</div>")
     if titles:
-        head = "".join(pill(title, "0") for title in titles)
+        parts = []
+        for index, title in enumerate(titles):
+            start = C.TAB_H / 2 if index == 0 else 0
+            end = C.TAB_H / 2 if index == len(titles) - 1 else 0
+            on = focus == f"title-{index}"
+            parts.append(f"<div class=t style='height:{C.TAB_H}px;line-height:{C.TAB_H}px;text-align:center;"
+                         f"white-space:nowrap;border-start-start-radius:{start}px;border-end-start-radius:{start}px;"
+                         f"border-start-end-radius:{end}px;border-end-end-radius:{end}px;"
+                         f"{C.pill_style(on, on)};color:{C.WHITE}'>{C.E(title)}</div>")
+        divider = "" if len(titles) < 2 or str(focus).startswith("title-") else (
+            f"<div class=a style='left:calc(50% - {C.u / 4}px);top:{C.TAB_H / 4}px;width:{C.u / 2}px;"
+            f"height:{C.TAB_H / 2}px;background:{C.rgba(C.WHITE, C.COLORS['pill']['selected_alpha'])}'></div>")
+        head = (f"<div style='position:relative;display:grid;grid-template-columns:repeat({len(titles)},1fr)'>"
+                f"{''.join(parts)}{divider}</div>")
     else:
-        head = (f"<div class=t style='height:{C.TAB_H}px;line-height:{C.TAB_H}px;font-weight:600'>"
-                f"{C.E(decade_title)}</div>")
+        head = (f"<div class=t style='height:{C.TAB_H}px;line-height:{C.TAB_H}px;font-weight:600;"
+                f"text-align:center'>{C.E(decade_title)}</div>")
     return (f"<div class=a style='inset:0;background:{C.fill('scrim.menu')}'></div>"
             f"<div class=a dir='{direction}' style='inset-inline-start:{C.L}px;top:{y}px;width:{layout['picker_width']}px;"
             f"padding:{C.G_S}px;background:{C.color('surface.panel')};border-radius:{C.TOK['radius']['panel']}px;"
             f"box-shadow:{FLOATING_SHADOW}'>"
-            f"<div style='display:flex;justify-content:center;gap:{C.G_S}px'>{head}</div>"
+            f"{head}"
             f"{body}{grid}{pill('Today', f'{C.G_S}px 0 0')}</div>")
 
 

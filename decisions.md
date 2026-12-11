@@ -77,7 +77,8 @@ generator outputs (not in Git). Newest decisions are added under their area.
     not chosen (the owner preferred the name). Worst case in the shortest form: Arabic "أغسطس" 42.5 epx; Vietnamese gets "thg 10".
   - Picker: only the weeks the month needs (owner: it's a popup, resizing is fine) instead of a fixed 6 rows
     (superseded 12-11: one fixed size, always six weeks, so the title and Today never move; the title became two
-    buttons, month and year, each opening its own level, as in mobale); title
+    buttons, month and year, each opening its own level, as in mobale; as two separate pills they looked off to the
+    owner, so they became one split bar as wide as Today, the focused half ringed in its own shape); title
     as a pill with a white label (reads pressable); Today with a white label; months and years levels with unlimited
     paging (bound 1900–2100). Marks: first drafts showed today, the selected day and the current year at once (the
     owner asked why two years were highlighted) → one mark per meaning: today on the days level, a faint "came
