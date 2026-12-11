@@ -374,18 +374,24 @@ def art_shadow():
             f"0 0 {t['contact_blur']}px rgba({rgb},{c['contact_alpha']});")
 # Rating boxes (ui-pages B.1 "Ratings on the metadata line", owner 12-08): the source's two colours, contrast outline.
 DEFAULT_RATINGS = [("imdb", "7.6", None), ("tmdb", "7.4", None)]
+RATING_SAMPLES = {"imdb": "4.4", "tmdb": "4.4", "letterboxd": "4.4", "rt_critic": "44%", "rt_audience": "44%",
+                  "trakt": "44%", "metacritic": "44"}
 def rating_box(source, score, name=None):
     b, c = TOK["rating_box"], COLORS["rating"].get(source, COLORS["rating"]["other"])
     if source not in COLORS["rating"]: name = name or source.upper()
     a = c.get("outline_alpha", 1)
     ol = c["outline"] if a == 1 else "rgba(%s,%s)" % (",".join(str(int(c["outline"][i:i+2], 16)) for i in (1, 3, 5)), a)
+    if score == "10.0": score = "10"
     text = E(f"{name} {score}" if name else score)
+    # One width per source: an invisible widest usual score under the real one.
+    sample = "" if name else RATING_SAMPLES.get(source, "")
+    ghost = f"<span style='grid-area:1/1;visibility:hidden'>{sample}</span>" if sample else ""
     ink = (f"background:linear-gradient(90deg,{c['ink']},{c['ink_to']});-webkit-background-clip:text;background-clip:text;color:transparent"
            if c.get("ink_to") else f"color:{c['ink']}")
-    return (f"<span style='display:inline-block;vertical-align:middle;height:{b['height']}px;line-height:{b['height']}px;"
+    return (f"<span style='display:inline-grid;justify-items:center;vertical-align:middle;height:{b['height']}px;line-height:{b['height']}px;"
             f"padding:0 {b['padding_x']}px;border-radius:{b['radius']}px;background:{c['fill']};"
-            f"box-shadow:inset 0 0 0 {b['outline']}px {ol};text-shadow:none;font-family:\"Plus Jakarta Sans\";font-weight:700;"
-            f"font-size:{TXT['cap'][0]}px'><span style='{ink}'>{text}</span></span>")
+            f"box-shadow:inset 0 0 0 {b['outline']}px {ol};text-shadow:none;font-weight:700;"
+            f"font-size:{TXT['cap'][0]}px'>{ghost}<span style='grid-area:1/1;{ink}'>{text}</span></span>")
 def info(o, item, buttons=None, focus=None):
     top, bottom = IB["logo"]
     max_width = float(P["info"]["logo_max_width"])

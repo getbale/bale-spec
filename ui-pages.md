@@ -58,11 +58,15 @@ titles and carries no total, so it shows no count. A count never costs an extra 
 
 Ratings on the metadata line (owner 12-08, option 3; renders rating4–6 in the 12-08 session): each score sits in a
 box in its source's own two colours (tokens colors.rating; height 7u, padding 2u, radius 1.5u, outline 0.5u inset in
-the source's contrast colour), the score in bold badge text, no star and no source name, the box replacing the old
+the source's contrast colour), the score in bold Inter, no star and no source name, the box replacing the old
 "★ 7.9". At most two scores: the first two the server lists for the title, in the server's order (Silo's own are IMDb
 then TMDB). Sources Bale has no colours for use `other` and show the server's plain-text source name before the score
 inside the box; so do two shown sources that share colours (Rotten Tomatoes critic and audience). No third-party
-logos. Scores keep the server's scale (7.6, 95%). The list is always the server's: the title's `ratings` (IMDb, TMDB and the sources its administrator turned
+logos. Scores keep the server's scale (7.6, 95%), but a perfect "10.0" reads "10".
+Each source's box has one width, the score centred in it (owner 12-11): room for the widest usual score in that font
+plus the side padding: "4.4" for IMDb, TMDB and Letterboxd, "44%" for Rotten Tomatoes and Trakt, "44" for Metacritic
+(4 is Inter's widest figure). A longer score (100%) stretches its box, a shorter one ("9%", never "09%") doesn't
+shrink it; a box showing a source name fits its text. The list is always the server's: the title's `ratings` (IMDb, TMDB and the sources its administrator turned
 on), never one Bale picks (owner 12-08). Every hero (Home, library landings, Detail, episodes) shows the `ratings` of the
 title's detail once it has loaded; the raw IMDb/TMDB scores of a list row stand in only until then, and only on a server
 that sends no `ratings` at all. Box text is bold caption size (5u), a dot separator before each box, the outline inside the
