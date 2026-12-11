@@ -88,14 +88,16 @@ def accounts(o):
         o.append(at(C.L,y0+i*(C.BTN_H+C.G_S),cw,C.BTN_H,c,f"line-height:{C.BTN_H}px;padding:0 {C.G_M}px;border-radius:{C.BTN_H/2}px;{'background:rgba(255,255,255,.14);font-weight:600' if i==0 else f'color:{C.TERTIARY}'}",'a t'))
     yy=y0+2*(C.BTN_H+C.G_S)
     o.append(at(C.L,yy,cw,C.BTN_H,ic('plus',14,C.TERTIARY)+'Add a server',f"display:flex;align-items:center;gap:{C.G_S}px;padding:0 {C.G_M}px;color:{C.TERTIARY}",'a t'))
-    x=C.L+cw+C.G_L;rw=C.R-x;RH=C.TOK['menu_detail_row_height']+4
-    for i,(n,d,v) in enumerate([('alex','3 profiles','check'),('robin','Sign in again',''),('+','','')]):
-        f=i==0;y=y0+i*(RH+C.G_S);ink=C.INK if f else C.WHITE
+    x=C.L+cw+C.G_L;RH=C.TOK['menu_detail_row_height']+4
+    o.append(f"<div class=a style='left:{x}px;top:{y0}px;max-width:{C.R-x}px;display:inline-grid;gap:{C.G_S}px'>")
+    for i,(n,d,v) in enumerate([('alexandra.reyes@example.com','3 profiles','check'),('robin','Sign in again',''),('+','','')]):
+        f=i==0;ink=C.INK if f else C.WHITE
         ini=f"<div style='width:{C.TAB_H}px;height:{C.TAB_H}px;border-radius:50%;background:{'#d9dbdf' if f else 'rgba(255,255,255,.12)'};display:grid;place-items:center;font-weight:600;flex:none' class=t>{n[0].upper() if n!='+' else ic('plus',14,ink)}</div>"
         name='Add an account' if n=='+' else n
-        det=f"<div class=cap style='color:{'#555' if f else C.TERTIARY}'>{d}</div>" if d else ''
-        chk=ic('check',14,ink) if v else ''
-        o.append(f"<div class='a{' ring' if f else ''}' style='left:{x}px;top:{y}px;width:{rw}px;height:{RH}px;border-radius:{RH/2}px;background:{C.FOCUSED_FILL if f else C.REST_FILL};display:flex;align-items:center;gap:{C.G_M-4}px;padding:0 {C.G_M+4}px 0 12px;color:{ink}'>{ini}<div style='flex:1'><div class=t style='font-weight:{600 if f else 500}'>{name}</div>{det}</div>{chk}</div>")
+        det=f"<div class=cap style='margin-left:{C.G_L-C.G_M+4}px;white-space:nowrap;color:{'#555' if f else C.TERTIARY}'>{d}</div>" if d else ''
+        chk=f"<div style='width:14px;flex:none'>{ic('check',14,ink) if v else ''}</div>"
+        o.append(f"<div class='{'ring' if f else ''}' style='min-width:0;height:{RH}px;border-radius:{RH/2}px;background:{C.FOCUSED_FILL if f else C.REST_FILL};display:flex;align-items:center;gap:{C.G_M-4}px;padding:0 {C.G_M+4}px 0 12px;color:{ink}'>{ini}<div class=t style='flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:{600 if f else 500}'>{name}</div>{det}{chk}</div>")
+    o.append('</div>')
 def pin(o):
     b=[];bg(b);top(b,False);picker(b);o.append(''.join(b).replace(' ring',''));o.append(O.SCRIM)
     K=C.BTN_H;g=C.G_S+4;w=3*K+2*g+2*C.G_L*2

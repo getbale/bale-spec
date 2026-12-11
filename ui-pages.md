@@ -413,8 +413,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      Shuffle: Select on its pill takes it and returns.
    - **Change account**: Settings' page layout with the page title "Change account". Left: one pill per server, then
      "Add a server" (`plus`). Right, for the focused or last focused server: one row per account (menu detail row
-     height + 2u, rest fill, S apart): a tab-height circle with the username's initial, the username, caption "N
-     profiles" or "Sign in again", and a `check` on the current account; last "Add an account" (`plus`). Columns
+     height + 2u, rest fill, S apart), all on one line: a tab-height circle with the username's initial, the username,
+     then at the right (at least L after the name) the caption "N profiles" or "Sign in again" and the place of a
+     `check`, drawn on the current account; last "Add an account" (`plus`). Every row is as wide as the widest one
+     needs with its name in the focused weight, so focus never changes the width; at most the rest of the content
+     width, where the name ellipsizes. Columns
      scroll with the shared list fade; no arrows. Focus enters on the current account, else the first. Left returns to the
      servers. As the root page it has no Back button.
    - **PIN pad**: a dialog panel (dialog surface, panel corners, floating shadow, scrim), centred: picture 28u, name

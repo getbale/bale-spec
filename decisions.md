@@ -166,6 +166,8 @@ generator outputs (not in Git). Newest decisions are added under their area.
 - **Profile and account pages** (owner 12-10): first v2 design, approved from renders. Deleting a profile moved from a
   small link under each picture into the editor; choosing a picture became its own page so the form fits one screen;
   Back replaced Cancel; the PIN and Kids badges came off the pictures (the PIN is a lock by the name).
+  Change account's rows (owner 12-11): the pane-wide two-line rows became one line, as wide as the widest account
+  needs. Also drawn: the rows at the right edge, and the text right-aligned in the row.
 - **Season tabs** (owner 12-06): the "8 episodes" caption after the tabs existed only in the generator (never in
   the app or the spec) and scrolled out of sight on long series. Compared: a counter pinned to the row's right end
   ("10 episodes" / "2 / 10"), the count in the focused episode's caption, a position bar under the rail, and the
