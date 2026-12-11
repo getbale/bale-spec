@@ -170,6 +170,15 @@ destructive red and card badges never take the accent.
    back from the toolkit. Keep the rail's model (positions, extent, offsets, visible indexes, focus moves, the
    focus-memory store) separate from the views that draw it, so it can be written once and tested without a UI.
 
+8. **Separators in a line** (owner 12-11). Every " · " joining parts of one line (the metadata line, the details
+   line, captions such as "S03E05 · 9:00 PM") has the same gap on both sides, whatever its neighbours are:
+   gap = 2 × the advance width of a space (U+0020) in the line's font at the line's size, read from the font's own
+   metrics, never a hand-tuned number; snapped as rule 6. It runs from a neighbour's edge to the dot's advance box:
+   a text part's edge is the end of its typeset advance (as a word ends before a space), a box's edge (rating boxes)
+   is its outer outline. The same gap sits between a dot and a box as between a dot and a word, and between the two
+   boxes' dot. The dot is the line's font and colour. Leaving a part out (rule in §B.1) removes it with its dot, so
+   no line starts or ends with a dot or shows two in a row.
+
 ### 2.4 What each surface decides
 
 Card kinds and their minimum widths, which rows a page shows, the info box contents, the focus model (ring and

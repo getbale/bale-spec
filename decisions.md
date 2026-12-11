@@ -168,6 +168,10 @@ generator outputs (not in Git). Newest decisions are added under their area.
   Back replaced Cancel; the PIN and Kids badges came off the pictures (the PIN is a lock by the name).
   Change account's rows (owner 12-11): the pane-wide two-line rows became one line, as wide as the widest account
   needs. Also drawn: the rows at the right edge, and the text right-aligned in the row.
+- **Separators in a line** (owner 12-11, ui-tokens §2.3 rule 8): the owner saw the rating boxes sit almost against
+  their dot on the console (Rust and XAML landings: about one space before the dot, almost none after it) and asked
+  for a formula so the spacing is always even. The approved renders already drew two spaces on each side of every
+  dot, boxes included; the rule now says so: 2 × the font's space advance, measured to a box's outline.
 - **Grid Down onto a short last row** (owner 12-11, behavior-spec PM-Grid-2): stays put. The official clients
   move to the short row's last card, and the spec said so since 12-02, but Bale's grids always stayed put (the rule
   that a vertical key never moves focus sideways). The owner kept staying put when the Rust grid raised the conflict.
