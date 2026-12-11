@@ -359,4 +359,48 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    - **Notices** (signed out, session expired): one body line above the title, secondary, with an `info` icon.
      An unencrypted server shows "Not encrypted" (Destructive) after its address in that place; a secure one says
      nothing (the old server card and SECURE badge are gone).
-   Still in the v1 look, to be designed next: Who's watching, profile editor, Change account.
+10. **Profile and account pages** (owner 12-10; renders x-profiles-who, -manage, -new, -edit, -picture, -account,
+   -pin; generator `ui-layout-profiles.py`). Background, wordmark line and Back button as item 9.
+   - **Who's watching**: centred on the screen: page title "Who's watching?"; "Signed in as {username}" (body,
+     quaternary) S under it; 2 L below, one row of round pictures (56u) L apart, at most six per row (further rows
+     L below the names, the block scrolling when it would meet the buttons). Focus is the focus line and a white
+     semibold name; nothing scales. Name M under the picture (body, tertiary), one line, at most picture + L wide,
+     ellipsis. A profile with a PIN has a small Lucide `lock` before its name; nothing is drawn over the
+     pictures. Kids profiles carry no label. "Add profile" is the last circle (rest fill, `plus` 16u). On the safe
+     bottom, centred, M apart: buttons "Manage profiles" (`pencil`), "Change account" (`arrow-left-right`), "Sign
+     out" (`log-out`; the sign-out dialog of ui-components). Each shows under the same conditions as before.
+     Picture row and text block centre vertically between the top bar and the buttons.
+   - **Manage profiles**: the same page; title "Manage profiles", "Choose a profile to change it." (secondary), a
+     round `pencil` badge (15u, panel surface; white with dark icon on focus) on each picture's lower right, no Add
+     profile, one button "Done" (`check`). Select opens the editor. Back does the same as Done.
+   - **New profile / Edit profile**: item 9's two parts, all on one screen. Left column: title; Name (item 9's
+     field, `user` icon; focused first on New); rows S apart, button-height pills with rest fill, label left, value
+     (quaternary) and › right, focused as a Settings row: "PIN" Off/On ›, "Kids profile" Off/On (Select toggles),
+     "Maximum rating" ›, "Libraries" All / "{n} of {m}" ›; L below, "Create profile" (40 % opacity until there is
+     a name) or "Save" and "Delete profile" (destructive; not on the primary profile). An error takes the place of
+     the description. The focused row's description, two lines at most, on the bottom safe edge. Card (item 9's box): picture 70u, the name
+     (heading; "Name" in quaternary while empty), "Change picture". Edit focuses Name's row first too, without
+     opening the keyboard. Back leaves without saving; there is no Cancel button. Left/Right move between the
+     column and "Change picture"; Up/Down stay in the column.
+     "Maximum rating" opens the option panel Settings uses; "Libraries" the same panel as a check list, "All
+     libraries" first, then each library. "PIN" when off opens the PIN pad ("Choose a PIN"); when on, the option
+     panel with "Change PIN" and "Remove PIN".
+   - **Choose a picture**: pushed from "Change picture". Page title; the style pills (Identicon, Initials, Bottts,
+     Fun emoji, Pixel art) on the header line, "Shuffle" (`refresh-cw`) ending at the sixth poster slot's right
+     edge; 6 × 3 round pictures, one per poster slot 1–6 (slot width), the third row ending on the safe bottom.
+     Slots 7–8: the focused picture at 80u and the profile's name (heading), centred on the grid's height. A check
+     badge (accent mark) marks the current picture. Focus enters on it, else the first. Select takes the
+     picture and returns. Focusing a pill doesn't change the style; Select does. Initials shows no grid and no
+     Shuffle: Select on its pill takes it and returns.
+   - **Change account**: Settings' page layout with the page title "Change account". Left: one pill per server, then
+     "Add a server" (`plus`). Right, for the focused or last focused server: one row per account (menu detail row
+     height + 2u, rest fill, S apart): a tab-height circle with the username's initial, the username, caption "N
+     profiles" or "Sign in again", and a `check` on the current account; last "Add an account" (`plus`). Columns
+     scroll with the shared list fade; no arrows. Focus enters on the current account, else the first. Left returns to the
+     servers. As the root page it has no Back button.
+   - **PIN pad**: a dialog panel (dialog surface, panel corners, floating shadow, scrim), centred: picture 28u, name
+     (heading), "Enter your PIN" (tertiary; a wrong PIN says so here in Destructive), four dots (6u), and a 3 × 4
+     pad of button-height circles S + 2u apart (pill fill; focused white with the focus line), 0 and backspace on
+     the last row. Focus enters on 5. Digits typed on a keyboard work too. Back cancels; there is no Cancel button.
+   - **Remember offer** after the first pick: the standard dialog, "Open {name} automatically?", "Ask every time"
+     and "Remember".

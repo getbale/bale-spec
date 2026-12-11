@@ -160,6 +160,9 @@ generator outputs (not in Git). Newest decisions are added under their area.
   second row of posters). Signing out of a server's only
   account forgets the server: Apple TV does (one warning, two buttons); Android TV keeps it behind a separate
   "Sign out and remove", which was Bale's three-button dialog.
+- **Profile and account pages** (owner 12-10): first v2 design, approved from renders. Deleting a profile moved from a
+  small link under each picture into the editor; choosing a picture became its own page so the form fits one screen;
+  Back replaced Cancel; the PIN and Kids badges came off the pictures (the PIN is a lock by the name).
 - **Season tabs** (owner 12-06): the "8 episodes" caption after the tabs existed only in the generator (never in
   the app or the spec) and scrolled out of sight on long series. Compared: a counter pinned to the row's right end
   ("10 episodes" / "2 / 10"), the count in the focused episode's caption, a position bar under the rail, and the
