@@ -155,7 +155,9 @@ generator outputs (not in Git). Newest decisions are added under their area.
 - **Sign-in pages, profile menu, sign-out, accent gradient** (owner 12-10): first v2 design of the sign-in pages,
   approved from renders. The password page's "Use your phone" help panel became the live code. Accent gradient:
   asked for pages without a backdrop; compared on Settings and Watch History with blue, red and amber accents;
-  chosen for the mostly empty pages only, because posters bring their own colour. Signing out of a server's only
+  first chosen for the mostly empty pages only, because posters bring their own colour; extended the same day to
+  the poster pages with no backdrop, because Watch History looked plain next to Settings (it fades out by the
+  second row of posters). Signing out of a server's only
   account forgets the server: Apple TV does (one warning, two buttons); Android TV keeps it behind a separate
   "Sign out and remove", which was Bale's three-button dialog.
 - **Season tabs** (owner 12-06): the "8 episodes" caption after the tabs existed only in the generator (never in
