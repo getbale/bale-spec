@@ -52,6 +52,8 @@ S12:E24", "154 min left", each secondary label in turn): Bulgarian with Start Ov
 width (ends at about three-quarters of the screen); English with Start Over is about 485. Watchlist shows its state
 by its icon (`plus` / `check`), not by a label. Accessible name of every button = its label, also when collapsed.
 
+Rails swap in place (PROVISIONAL, owner 12-12; render review-rail-swap; to be confirmed on the console). On landings and Detail the info box stays and exactly one rail shows, its top on the first-row line, so one whole row always sits just above the safe bottom. Down/Up to the next rail: the current rail slides up (or down) and fades out under the info box while the next one slides into the same place; rails never stack and never show cut. A large block that is not a rail (Detail's Details facts, any section taller than the space under the info box) scrolls the whole page up instead, the info box leaving with it, and Up from its top brings the page back to the rail layout. Nothing shows below the focused rail (decisions #21).
+
 Row headings on Detail show a count after the title when the row holds more items than its visible slots and its
 full list is already loaded (cast, trailers): body size, tertiary colour, one S gap. More Like This asks for twelve
 titles and carries no total, so it shows no count. A count never costs an extra request.
