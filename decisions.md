@@ -317,3 +317,4 @@ Add each concern as the owner raises it. Once decided, put the rule in the spec 
 | 25 | 12-12 | Detail action row (Rust port) | Play icon outline (Rust) vs filled (C#) | Owner 12-12: filled play triangle on Play/Resume; other actions stay outline (review-play-icon) | B.1 |
 | 26 | 12-12 | Detail cast cards (Rust port) | Names regular (Rust) vs semibold (C#) | Owner 12-12: name semibold, role regular (review-cast-weight) | B.1 |
 | 27 | 12-12 | Details line (Rust port) | Long credit pushed "Subtitles…" off the line | Owner 12-12: audio, subtitles and quality always whole; the credit is cut with "…" to make room. Total width still open | B.1 Details line |
+| 28 | 12-12 | Detail Details section | Where to read the full cast once the details line cuts the credit | Owner 12-12: a Starring row in the Details section (after Written by); the synopsis view stays as it is. Section look written down from the Rust port (tokens, hairline #1FFFFFFF) | B.1 Details section |

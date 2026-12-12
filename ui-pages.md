@@ -54,6 +54,8 @@ by its icon (`plus` / `check`), not by a label. Accessible name of every button 
 
 Rails swap in place (PROVISIONAL, owner 12-12; render review-rail-swap; to be confirmed on the console). On landings and Detail the info box stays and exactly one rail shows, its top on the first-row line, so one whole row always sits just above the safe bottom. Down/Up to the next rail: the current rail slides up (or down) and fades out under the info box while the next one slides into the same place; rails never stack and never show cut. A large block that is not a rail (Detail's Details facts, any section taller than the space under the info box) scrolls the whole page up instead, the info box leaving with it, and Up from its top brings the page back to the rail layout. Nothing shows below the focused rail (decisions #21).
 
+Details section (Detail's last section, shown with the other supporting sections as C# does; one focus stop with the synopsis's soft highlight, Select does nothing): label/value rows, label in caption size uppercase white 70 % 140 epx wide, value body text wrapping up to 4 lines then "…", rows S apart with a white 12 % hairline between them, the list half the content width. Rows in order: Director, Written by, Starring (owner 12-12: the full cast credit, top-billed first, so the names the details line cuts short are readable in full), Studio, Country, Genres, Released; a row with no value is left out.
+
 Row headings on Detail show a count after the title when the row holds more items than its visible slots and its
 full list is already loaded (cast, trailers): body size, tertiary colour, one S gap. More Like This asks for twelve
 titles and carries no total, so it shows no count. A count never costs an extra request.
