@@ -300,7 +300,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    one swatch is selected, marked with a check (the server's rule: Server when nothing is stored, the matching
    preset, else Custom); focus is the focus line around the swatch. One line under the swatches names the focused
    one: "Server · your server's colour", the preset's hex (the server's accessible name "Use accent #hex", so
-   presets need no translated names), or "Custom". Bale's own default #E3B54B is what "Server" shows when the
+   presets need no translated names), or "Custom". The sample (behavior-spec PM-Settings-3; owner 12-12, kept as
+   the console build drew it) sits gap M under that line: a plate as wide as the swatch row, two button heights
+   high, corner radius half a button height, filled with the page's accent gradient (§2.2) for the focused colour,
+   from its centre colour at the top-left corner to the page background. It follows focus, in the Custom panel too
+   (there it shows under the scrim); nothing changes on the page until Select. Bale's own default #E3B54B is what "Server" shows when the
    server has none, not a swatch. Custom: the server uses the browser's colour dialog, which on a
    TV-class browser is a preset grid; Bale opens a dialog panel of its own with the same idea (owner 12-07,
    render x-settings-custom): 12 Tailwind hues about evenly round the wheel (red, orange, amber, yellow, lime,
