@@ -38,7 +38,7 @@ def posters(o, y):
         x = xs[j]; item = GRID[j % len(GRID)]
         o.append(C.artwork(item.get("image"), f"left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;object-fit:cover", "a ring" if j == 2 else "a"))
         if progress[j % len(progress)]:
-            o.append(f"<div class=a style='left:{x+C.G_M}px;top:{y+h-C.G_M}px;width:{w-2*C.G_M}px;height:{float(C.TOK["card_progress_height"])}px;border-radius:{u}px;background:rgba(0,0,0,.55);box-shadow:0 0 0 {0.5*u}px rgba(0,0,0,.45)'><div style='width:{progress[j % len(progress)]*100:.0f}%;height:100%;background:{A['mark']};border-radius:{u}px'></div></div>")
+            o.append(f"<div class=a style='left:{x+C.G_M}px;top:{y+h-C.G_M-float(C.TOK["card_progress_height"])}px;width:{w-2*C.G_M}px;height:{float(C.TOK["card_progress_height"])}px;border-radius:{u}px;background:rgba(0,0,0,.55);box-shadow:0 0 0 {0.5*u}px rgba(0,0,0,.45)'><div style='width:{progress[j % len(progress)]*100:.0f}%;height:100%;background:{A['mark']};border-radius:{u}px'></div></div>")
         o.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if j == 2 else f"color:{C.TERTIARY}"}'>{E(item['title'])}</div>")
     return y + h + C.G_S + C.TXT['body'][1]
 

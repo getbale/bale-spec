@@ -293,4 +293,4 @@ pages:
     inner_width: "dialog.width - 2 * dialog.padding"
     one_button_width: "snap(dialog.inner_width / 2)"
     two_button_width: "snap((dialog.inner_width - gap.M) / 2)"
-  card_progress: {inset: "gap.M", check_size: "text.body.size"}
+  card_progress: {inset: "gap.M", check_size: "text.body.size"} # inset = from the card's sides AND its bottom to the bar's outer edge (owner 12-11)
