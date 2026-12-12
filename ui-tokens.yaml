@@ -46,8 +46,8 @@ tokens:
   shadow: {offset_y: 6, blur: 20}
   # B.1 rating boxes (owner 12-08, option 3): one box per score on the metadata line; colours under colors.rating.
   rating_box: {height: 7, padding_x: 2, radius: 1.5, outline: 0.5}
-  # Text and icons drawn straight on artwork or video (owner 12-08): a soft shadow plus a tight contact shadow.
-  artwork_text_shadow: {offset_y: 0.5, blur: 1.5, contact_blur: 0.5}
+  # Text and icons drawn straight on artwork or video (owner 12-08; one layer since 12-11).
+  artwork_text_shadow: {offset_y: 0.5, blur: 1.5}
   aspect: {poster: "2 / 3", wide: "16 / 9", cast: "1"}
   count: {synopsis_lines: "2", card_caption_lines: "1"}
   badge_reference_width: "185" # From the server overlay contract (§2.3 rule 5).
@@ -88,7 +88,7 @@ colors:
   destructive: {light: "#D22F3F", dark: "#FF6B78"}
   surface: {dialog: "#1B1D22", panel: "#1C1E23"}
   shadow: {color: "#000000", alpha: 0.50}
-  artwork_text_shadow: {color: "#000000", alpha: 0.25, contact_alpha: 0.175}
+  artwork_text_shadow: {color: "#000000", alpha: 0.45}
   rating: # B.1 rating boxes (owner 12-08): the source's own two colours; outline = its contrast colour.
     imdb: {fill: "#F5C518", ink: "#000000", outline: "#000000"}
     tmdb: {fill: "#0D253F", ink: "#90CEA1", ink_to: "#01B4E4", outline: "#01B4E4"}

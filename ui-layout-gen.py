@@ -370,8 +370,7 @@ def backbar(o, focus=False):
 def art_shadow():
     t, c = TOK["artwork_text_shadow"], COLORS["artwork_text_shadow"]
     rgb = ",".join(str(int(c["color"][i:i+2], 16)) for i in (1, 3, 5))
-    return (f"text-shadow:0 {t['offset_y']}px {t['blur']}px rgba({rgb},{c['alpha']}),"
-            f"0 0 {t['contact_blur']}px rgba({rgb},{c['contact_alpha']});")
+    return f"text-shadow:0 {t['offset_y']}px {t['blur']}px rgba({rgb},{c['alpha']});"
 # Rating boxes (ui-pages B.1 "Ratings on the metadata line", owner 12-08): the source's two colours, contrast outline.
 DEFAULT_RATINGS = [("imdb", "7.6", None), ("tmdb", "7.4", None)]
 RATING_SAMPLES = {"imdb": "4.4", "tmdb": "4.4", "letterboxd": "4.4", "rt_critic": "100%", "rt_audience": "100%",

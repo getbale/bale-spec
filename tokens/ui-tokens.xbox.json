@@ -38,9 +38,8 @@
   },
   "colors": {
     "artwork_text_shadow": {
-      "alpha": 0.25,
-      "color": "#000000",
-      "contact_alpha": 0.175
+      "alpha": 0.45,
+      "color": "#000000"
     },
     "backdrop": {
       "middle_alpha": 0.6,
@@ -573,7 +572,6 @@
   "tokens": {
     "artwork_text_shadow": {
       "blur": 3.0,
-      "contact_blur": 1.0,
       "offset_y": 1.0
     },
     "aspect": {
