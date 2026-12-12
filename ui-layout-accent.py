@@ -1,5 +1,5 @@
 # Accent sheet (ui-spec §2.2 "Accent", draft): every accent use on one screen, for one server accent.
-# BALE_ACCENT=#rrggbb picks the accent (default #2BB3E8); writes x-accent-<hex>.html to the current directory.
+# BALE_ACCENT=#rrggbb picks the accent (default #E3B54B); writes x-accent-<hex>.html to the current directory.
 from importlib import import_module
 from pathlib import Path
 import sys

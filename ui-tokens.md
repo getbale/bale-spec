@@ -61,7 +61,7 @@ The BALE wordmark is artwork, not UI text. Mixed-case labels next to icons use t
 |---|---|
 | Page background | #0C0D10 |
 | Text primary / secondary / tertiary (also picker details) / quaternary | #FFFFFF / #D6D6D6 / #C8CCD2 / #8A8E96 |
-| Accent | the server's accent, derived per use (below); #2BB3E8 when the server sets none |
+| Accent | the server's accent, derived per use (below); #E3B54B when the server sets none |
 | Destructive | #D22F3F on light, #FF6B78 on dark |
 | Surfaces: dialog / panel | #1B1D22 / #1C1E23 |
 | Floating-surface shadow (dialog card, menu panel; as in the approved renders) | black 50 %, offset 6u down, 20u blur (Xbox 12 / 40 epx) |
@@ -82,7 +82,7 @@ The BALE wordmark is artwork, not UI text. Mixed-case labels next to icons use t
 destructive red and card badges never take the accent.
 
 - Source: the server's `branding.accent_color` from `/api/v2/theme/branding` (admin setting; profiles have no accent
-  since Silo settings revision 12) when it is `#rgb` or `#rrggbb`, else #2BB3E8. Read with the branding Bale already
+  since Silo settings revision 12) when it is `#rgb` or `#rrggbb`, else #E3B54B. Read with the branding Bale already
   fetches, cached per server so nothing changes colour after launch (tvOS does the same).
 - **Override** (owner 12-05): Settings → Accent colour (B.2 item 8) lets the viewer replace the server's accent with
   one from the palette below. Per profile, stored locally by Bale (Silo profiles carry no accent); "Server" is the

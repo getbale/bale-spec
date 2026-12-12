@@ -136,7 +136,7 @@ colors:
 accent: # Draft (§2.2). Surface names are paths in colors.
   source: branding.accent_color
   formats: ["#rgb", "#rrggbb"]
-  default: "#2BB3E8"
+  default: "#E3B54B" # Bale gold, the wordmark colour (owner 12-11)
   surfaces: [page_background, surface.panel, surface.dialog]
   include_tinted_surfaces: true
   lighten_toward: "#FFFFFF"
