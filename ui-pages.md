@@ -81,7 +81,7 @@ the source name: "IMDb 8.0 · TMDB 7.9" (owner 12-08).
 
 Details line, every page with the info box: "<credit> · <audio language> <channels> · Subtitles off|<language>
 · HD|4K", parts the page doesn't know are left out (a landing may not know the default audio or subtitle track); never
-codec names (EAC3, AC3, AAC…), which stay in the selectors and badges. Focus on landings: the info box (synopsis
+codec names (EAC3, AC3, AAC…), which stay in the selectors and badges. When the line is too long, the playback parts (audio, subtitles, quality) always show whole and the credit gives way: it ends in "…" just before its separator (owner 12-12: the video details matter most). The line's total width is still open (owner 12-12); until decided it keeps the synopsis width. Focus on landings: the info box (synopsis
 included) is not focusable; only Detail's synopsis opens the reader.
 
 ## B.2 Pages
