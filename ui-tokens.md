@@ -42,7 +42,7 @@ Roku's step of 3 makes every position whole at 720p; the generator checks it. De
 | Card badges | from the server's card-overlays document × card width ÷ 185 (§2.3 rule 5); no Bale tokens | — |
 | Menu panel width | 128u | 256 |
 | Aspects | posters 2:3, wide cards 16:9, cast photo square | |
-| Counts | hero synopsis 2 lines; one text line under every card (cast: name + role) | |
+| Counts | hero synopsis 2 lines; one text line under every card (cast: two centred lines, name then role) | |
 
 **Font:** Inter (Inter Variable, bundled) for every text style, including text inside buttons and text boxes. Inter is
 the app-wide default font, so a control that names no font still gets Inter and nothing falls back to a system font

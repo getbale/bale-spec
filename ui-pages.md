@@ -12,7 +12,7 @@ references such as "B.2 item 7" or "§2.3 rule 4" still name the same text.
    S, synopsis (2 lines, half the content width), S, metadata, M, logo slot. Logo slot = space down from the top
    bar's bottom + M, max 40u, identical on every page, so the hero never moves. Every band keeps its place when
    its text is empty or short (no synopsis: the details line stays on its own line, nothing moves up).
-2. One line of text under every card (cast: name + role). Detail's action row (owner 12-06): Play/Resume always
+2. One line of text under every card; cast cards carry two centred lines, name then role (as the renders and C# draw them). Detail's action row (owner 12-06): Play/Resume always
    carries its label (and its time left); every other action (Restart, Trailer, Watchlist, "…") is labelled only
    while focused, see "Action row" below. Overflow (audio, subtitles, quality, mark watched) in "…", opened as a panel
    on the right content edge, bottom level with the buttons.
@@ -42,7 +42,7 @@ below it stays L. No progress: plain white button.
 Action row (owner 12-06; renders: a movie and a series page in English and Ukrainian, focus on Play, Trailer and
 Watchlist; option C of three). The row starts on the content edge with Play/Resume: a white button of button height
 with its icon, its label (upstream `detail_playEpisodeCode` / `detail_resumeEpisodeCode` wording) and, when resuming,
-the time left in secondary ink, the progress tint above; always fully labelled. Every other action is a circle of
+the time left in #555555 (secondary ink on the white button; the dark-surface secondary would vanish), the progress tint above; always fully labelled. Every other action is a circle of
 button height (the rest fill, its icon centred) and expands into a labelled pill only while it has focus: icon at the
 circle's own inset, S gap, the label (`detail_startOver`, `catalog_extra_trailer`, `detail_watchlist`), the Play
 button's side padding, growing away from Play (mirrored in RTL); the buttons after it slide along, Play never moves.
