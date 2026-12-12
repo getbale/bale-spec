@@ -237,8 +237,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    - **RTL** (ar, iw): the header lines, strip and picker mirror (the slide direction follows reading order); no size
      changes. Part of the app-wide RTL pass (§B.7 open), not a Calendar-only change.
 7. **Person.** Plain background (no title backdrop, the page is about the person); the info box with the round
-   photo in the logo slot and the name beside it, birth details, 2-line bio (opens in full), details line ("Actor ·
-   N titles in your library"); first row "In Your Library" with type filter pills on the heading line (All N first,
+   photo in the logo slot and the name beside it, birth details, 2-line bio (opens in full), details line ("N titles
+   in your library"; Silo sends no known-for department, so no "Actor ·"); first row "In Your Library" with type filter pills on the heading line (All N first,
    then Movies / Series / Music / Audiobooks only when nonzero, as Bale already loads them). Silo returns library
    titles only, so no not-in-library cards. The bio opens in full like Detail's synopsis (PM-Movie-2): Up from the
    first row focuses it, Select opens the reader (name, birth line, full bio, Close). States (12-07, no render):
