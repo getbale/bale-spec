@@ -12,7 +12,7 @@ references such as "B.2 item 7" or "§2.3 rule 4" still name the same text.
    S, synopsis (2 lines, half the content width), S, metadata, M, logo slot. Logo slot = space down from the top
    bar's bottom + M, max 40u, identical on every page, so the hero never moves. Every band keeps its place when
    its text is empty or short (no synopsis: the details line stays on its own line, nothing moves up).
-2. One line of text under every card; cast cards carry two centred lines, name (semibold) then role (regular), as the renders and C# draw them (weights: owner 12-12). Detail's action row (owner 12-06): Play/Resume always
+2. One line of text under every card; cast cards carry two centred lines, name (semibold) then role (regular), as the renders and C# draw them (weights: owner 12-12). A person card with no role line (Search's People row, and any other row of people without roles) lets the name wrap into that line's room: up to two lines, then "…"; with a role the name stays on one line (owner 12-12: wrap whenever the card has room, never taller than a cast card). Detail's action row (owner 12-06): Play/Resume always
    carries its label (and its time left); every other action (Restart, Trailer, Watchlist, "…") is labelled only
    while focused, see "Action row" below. Overflow (audio, subtitles, quality, mark watched) in "…", opened as a panel
    on the right content edge, bottom level with the buttons.
