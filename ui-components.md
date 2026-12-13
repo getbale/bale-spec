@@ -39,7 +39,9 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
   `ui.title_art` rule) instead of cropping the portrait poster. The episode rail on Detail: (1) the episode's still;
   (2) the series' logo centred over the series' wide art, filling the card blurred 16 px and dimmed to 40 %; (3) the
   logo over the series' blurred poster (Calendar step 3); (4) the logo on the card's rest fill; (5) the empty card.
-  A still hidden by the profile's spoiler setting counts as no still. With `ui.title_art` off the rail skips 2–4.
+  A still hidden by the profile's spoiler setting counts as no still. With `ui.title_art` off, step 2 draws
+  without the logo (the series' wide art alone, still blurred 16 px and dimmed to 40 %, so it never reads as a
+  still or repeats the backdrop sharp; owner 12-12, render ep-art C) and 3–4 are skipped.
   Trailer and extras rows keep their own stills.
 - **Card loading state:** before its image arrives a card is its final shape and size, from the row's card
   shape (wide rows wide, poster rows poster), at its corner radius, filled flat with the panel surface (#1C1E23);
