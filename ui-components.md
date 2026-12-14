@@ -201,5 +201,7 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
 - **Top-bar menu** (tvOS dropdowns): no scrim, 120 ms fade and scale both ways,
   mono spaced uppercase header, leading icons; library menus show the library column and the section flyout at once
   (flyout follows after 150 ms rest, Right enters it); For You order Watchlist, Favorites, Recommendations; Up at
-  the first row and Back return to the tab; Down past the last row goes to the page content. The section column's
+  the first row returns to the tab with the menu still open as a preview, Back returns to the tab and closes it
+  (owner 12-14); the menu's tab stays expanded, without the focus outline, while focus is in its menu; Down past
+  the last row goes to the page content. The section column's
   first row aligns with the focused library row, as on tvOS.

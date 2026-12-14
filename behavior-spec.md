@@ -101,8 +101,9 @@ Pages react to abstract inputs. Each platform maps its keys to them (§12).
 - **TB-4 Menu states:** `closed` → `preview` (opened by resting on a tab for TM-4; the bar keeps focus) →
   `entered` (Down or Select; the menu owns focus, the rest of the bar is inert). Moving to another tab closes a
   preview. (tvOS "Top Menu Ownership")
-- **TB-5** In an entered menu: Up past the first item returns to its tab; Down past the last closes it and enters
-  the page content; Select closes it and focuses the destination; Back returns focus to the tab, then closes.
+- **TB-5** In an entered menu: Up past the first item returns to its tab and leaves the menu open as a preview
+  (TB-4; owner 12-14, decisions #29: tvOS closes it here); Down past the last closes it and enters the page
+  content; Select closes it and focuses the destination; Back returns focus to the tab, then closes.
   Focus moves before the menu closes, so nothing is ever left focused on a closed menu. (tvOS l.238–256)
 - **TB-6 Choosing a page** from the bar or a menu enters it at its entry place (PM-*-1), scrolled to the top.
 - **TB-7 Bar state** (owner 12-04): the bar is *focused* while focus is on a bar element (tab, Search, profile) or
@@ -110,7 +111,9 @@ Pages react to abstract inputs. Each platform maps its keys to them (§12).
   TM-13; the look of each state is `ui-spec.md` B.4 Top bar. The current page is the bar's selected tab in both
   states. (tvOS dims the bar the same way: `isMenuFocused || openPanel != nil`.)
 - **TB-8 Icon bar** (owner 12-05): Left/Right move through the tab group in order (Search, Home, library tabs, For
-  You, Calendar), then the profile button; only the focused tab shows its label (`ui-spec.md` B.4 Top bar). The
+  You, Calendar), then the profile button; only the focused tab shows its label (`ui-spec.md` B.4 Top bar), and
+  the tab whose menu is open (preview or entered) keeps its label while focus is in that menu (owner 12-14,
+  decisions #29), drawn without the focus outline, so the group does not re-centre under the open menu. The
   expand and collapse use the focus change's TM-1, together with the group's re-centring. Search is a tab like the
   others: Select opens the Search page.
 - **TB-9 Back bar** (owner 12-05): the wordmark plus one Back button where the profile button sits (`ui-spec.md`
