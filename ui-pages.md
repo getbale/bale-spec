@@ -18,11 +18,8 @@ references such as "B.2 item 7" or "§2.3 rule 4" still name the same text.
    on the right content edge, bottom level with the buttons.
 3. Backdrop (tied to the grid): with C = content width and CL = content left (§2.3 rule 1; not the L gap), it spans from x = CL + snap(C/4) (where the horizontal scrim stops
    being opaque, so no hidden pixels are decoded) to the right screen edge, and from the top edge to the first-row
-   line + 4M (Xbox: x 267–960, 693 epx wide). Fade (owner 12-15, render D; replaces the
-   horizontal and vertical scrims, which met in a square corner): one oval centred on the backdrop's top-right corner (the
-   screen's right edge, top), radii = the backdrop's width and height. Inside 30 % of the way out the art is clear; from
-   there the page background rises on a smoothstep (3t² − 2t³) to opaque at the oval, and stays opaque outside it, so the
-   backdrop's left and bottom edges are never seen.
+   line + 4M (Xbox: x 267–960, 693 epx wide). Scrims: horizontal scrim opaque to CL + C/4, 60 % at CL + C/2,
+   clear at CL + 3C/4 (each snapped); vertical scrim clear to the details line, 85 % at the first-row line, opaque 4M below it.
    Person pages use no backdrop.
 
 Xbox numbers: first-row line 314.5; logo 72.5–138.5, metadata 154.5, synopsis 178.5–210.5, details 218.5,
