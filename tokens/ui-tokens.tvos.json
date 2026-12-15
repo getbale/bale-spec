@@ -42,8 +42,9 @@
       "color": "#000000"
     },
     "backdrop": {
-      "middle_alpha": 0.6,
-      "row_alpha": 0.85
+      "clear_radius": 0.3,
+      "curve": "smoothstep",
+      "fade": "ellipse"
     },
     "badge_ground": {
       "alphas": [
@@ -366,12 +367,8 @@
       ]
     },
     "backdrop": {
-      "clear_from_x": 1394,
-      "clear_through_y": 425,
       "height": 745,
       "left": 526,
-      "middle_scrim_x": 960,
-      "row_scrim_y": 617,
       "width": 1394
     },
     "calendar": {

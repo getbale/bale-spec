@@ -265,10 +265,16 @@ SVG={'play':"<path d='M7 4.5v15l12-7.5z' fill='currentColor'/>",'restart':"<path
 ico=lambda n,s=None: f"<svg width='{s or TOK["button_icon_size"]}' height='{s or TOK["button_icon_size"]}' viewBox='0 0 24 24' style='flex:none'>{SVG[n]}</svg>"
 DOT=" &nbsp;·&nbsp; "
 def backdrop(o, item):
-    middle, clear = (float(P["backdrop"][key]) for key in ("middle_scrim_x", "clear_from_x"))
+    # B.1 (owner 12-15, render D): one oval fade from the backdrop's top-right corner, radii = the backdrop's width and
+    # height; clear inside clear_radius, then page background on a smoothstep to opaque at the oval and beyond it.
+    fade = COLORS["backdrop"]
+    inner = float(fade["clear_radius"])
     o.append(artwork(item.get("backdrop"), f"right:0;top:0;width:{BACKDROP_WIDTH}px;height:{BACKDROP_BOTTOM}px;object-fit:cover;object-position:right top", "a"))
-    o.append(f"<div class=a style='inset:0;background:linear-gradient(90deg,{PAGE_BG} {BACKDROP_LEFT}px,{rgba(PAGE_BG, COLORS["backdrop"]["middle_alpha"])} {middle}px,{rgba(PAGE_BG, 0)} {clear}px)'></div>")
-    o.append(f"<div class=a style='inset:0;background:linear-gradient(180deg,{rgba(PAGE_BG, 0)} {IB['details'][0]}px,{rgba(PAGE_BG, COLORS["backdrop"]["row_alpha"])} {LINE}px,{PAGE_BG} {BACKDROP_BOTTOM}px)'></div>")
+    stops = []
+    for i in range(17):
+        t = i / 16
+        stops.append(f"{rgba(PAGE_BG, round(t * t * (3 - 2 * t), 4))} {(inner + (1 - inner) * t) * 100:.2f}%")
+    o.append(f"<div class=a style='inset:0;background:radial-gradient(ellipse {BACKDROP_WIDTH}px {BACKDROP_BOTTOM}px at {W}px 0px,{','.join(stops)})'></div>")
 @cache
 def lucide_paths(name):
     svg = Path(__file__).with_name("icons") / "lucide" / f"{name}.svg"

@@ -132,7 +132,9 @@ colors:
     alphas: [0.85, 0.60, 0]
     height_in_badges: 3
   edge_fade: {opaque_alpha: 1, clear_alpha: 0, interpolation: linear}
-  backdrop: {middle_alpha: 0.60, row_alpha: 0.85}
+  # Backdrop fade (B.1, owner 12-15 render D): one oval from the backdrop's top-right corner, radii = backdrop width
+  # and height; clear inside clear_radius of the way out, then page background rising on a smoothstep to opaque at the oval.
+  backdrop: {fade: ellipse, clear_radius: 0.30, curve: smoothstep}
 accent: # Draft (§2.2). Surface names are paths in colors.
   source: branding.accent_color
   formats: ["#rgb", "#rrggbb"]
@@ -219,10 +221,6 @@ pages:
     left: "content_left + snap(content_width / 4)"
     width: "W - backdrop.left"
     height: "first_row_line + 4 * gap.M"
-    middle_scrim_x: "content_left + snap(content_width / 2)"
-    clear_from_x: "content_left + snap(3 * content_width / 4)"
-    clear_through_y: "info.details.top"
-    row_scrim_y: "first_row_line"
   grid:
     title:
       bottom: "info.logo.bottom"
