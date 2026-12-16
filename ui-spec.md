@@ -114,12 +114,13 @@ reading only.
 | Grid pages (CatalogGrid), Search, Shell top bar | yes |
 | Library Collections | yes (B.2 item 2, owner 12-07; console-checked 0.2.989) |
 | Person | yes |
+| Request Detail | yes (B.2 item 11, owner 12-16) |
 | Overlays (§B.3) | yes |
 | Calendar | yes (provisional; always on, no preview gate) |
 | Settings | yes (console-checked 0.2.985) |
 
 Loading (B.4 Loading, approved 12-07): built, no platform rings left. Player buffering shows the bar on the timeline's line
-(console-checked 0.2.990, with and without the controls up). Until Request Detail is specced, a Bale mark stands in for its page skeleton.
+(console-checked 0.2.990, with and without the controls up). Request Detail uses Detail's skeleton (ui-pages B.2 item 11).
 
 Once every page reads `LayoutTokens`, a build check fails on literal layout sizes in XAML.
 

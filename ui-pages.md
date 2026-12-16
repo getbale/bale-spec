@@ -438,3 +438,29 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      the last row. Focus enters on 5. Digits typed on a keyboard work too. Back cancels; there is no Cancel button.
    - **Remember offer** after the first pick: the standard dialog, "Open {name} automatically?", "Ask every time"
      and "Remember".
+11. **Request Detail** (owner 12-16, "build it as rendered"; renders x-request-new, -pending, -follow, -rail; generator
+    `ui-layout-request.py`; decisions #34). A title that is not in the library, opened from Requests, Search or a
+    request rail. It is the movie Detail page (B.1: backdrop and scrims, back bar, info box, rails) with the request
+    parts in place of playback; nothing else moves.
+    - **Info box:** logo or text title as Detail; metadata line (year · runtime · rating · genre · ratings chips);
+      synopsis (opens the reader as Detail's); details line = credit ("Directed by X", "Created by A, B"), then the
+      request facts, separated by the details dot: your own request "Requested <day> · <quality summary>"; someone
+      else's "Requested by another member"; an ended request its status and reason ("Declined · <reason>",
+      "Failed · <reason>"). The credit gives way first, as on Detail. No audio, subtitle or file parts.
+    - **Action row** (B.1 Action row geometry, starting on the content edge). First place, always labelled:
+      - nothing requested: white **Request** (`plus`); while sending, the same button reads **Requesting…** and
+        takes no input; after an ended request **Request Again** (`rotate-ccw`);
+      - in the library: white **Open in Library** (`film`), which opens the title's Detail page;
+      - a request in progress: the **status pill** in the rest fill (not white), icon + the status's long label
+        ("Requested · Pending" with `clock`, "On the way" with `download`; "Not confirmed yet" while the server has
+        not confirmed a send). It is information: it takes no focus.
+      Second place, only when it applies, in the rest fill and **always labelled** (a deliberate difference from
+      Detail's circles: these actions are rare and must read without moving focus): **Cancel request** (`x`), only
+      while your own request is pending; **Notify me when available** / **Stop notifying me** (`bell` / `bell-off`),
+      only when someone else requested it and the server supports following. The two never show together.
+    - **More like this:** one poster rail (the Detail rail size) on the first-row line; posters carry no file badges,
+      only the in-library check (B.1). It never scrolls the page: the info box stays in place (Detail's rail-swap
+      layout with one rail). No recommendations: no heading, nothing below the action row.
+    - **Loading and errors:** Detail's skeleton until the title loads; a failed load shows the standard error with
+      Retry (ST-2); a failed Request, Cancel or Follow leaves the row as it was
+      and puts its message (Destructive) last in the details line until the next action.

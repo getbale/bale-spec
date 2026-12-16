@@ -209,6 +209,21 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   pill height + S); only the chosen card has the disc. Press and hold an episode opens its menu: Resume or Play,
   Play from the start (when started), watchlist, watched. (Mockup: getbale/mobale `docs/mockups/episode-tap.png`.)
 
+### Request Detail (owner 12-16; `ui-pages.md` B.2 item 11)
+- **PM-Req-1** synopsis [when it has text] → actions → More like this. Page entry: the first focusable action
+  (Request, Request Again, Open in Library, Cancel request, Notify me); when the row has none (status pill only), the
+  first rail card; with no rail either, the synopsis; with nothing focusable, the back bar.
+- **PM-Req-2** Up from the actions goes to the synopsis (reader as PM-Movie-2). Left/Right move along the focusable
+  actions and stop at the row's ends; the status pill is skipped. Down from the actions goes to the rail's remembered
+  card, else its first; Up from the rail returns to the remembered action, else the entry action.
+- **PM-Req-3** Select on Request sends one request (one at a time); the button reads Requesting… and ignores
+  input until the server answers, then the row is rebuilt from the answer and focus stays in its place (the status
+  pill being unfocusable, focus moves to the next focusable action, else the rail, as PM-Req-1). Cancel and Notify
+  act at once, without a dialog (as tvOS `RequestDetailView`); a failure leaves the row unchanged and shows its message (B.2
+  item 11) until the next action.
+- **PM-Req-4** Select on a rail card opens that title: its Detail page when it is in the library, else its Request
+  Detail (pushed; Back returns to the card). The rail never scrolls the page (B.2 item 11).
+
 ### Calendar (day view; sliding strip and picker, owner 12-05; provisional, see `ui-spec.md` B.2 item 6)
 Layout: `ui-spec.md` B.2 item 6.
 - **PM-Cal-1** top bar → button line [month button] → day strip [selected day] → day grid [first card]
@@ -427,7 +442,7 @@ None open.
 ## 15. Not covered yet
 
 Text input and on-screen keyboard focus; long-press menus on non-touch remotes (touch: §12, PM-Series-8); focus when the focused item is removed while an overlay is
-open; Requests pages. Add rules here before building those.
+open; the Requests list pages (Request Detail: §6 PM-Req). Add rules here before building those.
 
 ## 16. Platform tiers
 
