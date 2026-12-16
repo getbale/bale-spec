@@ -33,9 +33,11 @@ Generator: `docs/ui/ui-layout-overlays.py`.
 5. **Player Options shelf** (owner 12-16, decision 33): Options (its button or Menu) opens a shelf along the bottom of
    the picture instead of a card. The timeline and the button row stay where they are, with the Options disc
    focused while the shelf is open; the shelf takes the title block's place above the timeline, over a shade from
-   clear to 82 % black that starts about half-way up the picture. Bottom-up: the tab's content ends one M above the
-   timeline; the tab line sits one TAB_H above the content (caption size, capitals, tracked; the open tab white with a
-   1u underline, the others tertiary). Tabs Info · Stats · Video · Audio · Subtitles · Chapters, empty ones hidden.
+   clear to 82 % black that starts about half-way up the picture. The shelf uses the player controls' side edges (the
+   timeline's), not the page content edges. Bottom-up: the tab's content ends one M above the timeline; the tab line
+   (caption size, capitals, tracked; the open tab white with a 1u underline, the others tertiary) ends with its
+   underline one M above the content's top, plus the focus ring's reach when the content's items have a ring (owner
+   12-16, console .165: a closer line touched the chapter ring). Tabs Info · Stats · Video · Audio · Subtitles · Chapters, empty ones hidden.
    - **Info:** the title block itself (eyebrow, title), then one facts line (length · resolution · route · codecs ·
      audio · subtitles) and "Ends at" in caption tertiary.
    - **Stats:** a three-column label/value grid, three rows of 12u (label tertiary, value right-aligned with tabular
