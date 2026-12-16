@@ -202,6 +202,12 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
 - **PM-Series-5 After an episode finishes,** Back from the player focuses the next episode, crossing into the next
   season when it was the season's last; Specials never come next. A partly watched episode keeps focus.
   (owner 12-03; Roku l.1797)
+- **PM-Series-8 Episode rail on touch** (touch screens only; the focus rules above are unchanged; owner 12-15 via Mobale,
+  as Silo's iOS and Android phone apps do). A tap on an episode chooses it: Play, the synopsis ("N. Title" and the
+  episode's overview) and More's "Play from the start" follow the chosen episode. A tap on the chosen episode plays
+  it. The chosen card shows a 2 px accent outline (offset 3) and a play disc in the middle of its still (diameter:
+  pill height + S); only the chosen card has the disc. Press and hold an episode opens its menu: Resume or Play,
+  Play from the start, watchlist, watched. (Mockup: getbale/mobale `docs/mockups/episode-tap.png`.)
 
 ### Calendar (day view; sliding strip and picker, owner 12-05; provisional, see `ui-spec.md` B.2 item 6)
 Layout: `ui-spec.md` B.2 item 6.
@@ -390,6 +396,7 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 | Menu/Options | Menu | | |
 | shoulders / triggers | LB/RB, LT/RT | Page Up/Down | player (IN-4); Calendar week jump and picker paging (PM-Cal-2, PM-Cal-6). TV remotes have none: rules that use them must work without them |
 | player stats | View | I | debug readout |
+| tap / press and hold (touch screens) | | | tap = Select on that spot; press and hold = Menu/Options on it (PM-Series-8) |
 
 (Other platforms add their column when they need one: tvOS Siri Remote, Roku remote.)
 
@@ -419,7 +426,7 @@ None open.
 
 ## 15. Not covered yet
 
-Text input and on-screen keyboard focus; long-press menus; focus when the focused item is removed while an overlay is
+Text input and on-screen keyboard focus; long-press menus (beyond touch episodes, PM-Series-8); focus when the focused item is removed while an overlay is
 open; Requests pages. Add rules here before building those.
 
 ## 16. Platform tiers
