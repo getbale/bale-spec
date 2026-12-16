@@ -274,7 +274,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      Buffer ahead ›, Deinterlacing ›, Deinterlaced frame rate ›; *Episodes* Auto-play next ›, Ask if still watching
      after… ›, Next up ›, Skip intros ›, Skip credits › (Auto-play next and Skip credits: Use profile setting / On /
      Off; with the first, the value reads the effective one, e.g. "Profile setting · On"); *Skip buttons* Back ›, Forward ›.
-   - **Audio:** Audio language ›, Lossless audio, TrueHD / Atmos; passthrough rows join here later.
+   - **Audio:** Audio language ›, Lossless audio, TrueHD / Atmos; Dolby and DTS sound › (owner 12-16, from Mobale:
+     values "On this phone" (default; the platform's word for the device) / "On the server", description "Phones
+     can't play Dolby or DTS sound, so it's converted. Choose where."; per device, not synced to the profile; shown
+     only where the app can't decode Dolby and DTS itself, so they have to be converted somewhere; Bale on Xbox
+     doesn't show it); passthrough rows join here later.
    - **Subtitles:** When to show subtitles ›, Subtitle language ›, Forced subtitles; *Look* a sample line that
      follows the settings (as tvOS and Bale v1), Use Xbox caption settings (the console's caption style, Settings →
      Accessibility → Closed captions), Keep look on this Xbox only (not synced to the profile; locked while the
