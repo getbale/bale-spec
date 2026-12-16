@@ -19,6 +19,9 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    audio, subtitles, quality): a panel 128u wide, right-anchored on the content edge, as tall as its rows, bottom level with the button
    that opened it; capped so it never rises past the safe top from there (long lists must not take the screen), showing whole rows plus a faded half row as the more-above/below hint; the header shows the count;
    focus scrolls the list row by row, rows 24u in two lines, the choice on top (body) and its details below (caption, tertiary colour, never cut off unless longer than the row) or one line 20u when a row has no details, with › or ✓ on the right; a focused row's corner radius is half its height, like every pill, drill-in with a "‹ Title" header, 40% scrim.
+   A menu opened from a header pill (the grid pages' Sort and Filter, the Calendar's filter) hangs below it instead:
+   right edge on the content edge, top one S under the pill line, capped at the safe bottom the same way (owner 12-15,
+   decision 31: the grid pages' Sort and Filter panels are plain menus; no centred library panel, eyebrow or one-line values).
 4. **Card menu** (Menu on a card): the same panel, anchored to the focused card instead of a button: its left
    edge one M gap right of the card (or its right edge one M gap left of the card when that side has no room inside
    the content edges), its top level with the card's top, moved up only as far as needed to end on the safe bottom,

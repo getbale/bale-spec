@@ -31,7 +31,7 @@ Roku's step of 3 makes every position whole at 720p; the generator checks it. De
 | Gaps S / M / L | 4u / 8u / 12u | 8 / 16 / 24 |
 | Text caption / body / heading / page title / dialog title | 5u / 6u / 8u / 12u / 10u | 10 / 12 / 16 / 24 / 20 |
 | Line heights caption, body / heading / page title / dialog title | 8u / 10u / 14u / 12u | 16 / 20 / 28 / 24 |
-| Eyebrow (small all-caps label: shelf name, Sort/Filter panel "FILTER BY", library menu headers; owner 12-08) | Inter regular, caption size, uppercase, tracking 0.26 em, text quaternary; each label keeps its own size where a page says so. Only shipped fonts: Consolas, named before, is not on the console and fell back to Segoe UI | 10 |
+| Eyebrow (small all-caps label: shelf name, library menu headers; owner 12-08) | Inter regular, caption size, uppercase, tracking 0.26 em, text quaternary; each label keeps its own size where a page says so. Only shipped fonts: Consolas, named before, is not on the console and fell back to Segoe UI | 10 |
 | Button, menu row | 20u | 40 |
 | Button icon box (= body text, so the glyph sits near the cap height) | 6u | 12 |
 | Tab, pill, top bar | 14u | 28 |
@@ -132,7 +132,7 @@ destructive red and card badges never take the accent.
    card on the right is just the next card in its slot; it lives only in the margin, so a TV that crops the margin
    loses only the hint.
    Vertical lists (owner 12-08, render x-accounts-scrolled-deep): a list that scrolls between a fixed title and a
-   fixed footer or the safe bottom (Settings panes, Accounts, Customize Home, pickers, the grid pages' Sort and Filter panels) clips at the first-row line
+   fixed footer or the safe bottom (Settings panes, Accounts, Customize Home, pickers) clips at the first-row line
    less S and at the footer's top less S, and fades across 3/4 of a row pitch inside that clip, linear, only on a
    side that has rows beyond it (no fade at rest at the list's start or end). Focus scrolling keeps the focused
    row and its ring out of the fade band. All of it stays inside the safe area.
