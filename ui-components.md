@@ -30,6 +30,29 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    On touch screens press and hold on a card opens it (a tap opens the item), with Play or Resume, Play from the
    start (when started) and Go to movie/series above the usual rows; episodes have no watchlist row (Mobale, since its
    first build; mockup getbale/mobale `docs/mockups/states.png`).
+5. **Player Options shelf** (owner 12-16, decision 33): Options (its button or Menu) opens a shelf along the bottom of
+   the picture instead of a card. The timeline and the button row stay where they are, with the Options disc
+   focused while the shelf is open; the shelf takes the title block's place above the timeline, over a shade from
+   clear to 82 % black that starts about half-way up the picture. Bottom-up: the tab's content ends one M above the
+   timeline; the tab line sits one TAB_H above the content (caption size, capitals, tracked; the open tab white with a
+   1u underline, the others tertiary). Tabs Info · Stats · Video · Audio · Subtitles · Chapters, empty ones hidden.
+   - **Info:** the title block itself (eyebrow, title), then one facts line (length · resolution · route · codecs ·
+     audio · subtitles) and "Ends at" in caption tertiary.
+   - **Stats:** a three-column label/value grid, three rows of 12u (label tertiary, value right-aligned with tabular
+     figures), nine values a page. The readout is split into pages of nine in a fixed order (stream: route, container,
+     codecs, size, frame rate, range, audio, subtitles; health: status, rate, throughput, bitrate, buffering, dropped,
+     missed, stalls; display: mode, HDR output, tone map, backend, engine, decoder, late frames, time); pages carry no
+     names. At the right end of the tab line "‹ n / N ›" and one dot per page (the current one white). Down from the
+     tab lands on the grid; Left/Right on the grid flips pages and stops at the ends; Up returns to the tab. Values
+     refresh once a second.
+   - **Video, Audio, Subtitles:** one row of pills (§B.4 Pills), the playing track (or the setting's value) selected;
+     the row scrolls sideways with focus and fades at the right content edge when more follow. Video's pill shows its
+     value ("Auto-play next · On"; Select toggles it) with a one-line caption hint beside it.
+   - **Chapters:** one row of 16:9 thumbnails 56u wide (Silo's chapter images; a plain tile without one), number and
+     start time on a bottom gradient of the art, focus ring as on cards; Select seeks and closes the shelf.
+   Keys as before: Left/Right walk the tabs and stop at the ends, Down from a tab lands on the selected item, Up from
+   the content returns to its tab, Back closes the shelf and focus returns to the Options disc. The subtitle layer
+   stays hidden while the shelf is open.
 
 ## B.4 Components
 
