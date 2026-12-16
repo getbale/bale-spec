@@ -27,6 +27,9 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    the content edges), its top level with the card's top, moved up only as far as needed to end on the safe bottom,
    and capped like any menu. Reader facts use the hero's metadata formatter; parts the card lacks (e.g. season
    count) come from the item detail when the reader loaded it.
+   On touch screens press and hold on a card opens it (a tap opens the item), with Play or Resume, Play from the
+   start (when started) and Go to movie/series above the usual rows; episodes have no watchlist row (Mobale, since its
+   first build; mockup getbale/mobale `docs/mockups/states.png`).
 
 ## B.4 Components
 
