@@ -52,6 +52,14 @@ S12:E24", "154 min left", each secondary label in turn): Bulgarian with Start Ov
 width (ends at about three-quarters of the screen); English with Start Over is about 485. Watchlist shows its state
 by its icon (`plus` / `check`), not by a label. Accessible name of every button = its label, also when collapsed.
 
+Audiobooks: coming soon (owner 12-17, until audiobook playback exists in Bale). An audiobook's Detail keeps its hero,
+metadata line and details line, but Play/Resume and Start Over give way to one white pill in Play's place and size:
+the label "Audiobooks coming soon" (Play's text style, no icon, no progress tint, no time left). Select on it does
+nothing (no player, no toast); focus enters on it; its accessible name is its label. Watchlist and "…" follow it as
+usual; "…" leaves out the playback rows (Audio, Subtitles, Edition, Version), keeping Favorite and Watched. Card
+menus on an audiobook (behavior-spec card menu, ui-components hold menu) leave out Play, Resume and Play from the
+beginning the same way. Every other page and route treats audiobooks as before.
+
 Rails swap in place (PROVISIONAL, owner 12-12; render review-rail-swap; to be confirmed on the console). On landings and Detail the info box stays and exactly one rail shows, its top on the first-row line, so one whole row always sits just above the safe bottom. Down/Up to the next rail: the current rail slides up (or down) and fades out under the info box while the next one slides into the same place; rails never stack and never show cut. A large block that is not a rail (Detail's Details facts, any section taller than the space under the info box) scrolls the whole page up instead, the info box leaving with it, and Up from its top brings the page back to the rail layout. Nothing shows below the focused rail (decisions #21).
 
 Details section (Detail's last section, shown with the other supporting sections as C# does; one focus stop with the synopsis's soft highlight, Select does nothing): label/value rows, label in caption size uppercase white 70 % 140 epx wide, value body text wrapping up to 4 lines then "…", rows S apart with a white 12 % hairline between them, the list half the content width. Rows in order: Director, Written by, Starring (owner 12-12: the full cast credit, top-billed first, so the names the details line cuts short are readable in full), Studio, Country, Genres, Released; a row with no value is left out.
