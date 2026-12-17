@@ -236,6 +236,7 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
 | E946 Info | action popover | `info` |
 | E77B Contact | Search and Detail person placeholder | `user` |
 | (none) | back bar's Back button (B.4 Back bar) | `undo-2` |
+| (none) | Detail "…" playback rows (12-17, owner via Mobale; touch layouts show them leading the row, the TV panel's rows stay text only unless the owner asks) | Audio `audio-lines`, Subtitles `captions`, Edition `layers`, Version `tv` |
 
 - **Profile menu** (owner 12-10; render x-signin-menu): the menu panel (§B.3 item 3: 128u wide, panel surface, corners,
   floating shadow) without scrim, right edge on the content edge, top one S gap under the top bar. Header: 14u
