@@ -386,6 +386,11 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   visible (never only while the page is still transparent or off screen) and stays until real content replaces it in
   place. Content already in memory shows at once with no placeholder. An interim image of another shape never stands
   in for a placeholder (owner 12-08: Calendar showed posters in wide cards; Collections built its skeleton unseen).
+- **ST-6 A page that can't draw shows the error state.** When a page's drawing layer fails to open (a Rust page on
+  Bale), the page shows the error state of ui-pages B.2 item 4 in the platform's plain controls: heading "This page
+  couldn't open", Retry (focused), which opens the page again; Back works as on the page. No second copy of the page
+  is kept as a fallback (owner 12-17, C# page deletion). The shell bar does the same on its own: it tries again on
+  the next page or resume.
 
 ## 10. Player
 
