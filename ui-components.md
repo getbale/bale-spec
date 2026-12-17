@@ -67,8 +67,9 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    it may stand out above and below the bar. On pages without a top bar (the player, sign-in and profile pages) the
    same card's top-right corner sits on the content edges' top-right corner. It never takes focus, never covers a
    focusable control, and is never the only place an error is told: a failed action keeps its caption line under the
-   control (B.2 item 4); a toast only adds to it. Width: as needed up to the space between the last tab and that
-   control; the first line always shows whole (it wraps to a second line if it must), the caption line ends in "…".
+   control (B.2 item 4); a toast only adds to it. Width: as needed up to the space between the last tab (title pages:
+   the wordmark) and that control, measured from the control at its focused width; without a top bar, up to half the
+   content width; the first line always shows whole (it wraps to a second line if it must), the caption line ends in "…".
    Shows 4 s, fades in and out over 150 ms (behavior-spec TM-17); a new toast replaces the one showing. Narrator
    reads it once as a polite live region. The old styles (the blue pill at the bottom centre, the dark box at the
    bottom left, the player's blue box at top left from Android TV) go.
