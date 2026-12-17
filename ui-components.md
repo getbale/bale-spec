@@ -28,10 +28,10 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    and capped like any menu. Reader facts use the hero's metadata formatter; parts the card lacks (e.g. season
    count) come from the item detail when the reader loaded it.
    On touch screens press and hold on a card opens it (a tap opens the item), with Play or Resume, Play from the
-   start (when started) and Go to movie/series above the usual rows. Episodes get the same rows in the same order
-   (Play/Resume, Play from the start, Go to series, watchlist, watched), and an episode's menu heading is the episode,
-   "14. Title", as on the series page's hold menu (owner 12-16 via Mobale; getbale/mobale d4d7049, mockup
-   `docs/mockups/episode-menu.png`; the earlier "no watchlist row for episodes" is dropped).
+   start (when started) and Go to movie/series above the usual rows. The watchlist is title-level (as Silo's web app,
+   `MediaItemMenu.tsx` canAddToPersonalLists): an episode offers no "Add to watchlist"; an episode already on the list
+   (added by another app) keeps "Remove from watchlist". An episode's menu heading is the episode, "14. Title", as on
+   the series page's hold menu (owner 12-16 via Mobale; getbale/mobale e5f62c0, mockup `docs/mockups/episode-menu.png`).
 5. **Player Options shelf** (owner 12-16, decision 33): Options (its button or Menu) opens a shelf along the bottom of
    the picture instead of a card. The timeline and the button row stay where they are, with the Options disc
    focused while the shelf is open; the shelf takes the title block's place above the timeline, over a shade from
