@@ -145,7 +145,7 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    (e.g. Clear filters) sits one M under the centred text block, which stays centred on the screen.
    **Errors** (owner 12-11) look the same on every page: the message is the heading, with no hint, and Retry is the
    action. A second action (Clear filters) sits one S under Retry. This covers a page or zone that failed to load,
-   the player's failed start, and the profile picker's failed load (owner 12-16). A failed *action* on a page
+   the player's failed start, and the profile picker's failed load (12-16). A failed *action* on a page
    that stays usable (switching account, Request, Cancel) is not an error state: its message is one Destructive
    caption line where the page shows it (Change account: under the title; Request Detail: the details line), and
    the viewer retries by acting again.
