@@ -14,7 +14,7 @@ references such as "B.2 item 7" or "§2.3 rule 4" still name the same text.
    its text is empty or short (no synopsis: the details line stays on its own line, nothing moves up).
 2. One line of text under every card; cast cards carry two centred lines, name (semibold) then role (regular), as the renders and C# draw them (weights: owner 12-12). A person card with no role line (Search's People row, and any other row of people without roles) lets the name wrap into that line's room: up to two lines, then "…"; with a role the name stays on one line (owner 12-12: wrap whenever the card has room, never taller than a cast card). Detail's action row (owner 12-06): Play/Resume always
    carries its label (and its time left); every other action (Restart, Trailer, Watchlist, "…") is labelled only
-   while focused, see "Action row" below. Overflow (audio, subtitles, version, mark watched) in "…", opened as a panel
+   while focused, see "Action row" below. Overflow (audio, subtitles, edition, version, mark watched) in "…", opened as a panel
    on the right content edge, bottom level with the buttons.
 3. Backdrop (tied to the grid): with C = content width and CL = content left (§2.3 rule 1; not the L gap), it spans from x = CL + snap(C/4) (where the horizontal scrim stops
    being opaque, so no hidden pixels are decoded) to the right screen edge, and from the top edge to the first-row
