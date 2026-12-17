@@ -465,6 +465,9 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 
 ## 14. Open questions for the owner
 
+- Player on TV: should it get previous/next episode buttons and the chapter cuts plus current chapter name on the
+  timeline, as the phone player now has (ui-components B.3 item 5, touch screens)? Today the TV jumps chapters with
+  the shoulders (PL-3) and lists them in the Options shelf.
 - Search: should Enter on the on-screen keyboard do something (close the keyboard and move focus to the first
   result)? Today it does nothing (TI-3), as in the XAML app.
 
