@@ -144,7 +144,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    (W/2, H/2), not in the area under the header; the header stays as on the full page. An empty state's one action
    (e.g. Clear filters) sits one M under the centred text block, which stays centred on the screen.
    **Errors** (owner 12-11) look the same on every page: the message is the heading, with no hint, and Retry is the
-   action. A second action (Clear filters) sits one S under Retry.
+   action. A second action (Clear filters) sits one S under Retry. This covers a page or zone that failed to load,
+   the player's failed start, and the profile picker's failed load (owner 12-16). A failed *action* on a page
+   that stays usable (switching account, Request, Cancel) is not an error state: its message is one Destructive
+   caption line where the page shows it (Change account: under the title; Request Detail: the details line), and
+   the viewer retries by acting again.
 5. **Search.** Field (half width) and type filters on one line (the result count as caption text after the field
    when it fits), results grid with the grid pages' rows. The People rail, when there is one, sits between the
    header and the results and scrolls away with them (it fades out at the header stop like any grid content), after
