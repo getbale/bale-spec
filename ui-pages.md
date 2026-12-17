@@ -469,9 +469,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
     top bar, backdrop and scrims, info box, rows); nothing else is its own.
     - **Hero:** the focused title's backdrop with the landing scrims (no tint, no wash of its own); the info box as a
       landing's: logo or text title in the logo slot, metadata line (year · Movie or Series · ratings chips), synopsis
-      (2 lines), details line = credit when known, then the request facts as Request Detail writes them (B.2 item 11:
-      "Requested <day> · <quality summary>", "Requested by another member", "Declined · <reason>", the status's long
-      label while in progress, "In your library" when it is). The button band stays empty, as on Home.
+      (2 lines), details line = credit when known, then the request facts. This page has no status pill, so the status
+      leads: your own request in progress "<status long label> · <quality summary>" ("Requested · Pending · 1080p",
+      "On the way · 4K"); someone else's "Requested by another member"; an ended request "Declined · <reason>" /
+      "Failed · <reason>" (as B.2 item 11); "In your library" when it is; nothing when nobody requested it. The day
+      stays on Request Detail. The button band stays empty, as on Home.
     - **Rows:** "Your requests" first (when there are any), then the server's discover rows in its order, each a
       poster rail with the landing row heading (no eyebrow). Posters carry no file badges, only the in-library check;
       one title line under each card (no year line). Rows scroll as a landing's.
