@@ -90,6 +90,26 @@ Pages react to abstract inputs. Each platform maps its keys to them (§12).
 - **FR-11 Late content never takes focus,** except the page's entry before the viewer's first key (PM-Home-2).
 - **FR-12 Disabled items are skipped** by moves and are never an entry target. (Android D §4)
 
+**Text fields** (12-17, from the Rust port R5; the XAML app's behaviour written down). Fields: the server address,
+Username, Password (sign-in), the profile name, the Search query.
+- **TI-1** Focus on a field makes it the one that types: keys typed (a keyboard, the on-screen keyboard) edit it.
+  The page opens with its first field active when focus starts there.
+- **TI-2** Select (A, Enter) on a field opens the on-screen keyboard (input scope: URL for the address, name for
+  Username and the profile name, password for Password, search for Search). A busy page (connecting, signing in,
+  saving) doesn't open it.
+- **TI-3** Enter while the keyboard is up: address → Connect; Username → Password; Password → sign in; profile
+  name → the keyboard closes, the name stays as typed; Search → nothing (results already follow typing; §14).
+- **TI-4** Back while the keyboard is up closes only the keyboard; a second Back within 400 ms is dropped.
+- **TI-5** While the keyboard is up it owns the gamepad; the page moves no focus.
+- **TI-6** Caret: Search always shows it; sign-in fields and the profile name show it only while the keyboard is up.
+  Left/Right move the caret only while the keyboard is up (in right-to-left text they swap, except in Password);
+  otherwise they move focus on the page.
+- **TI-7** Backspace and Delete remove a character, Home and End jump to the ends.
+- **TI-8** A field's change reaches the page as the text box's did (Search re-runs the query, Connect enables).
+- **TI-9** Password shows dots, and its text is never written to logs or debug output.
+- **TI-10** When focus leaves the field's page (the top bar, a dialog, a panel) no field types, and the keyboard
+  closes.
+
 ## 4. Top bar and menus (landing pages)
 
 - **TB-1** The bar shows on root pages (Home, libraries, For You and its Watchlist and Favorites, Calendar, Search;
@@ -445,11 +465,12 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 
 ## 14. Open questions for the owner
 
-None open.
+- Search: should Enter on the on-screen keyboard do something (close the keyboard and move focus to the first
+  result)? Today it does nothing (TI-3), as in the XAML app.
 
 ## 15. Not covered yet
 
-Text input and on-screen keyboard focus; long-press menus on non-touch remotes (touch: §12, PM-Series-8); focus when the focused item is removed while an overlay is open.
+Long-press menus on non-touch remotes (touch: §12, PM-Series-8); focus when the focused item is removed while an overlay is open.
 
 ## 16. Platform tiers
 
