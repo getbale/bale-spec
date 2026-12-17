@@ -73,6 +73,7 @@ The BALE wordmark is artwork, not UI text. Mixed-case labels next to icons use t
 | Top bar (B.4) | #2A2C31 pills 35 % / 70 % (focus in the page / in the bar), the current page's 45 % / 90 %; icons white, other tabs' 35 % at rest; focus = white outline 1u inside the pill; the current page's accent bar (accent mark) is the bar's only colour |
 | Accent gradient (owner 12-10) | accent backdrop at 40 %, radial: centre 30 % W / 10 % H, radii 120 % W × 90 % H, to clear at 70 % of the radius, over the page background; dithered; still and never animated. On every page with no backdrop of its own: sign-in pages, Who's watching, profile editor, Change account, Settings and its sub-pages (Accounts, Customize Home), the poster pages (grids, Search, Calendar, Person), and the empty and error states of pages that otherwise have a backdrop (Home, library landings, title pages, Requests; owner 12-11). It stays still while the page scrolls over it |
 | Progress tint (watched share inside the white primary button) | #C9CCD2 |
+| Hairline (12-17) | white 12 % (#1FFFFFFF), 1 physical px at every scale. Between rows that share one surface: the Detail Details rows (B.1) and, on touch screens that group Settings rows into one panel, between those rows (no line above the first or below the last). Bale's TV Settings rows are separate pills with a gap and have none |
 | Scrims: dialog / menu | black 62 % / 40 % |
 | Badge ground | the style's own fill; bare-text styles get the edge scrim (black 85 % → 60 % → 0 over 3 badge heights) |
 | Edge fade | one fixed mask per row/grid (§2.3 rule 4): opaque inside the safe area, linear to 0 across the margin to every screen edge, the same on all four sides; a capped menu's hint is half of the row it cuts, fading linearly from opaque to 0 |
@@ -101,6 +102,7 @@ destructive red and card badges never take the accent.
 | accent mark | dots, checks, progress fills, toggle tracks, the player's played timeline | 3:1 (WCAG non-text) |
 | accent tint | fill behind a selected, unfocused pill or tab | the stored accent at 20 % |
 | accent ink | a label or knob on a solid accent mark (toggle knob) | white or #141417, whichever contrasts more; black when neither reaches 4.5:1 |
+| swatch ink (12-17) | the check (and Server's reset icon) on a colour swatch in the accent choosers | white or #141417, whichever contrasts more with the swatch's own colour (not its derived mark) |
 | accent backdrop | the sign-in and profile backdrop tint | hue kept, saturation ≤ 0.7, brightness 0.45–0.8 (tvOS/Android TV clamp), then mixed toward the page colour until white text over it reaches 4.5:1 |
 
 - Over video or artwork the accent sits on a panel or scrim, or gets a dark halo (as the web player's timeline).

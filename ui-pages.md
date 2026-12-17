@@ -305,7 +305,7 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    43beecd9a): a panel of round swatches, no list and no colour names. In its order: "Server" (default; a neutral
    swatch with the reset icon, the server's "Theme default"), the eight `ACCENT_PRESETS` #4F46E5, #0EA5E9, #10B981,
    #F59E0B, #EF4444, #EC4899, #8B5CF6, #64748B, then "Custom" (a hue-wheel swatch; the server's Custom chip). Exactly
-   one swatch is selected, marked with a check (the server's rule: Server when nothing is stored, the matching
+   one swatch is selected, marked with a check in swatch ink (ui-tokens, 12-17) (the server's rule: Server when nothing is stored, the matching
    preset, else Custom); focus is the focus line around the swatch. One line under the swatches names the focused
    one: "Server · your server's colour", the preset's hex (the server's accessible name "Use accent #hex", so
    presets need no translated names), or "Custom". The sample (behavior-spec PM-Settings-3; owner 12-12, kept as
@@ -317,7 +317,7 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    TV-class browser is a preset grid; Bale opens a dialog panel of its own with the same idea (owner 12-07,
    render x-settings-custom): 12 Tailwind hues about evenly round the wheel (red, orange, amber, yellow, lime,
    green, teal, cyan, blue, indigo, purple, pink; no greys) × shades 400/500/600, 36 round swatches of tab height
-   with gap S, the title "Custom accent", one hint line, and the focused swatch's hex under the
+   with gap S (touch screens: gap = the platform's touch gap, each swatch keeping a 44-point touch area around it; 12-17, via Mobale, for 320-wide phones), the title "Custom accent", one hint line, and the focused swatch's hex under the
    grid. Left/Right change the hue, Up/Down the shade (vertical never wraps or shifts sideways); Select stores
    the colour and closes, Back closes without change. Focus enters on the stored colour, else the 500 of the
    first hue; the stored colour carries the check, focus the focus line. No hex entry. The contrast derivation

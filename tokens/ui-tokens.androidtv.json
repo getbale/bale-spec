@@ -88,6 +88,11 @@
       }
     },
     "focus_ring": "#FFFFFF",
+    "hairline": {
+      "alpha": 0.12,
+      "color": "#FFFFFF",
+      "width_px": 1
+    },
     "page_background": "#0C0D10",
     "pill": {
       "label_alpha": 0.6,

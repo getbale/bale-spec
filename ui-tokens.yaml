@@ -116,6 +116,7 @@ colors:
     picker_dim_alpha: 0.35
     picker_origin_alpha: 0.07
   progress_tint: "#C9CCD2"
+  hairline: {color: "#FFFFFF", alpha: 0.12, width_px: 1} # 1 physical px, never scaled: Details rows; rows grouped in one panel (12-17)
   top_bar: # B.4 Top bar (owner 12-05). Rest = focus in the page; focused = focus in the bar.
     pill: {color: "#2A2C31", alpha_rest: 0.35, alpha_focused: 0.70}
     current_pill: {alpha_rest: 0.45, alpha_focused: 0.90}
