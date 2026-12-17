@@ -60,6 +60,19 @@ Row headings on Detail show a count after the title when the row holds more item
 full list is already loaded (cast, trailers): body size, tertiary colour, one S gap. More Like This asks for twelve
 titles and carries no total, so it shows no count. A count never costs an extra request.
 
+Collections row on Detail (every client; owner 12-17 via Mobale; as Silo's web and Android `ItemCollectionsRow`,
+built in Bale since the C# Detail page). Only a movie or series page asks the server which collections hold the
+title (one read, after the hero; a failed read shows no row). Two forms:
+- **One collection** with other titles: the row's heading is the collection's name over up to 6 of its other titles
+  (Detail poster size, the title itself left out). The collection opens from the heading on touch screens (a tap,
+  with a trailing `chevron-right`) and from an Explore all card at the end of the rail on TV, where headings take no
+  focus. A preview title opens its Detail page.
+- **Several collections** (or one with no other titles): an "Also in" row of collection posters, every collection,
+  never capped; each opens its collection.
+Place: movies after Trailers & More, before More like this; series after Cast (tvOS TVSeriesDetailView). TV leaves out
+server collections whose library it doesn't show (as Home does); personal collections always stay. No row when no
+collection is left.
+
 Ratings on the metadata line (owner 12-08, option 3; renders rating4–6 in the 12-08 session): each score sits in a
 box in its source's own two colours (tokens colors.rating; height 7u, padding 2u, radius 1.5u, outline 0.5u inset in
 the source's contrast colour), the score in bold Inter, no star and no source name, the box replacing the old
@@ -116,6 +129,13 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    focused shelf stands out. Focus outside the grid (top bar): no name, nothing dimmed. A library with no shelves
    looks exactly like this page without them. Replaces the tvOS headings on their own line (owner chose this over
    them 12-08: those headings broke the two-full-rows rule and disappeared into the top fade).
+   **Touch screens** (phones; owner 12-17 via Mobale, getbale/mobale a42189b, mockups `docs/mockups/collections*.png`):
+   with no focus and no two-row rule, each named shelf gets a heading line over its collections in the Home row
+   heading style, in the server's order, and the collections on no shelf follow under "More collections" (no heading
+   when the library has no shelves). No shelf name on the title line and no dimming: both exist only for TV focus.
+   A **Collection** page on touch screens opens with a hero, as Silo's web (CollectionPageHero): the collection's
+   backdrop, the eyebrow "Collection", its name, its description (up to 3 lines, then "…"; left out when empty), then
+   a caption line "N titles" and the grid. No Shuffle for now. TV keeps the grid page above.
 3. **A–Z column.** Nothing at rest, so grids keep the rail size; the header carries a "Jump to letter" control, and
    Right from a row's last card opens the same column (behavior-spec PM-Grid-3). The column (All, #, A–Z) fades in
    at the right edge over the grid, as on the other clients. Column 20u wide, right edge on the content edge
