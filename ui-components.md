@@ -58,6 +58,21 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    the content returns to its tab, Back closes the shelf and focus returns to the Options disc. The subtitle layer
    stays hidden while the shelf is open.
 
+6. **Toasts** (owner 12-17, decision 37): a short message that needs no answer (request sent, a trailer
+   that can't open, "Press Back again to exit", the new-version notice, buffering notices). One style everywhere: a
+   card in surface.panel, corner radius 2u, the floating-surface shadow, a 1u accent-mark stripe down its left edge,
+   padding S × M; inside, an icon one body size tall in accent mark (`check` for done, `info` otherwise), gap S+1u,
+   then one bold body line (white) and an optional caption line (white 70 %). Place: in the top bar's row, vertically
+   centred on the bar, its right edge gap M left of the bar's rightmost control (the avatar, or Back on title pages);
+   it may stand out above and below the bar. On pages without a top bar (the player, sign-in and profile pages) the
+   same card's top-right corner sits on the content edges' top-right corner. It never takes focus, never covers a
+   focusable control, and is never the only place an error is told: a failed action keeps its caption line under the
+   control (B.2 item 4); a toast only adds to it. Width: as needed up to the space between the last tab and that
+   control; the first line always shows whole (it wraps to a second line if it must), the caption line ends in "…".
+   Shows 4 s, fades in and out over 150 ms (behavior-spec TM-17); a new toast replaces the one showing. Narrator
+   reads it once as a polite live region. The old styles (the blue pill at the bottom centre, the dark box at the
+   bottom left, the player's blue box at top left from Android TV) go.
+
 ## B.4 Components
 
 Shared components: a fix in one place fixes every screen (§1 rule 5). Code: MediaCard (`Themes/MediaCards.xaml`),
