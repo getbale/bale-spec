@@ -464,3 +464,16 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
     - **Loading and errors:** Detail's skeleton until the title loads; a failed load shows the standard error with
       Retry (ST-2); a failed Request, Cancel or Follow leaves the row as it was
       and puts its message (Destructive) last in the details line until the next action.
+12. **Requests** (owner 12-16, "build it as rendered"; renders x-requests-new, -pending; generator
+    `ui-layout-requests.py`; decisions #35). The page the profile menu's Requests opens. It is a library landing (B.1:
+    top bar, backdrop and scrims, info box, rows); nothing else is its own.
+    - **Hero:** the focused title's backdrop with the landing scrims (no tint, no wash of its own); the info box as a
+      landing's: logo or text title in the logo slot, metadata line (year · Movie or Series · ratings chips), synopsis
+      (2 lines), details line = credit when known, then the request facts as Request Detail writes them (B.2 item 11:
+      "Requested <day> · <quality summary>", "Requested by another member", "Declined · <reason>", the status's long
+      label while in progress, "In your library" when it is). The button band stays empty, as on Home.
+    - **Rows:** "Your requests" first (when there are any), then the server's discover rows in its order, each a
+      poster rail with the landing row heading (no eyebrow). Posters carry no file badges, only the in-library check;
+      one title line under each card (no year line). Rows scroll as a landing's.
+    - **Loading, empty, error:** the landing skeleton; empty: the standard empty state ("Nothing here yet", hint "Use
+      Search to find a movie or series to request"); error with Retry (ST-2).

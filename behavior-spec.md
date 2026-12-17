@@ -224,6 +224,13 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
 - **PM-Req-4** Select on a rail card opens that title: its Detail page when it is in the library, else its Request
   Detail (pushed; Back returns to the card). The rail never scrolls the page (B.2 item 11).
 
+### Requests (owner 12-16; `ui-pages.md` B.2 item 12)
+- **PM-ReqList-1** As a library landing (PM-Home-1, PM-Home-2): top bar → rows [remembered]; entry on the first card of
+  the first row. The rows carry no Explore all card. The hero follows the focused card after the landing dwell.
+- **PM-ReqList-2** Select on a card opens it: its Detail page when the title is in the library, else its Request Detail
+  (pushed; Back returns to the card). Hold Select (500 ms) or Menu opens the card's request actions (the standard
+  action dialog). Back goes to Home (BK-1).
+
 ### Calendar (day view; sliding strip and picker, owner 12-05; provisional, see `ui-spec.md` B.2 item 6)
 Layout: `ui-spec.md` B.2 item 6.
 - **PM-Cal-1** top bar → button line [month button] → day strip [selected day] → day grid [first card]
@@ -441,8 +448,7 @@ None open.
 
 ## 15. Not covered yet
 
-Text input and on-screen keyboard focus; long-press menus on non-touch remotes (touch: §12, PM-Series-8); focus when the focused item is removed while an overlay is
-open; the Requests list pages (Request Detail: §6 PM-Req). Add rules here before building those.
+Text input and on-screen keyboard focus; long-press menus on non-touch remotes (touch: §12, PM-Series-8); focus when the focused item is removed while an overlay is open.
 
 ## 16. Platform tiers
 
