@@ -391,6 +391,11 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   couldn't open", Retry (focused), which opens the page again; Back works as on the page. No second copy of the page
   is kept as a fallback (owner 12-17, C# page deletion). The shell bar does the same on its own: it tries again on
   the next page or resume.
+- **ST-6a A dialog that can't draw takes its safe answer** (owner 12-17, C# dialog deletion). When a dialog's drawing
+  layer fails to open (sign-out, leave, connection, account and request confirmations, the PIN pad, the link dialog),
+  the dialog counts as answered with its safe choice at once, as Back would answer it (Cancel, Stay, close); nothing
+  destructive or account-changing happens. A toast "This couldn't open" shows where toasts can, and the failure is
+  logged. No second copy of the dialog is kept as a fallback; the next opening tries again.
 
 ## 10. Player
 
