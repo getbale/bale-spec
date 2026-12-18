@@ -31,8 +31,8 @@ What persists (per profile, per session, in memory), what rebuilds after playbac
    debounce), skips art already in RAM, cancels queued loads for an old position (a decode already running finishes
    into the cache), only fills spare allowance (never evicts on-screen art; if everything held is on screen it
    waits) and never runs during playback. Steps 1–3 run at once, without the debounce.
-8. Debug: `bale-debug.sh image-cache` shows entries, bytes, the cap and the limit it came from, plus prefetch
-   queued / done / cancelled counts.
+8. Debug: a client's debug tools show entries, bytes, the cap and the limit it came from, plus prefetch queued / done /
+   cancelled counts (Bale's C# `image-cache` word went with the unused C# card cache, 12-17).
 
 ## B.7 Information architecture (draft)
 
