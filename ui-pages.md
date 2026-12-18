@@ -60,6 +60,12 @@ usual; "…" leaves out the playback rows (Audio, Subtitles, Edition, Version), 
 menus on an audiobook (behavior-spec card menu, ui-components hold menu) leave out Play, Resume and Play from the
 beginning the same way. Every other page and route treats audiobooks as before.
 
+Other item types (owner 12-17, C# Detail page deleted): every title's Detail is the same page. A title opened
+without a known type shows Detail's skeleton while it loads, then takes its type's layout. Series, seasons and
+episodes keep their layouts; every other type (movie, audiobook, video, music, books or a type Bale doesn't know)
+lays out as a movie. What each type offers (Play, supporting sections, "…" rows) stays as the C# Detail page had it.
+A load that fails shows the standard error with Retry.
+
 Rails swap in place (PROVISIONAL, owner 12-12; render review-rail-swap; to be confirmed on the console). On landings and Detail the info box stays and exactly one rail shows, its top on the first-row line, so one whole row always sits just above the safe bottom. Down/Up to the next rail: the current rail slides up (or down) and fades out under the info box while the next one slides into the same place; rails never stack and never show cut. A large block that is not a rail (Detail's Details facts, any section taller than the space under the info box) scrolls the whole page up instead, the info box leaving with it, and Up from its top brings the page back to the rail layout. Nothing shows below the focused rail (decisions #21).
 
 Details section (Detail's last section, shown with the other supporting sections as C# does; one focus stop with the synopsis's soft highlight, Select does nothing): label/value rows, label in caption size uppercase white 70 % 140 epx wide, value body text wrapping up to 4 lines then "…", rows S apart with a white 12 % hairline between them, the list half the content width. Rows in order: Director, Written by, Starring (owner 12-12: the full cast credit, top-billed first, so the names the details line cuts short are readable in full), Studio, Country, Genres, Released; a row with no value is left out.
