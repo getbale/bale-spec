@@ -396,6 +396,13 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   the dialog counts as answered with its safe choice at once, as Back would answer it (Cancel, Stay, close); nothing
   destructive or account-changing happens. A toast "This couldn't open" shows where toasts can, and the failure is
   logged. No second copy of the dialog is kept as a fallback; the next opening tries again.
+- **ST-6b The player keeps playing when its controls can't draw** (owner 12-18, C# player deletion). When the
+  player's drawing layer fails to open (the start and buffering screens, the on-screen controls, the pills, Up Next,
+  the Options shelf, the stats pane), the video, audio and subtitles go on as they are: nothing pauses, stops or
+  seeks because of it. The press that called for the layer does nothing else, a toast "This couldn't open" shows and
+  the failure is logged; Back still leaves the player and saves progress as usual. The next press that would show
+  the layer tries again. A start that fails for a playback reason still shows the player's error state. No second
+  copy of the controls is kept as a fallback.
 
 ## 10. Player
 
