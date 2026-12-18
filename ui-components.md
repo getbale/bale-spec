@@ -85,6 +85,17 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    Shows 4 s, fades in and out over 150 ms (behavior-spec TM-17); a new toast replaces the one showing. Narrator
    reads it once as a polite live region. The old styles (the blue pill at the bottom centre, the dark box at the
    bottom left, the player's blue box at top left from Android TV) go.
+7. **Player skip feedback** (12-18, decision 45; written down from the shipped look at the Rust port): passive
+   feedback for a skip, chapter jump or steady scan (behavior-spec PL-2, PL-3) while the on-screen controls are hidden;
+   never focusable, never shown while the controls are up (their own timeline shows the position). Along the bottom:
+   a shade 270 epx tall (black, 0 % at its top → 55 % at 56 % of its height → 86 % at the bottom edge); over it, on the
+   content edges with its bottom 87 epx above the screen bottom: a chip centred over the timeline, 40 epx tall, full
+   radius, padding 14 × 8 epx, black 42 %, holding the change ("+30s", "−10s", or the chapter's or scan's label) in
+   white black-weight 18.92 epx and, 9 epx after it, the landing time in white 75 % semibold 13.76 epx, both tabular
+   figures; 8 epx under the chip the controls' resting timeline (rail and played part, 28 epx row) at the target
+   position; under that the elapsed clock left and "−remaining · Ends {local time}" right as on the controls
+   (the "Ends" part left out when nothing remains). Shows for 1.2 s after the last press; taps in a row merge into
+   one change and keep it up. Narrator: silent (the position is read on the controls).
 
 ## B.4 Components
 
