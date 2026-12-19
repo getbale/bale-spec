@@ -57,6 +57,11 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    Keys as before: Left/Right walk the tabs and stop at the ends, Down from a tab lands on the selected item, Up from
    the content returns to its tab, Back closes the shelf and focus returns to the Options disc. The subtitle layer
    stays hidden while the shelf is open.
+   - **Audio and Subtitles buttons** (owner 12-18, decision 46): they open this same shelf, not a menu, straight on
+     their own tab with focus on the playing track (as Down from that tab would land). The button that opened it is
+     the lit one, with its label, in the Options disc's place in the rules above; the tabs all still work, and Back
+     closes the shelf with focus back on that button. Options (button or Menu) opens it on Info as before. The player
+     has no separate track menu.
    - **Touch screens** (phone player; owner 12-17 via Mobale, getbale/mobale a0bad3f, mockups
      `docs/mockups/chapters.png` and `player-menu-options.png` option 2; the TV player above is unchanged):
      - Chapters: the seek track is cut (a 1u gap) at each chapter start; the current chapter's name follows the
