@@ -38,6 +38,9 @@ like every other button. Its watched share is shown as a tint inside the button:
 (watched fraction × button width), the white button fill becomes the progress tint (#C9CCD2), clipped by the
 button's own rounded outline; the label, icon and text colours do not change. The row stays 20u tall and the gap
 below it stays L. No progress: plain white button.
+A saved point belongs to the edition it was saved in (12-21, as Silo's apps do): with another edition, or another part
+of a multi-part title, picked in "…", the button reads Play, starts from the beginning and shows no time left, tint or
+Start Over. Another file of the same edition keeps Resume.
 
 Action row (owner 12-06; renders: a movie and a series page in English and Ukrainian, focus on Play, Trailer and
 Watchlist; option C of three). The row starts on the content edge with Play/Resume: a white button of button height
