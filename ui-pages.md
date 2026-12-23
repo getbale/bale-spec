@@ -450,7 +450,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      pictures. Kids profiles carry no label. "Add profile" is the last circle (rest fill, `plus` 16u). On the safe
      bottom, centred, M apart: buttons "Manage profiles" (`pencil`), "Change account" (`arrow-left-right`), "Sign
      out" (`log-out`; the sign-out dialog of ui-components). Each shows under the same conditions as before.
-     Picture row and text block centre vertically between the top bar and the buttons.
+     Picture row and text block centre vertically between the top bar and the buttons. Focus starts on the profile
+     that is open, or was until Switch profile closed it, else on the first one. (tvOS; 12-23)
    - **Manage profiles**: the same page; title "Manage profiles", "Choose a profile to change it." (secondary), a
      round `pencil` badge (15u, panel surface; white with dark icon on focus) on each picture's lower right, no Add
      profile, one button "Done" (`check`). Select opens the editor. Back does the same as Done.
