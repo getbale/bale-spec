@@ -120,6 +120,14 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
   without the logo (the series' wide art alone, still blurred 16 px and dimmed to 40 %, so it never reads as a
   still or repeats the backdrop sharp; owner 12-12, render ep-art C) and 3–4 are skipped.
   Trailer and extras rows keep their own stills.
+- **Watched mark** (owner 12-22, decision 47; render of four marks, option B). A watched poster shows a green circle
+  (#00BC7D, a white 35 % outline 0.5u wide inside it) with a white Lucide `check` in its top-right corner; a watched
+  episode in the rail on Detail shows the same green mark: `watch_badge_size` across, its edges one gap M from the
+  card's top and right, the check at body size. The still keeps its brightness. A watched episode shows no progress bar,
+  also when a position is saved. Wide cards elsewhere (the progress rows on Home and the libraries) carry no mark.
+- **Play sign** (owner 12-22, decision 47; option F, as the page had it before 12-17). Every card of Detail's Trailers &
+  More row carries it in the middle of its picture: a circle 15u across, black 55 %, with the Lucide `play` in it, 7u,
+  filled white. It looks the same with and without focus, and stands on the card's rest fill when there is no picture.
 - **Card loading state:** before its image arrives a card is its final shape and size, from the row's card
   shape (wide rows wide, poster rows poster), at its corner radius, filled flat with the panel surface (#1C1E23);
   rows keep their final height from the first frame, and nothing changes size or position when the image arrives.
@@ -256,7 +264,7 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
 | E8C8 (mixed library) | mixed library | `layers` |
 | E787 Calendar | Calendar | `calendar` (tab), `calendar-days` (month button) |
 | E76B / E76C chevrons | Calendar week arrows (dropped with the sliding strip) | `chevron-left` / `chevron-right` where still needed |
-| F5B0 Play solid | Detail play | `play`, filled |
+| F5B0 Play solid | Detail play, trailer cards | `play`, filled |
 | E892 | Detail restart | `rotate-ccw` |
 | E714 Video | trailer | `square-play` |
 | E710 Add / E73E Check | Watchlist add / added, card watched badge, player option | `plus` / `check` |
