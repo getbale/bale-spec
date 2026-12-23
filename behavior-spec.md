@@ -324,6 +324,10 @@ Layout: `ui-spec.md` B.2 item 6.
   repeat); Right does nothing. A applies the letter and closes: the grid reloads at that letter, and focus goes to
   its first card when the column was opened from a card, or back to "Jump to letter" when opened from it. The grid
   changes only on A, never while the highlight moves (one server request per pick). (owner 12-04)
+- **PM-Grid-4** [scaled] A title's card that has held focus for TM-5 has its title read ahead (an episode's or a season's
+  also its series), so that Select opens the page with its data; Search's results too. Home and the library landings read
+  two cards to each side of focus as well. Nothing is read while focus is on the top bar or a button, and never more than
+  the page itself reads first. A platform short of memory or bandwidth may leave it out. (12-23)
 
 ### Search
 - **PM-Search-1** field → filters → People rail → results grid. Empty results: focus stays in the field; a failed
