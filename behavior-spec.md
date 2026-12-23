@@ -182,6 +182,11 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   Back closes the reader onto the synopsis; Down returns to the remembered action. No synopsis: Up stops.
   (owner 12-02, twice)
 - **PM-Movie-3** The Details table is one focus stop. Placeholders and sections still loading take no focus.
+- **PM-Movie-4 A chain of similar titles adds one page** (every Detail page). A title chosen in More like this opens on
+  top of the page; one chosen there on a page that was itself opened that way takes that page's place. Back from any of
+  them returns to the title the chain started on, with focus on the card first chosen there. Choosing that starting
+  title again goes back to it instead of opening it a second time. Titles of the collections row always open on top.
+  (tvOS `AppRouter.openRelatedTitle`, Android TV `navigateToTvRelatedItemDetail`)
 - **PM-Detail-Scroll Sections rest at the bottom** (all Detail pages, movie and series; owner 12-08, animation
   `detail-scroll` compared with tvOS centring). Moving down from the actions, the focused section's top (its heading)
   rests on the first-row line, the slot the first section takes on page entry; the page slides up (SC-1, TM-2) and the
@@ -216,6 +221,15 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   keep even one neighbouring season loaded (§16).
 - **PM-Series-7 Season tab row:** Left/Right move tab by tab and stop at the first and last season (never wrap,
   never leave the row); the row scrolls only to keep the focused tab whole inside the content edges (owner 12-06).
+- **PM-Series-9 A season that is still loading, empty or failed:** Select on a tab picks its season at once, without
+  the dwell. A picked season that isn't loaded shows its skeleton cards at once (its episode count, at most the visible
+  slots); the hero and Play keep their episode until its episodes are here. If the read fails, the selection goes back to the season
+  shown before, and Select on the failed season's tab reads it again. A season without episodes shows "No episodes available" in the
+  rail's place, at the rail's height, and Play keeps its episode. A neighbour season (PM-Series-6) that fails shows no skeletons
+  and doesn't hold up the one on the other side; another press at that end of the rail reads it again.
+- **PM-Series-10 Whom the hero shows:** the series, until a season is picked or an episode takes focus; from then on
+  that season's remembered episode. "Show Series Info" in "…" brings the series back, and with it the season, the rail's
+  place and Play's episode the page would open with; focus stays on "…". (Android TV)
 - **PM-Detail-Actions** (movie and series): Left/Right move along the action row and stop at its ends; a secondary
   action expands when it takes focus and collapses when focus leaves, the row re-laid from Play (`ui-spec.md` B.1
   Action row). The remembered action (PM-Movie-1) is restored expanded. (owner 12-06)
