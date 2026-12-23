@@ -104,6 +104,27 @@ def detail():
     return o
 
 
+def detail_series():
+    # The seasons' names and number aren't known yet, so one pill stands for their tabs: every series has a season.
+    o = []; C.backbar(o)
+    info_skeleton(o, [56*u] + [C.BTN_H]*3)
+    sk(o, C.L, C.LINE, 3*C.TAB_H, C.TAB_H, C.TAB_H/2)
+    row_skeleton(o, 'land', C.LINE + C.TAB_H + C.G_M, heading=False)
+    return o
+
+
+def season_empty():
+    # behavior-spec PM-Series-9: a season without episodes keeps the row's height; the text stands where its cards start.
+    o = []; C.backdrop(o, C.SERIES); C.backbar(o)
+    C.info(o, C.SERIES, [('p', 'Play S1:E1', 'play', None, 0), ('', '', 'trailer', None, 0), ('', '', 'plus', None, 0), ('', '', 'more', None, 0)])
+    labels = ["Season 1", "Season 2", f"Season 3{C.DOT}<span style='color:{C.TERTIARY}'>0 episodes</span>"]
+    tabs = "".join(f"<div class=t style='height:{C.TAB_H}px;line-height:{C.TAB_H}px;padding:0 {C.G_M}px;border-radius:{C.TAB_H/2}px;"
+                   f"{C.pill_style(i == 2, i == 2)}'>{label}</div>" for i, label in enumerate(labels))
+    o.append(f"<div class=row style='left:{C.L}px;top:{C.LINE}px'>{tabs}</div>")
+    o.append(f"<div class='a t' style='left:{C.L}px;top:{C.LINE + C.TAB_H + C.G_M}px;color:{C.SECONDARY}'>No episodes available</div>")
+    return o
+
+
 def grid():
     o = []; C.topbar(o, 'Movies')
     ty = C.P["search"]["header_top"]
@@ -262,7 +283,7 @@ def use_signin():
 
 
 def main():
-    pages = {"home": home, "detail": detail, "grid": grid, "player": player, "start": start, "marks": marks,
+    pages = {"home": home, "detail": detail, "detail-series": detail_series, "season-empty": season_empty, "grid": grid, "player": player, "start": start, "marks": marks,
              "use-player": use_player, "use-grid-more": use_grid_more, "use-person-works": use_person_works,
              "use-request": use_request, "use-signin": use_signin}
     for name, fn in pages.items():

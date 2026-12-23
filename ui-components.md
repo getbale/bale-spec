@@ -142,7 +142,9 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
     buttons keep their own corners. Fill = the card rest fill. One light sweep runs across every placeholder at
     once, aligned to the screen (white 7 % at its centre, 1.6 s per pass, TM-15), so the page reads as one surface.
     Only shapes that are known get a placeholder, never one of another shape: the action row only where the page
-    has controls (not on a passive landing hero); series Detail shows its episode tiles, movie Detail its cast; a
+    has controls (not on a passive landing hero); series Detail shows its episode tiles under one pill in the season
+    tabs' place (every series has a season; how many isn't known yet), also while its title is there and its seasons
+    aren't; movie Detail its cast; a title of unknown type neither; a
     row whose shape nothing in memory says yet (section kind, the last visit) gets no placeholders and appears in
     place. Real content replaces each placeholder in place; nothing moves. Grid pages: the page title and the first
     screen of cards. A section that arrives after its page (Person works, a Calendar day after a day change, the
@@ -213,6 +215,8 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
       seasons look alike (no fill, no mark: the owner rejected a check mark and a full-width fill, 12-06). The shade
       reads clearly on the selected pill and faintly at rest, by design.
     - Accessible name: the full expanded text ("Season 11, 4 episodes left"), also at rest.
+    - A season without episodes (behavior-spec PM-Series-9): "No episodes available" where its cards would start, from the
+      content edge, body text in secondary ink; the row keeps its height. (as Silo's TV apps; render x-loading-season-empty)
 - **Top bar** (icon bar, approved 12-05; renders: the Calendar at rest, focus on another tab, on the current tab and
   on Search, Home over bright art, Russian with all eight tabs; replaces the 12-04 text-pill bar). The wordmark on
   the content's left edge, the profile button on its right edge, and between them one group of tabs centred on the
