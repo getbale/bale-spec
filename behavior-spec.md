@@ -448,6 +448,10 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   Android TV: the position is saved, the session ends and the player closes. Back in the app the viewer is on the page
   the player was opened from, which comes back as after Back (RT-5); never on an error, and nothing plays by itself.
   What only lies over the app (the Xbox Guide) changes nothing: the film plays on. (12-23)
+- **PL-9 Subtitles and the controls:** while the controls are up, the lines they would cover stand above them, and
+  return as the controls go (160 ms each way). A line with its place elsewhere, at the top of the picture or over a
+  sign in it, stays; it makes room only where a raised line would touch it, and no line leaves the picture. This holds
+  for every kind of subtitle. Under the Options shelf and on the start screen no subtitles show. (12-23)
 
 ## 11. Timing
 
