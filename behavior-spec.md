@@ -445,6 +445,7 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 | TM-15 | Loading animations (B.4 Loading) | skeleton sweep 1.6 s per pass; Bale mark 1.5 s per cycle, bands 180 ms apart; player start bar 1.4 s; all stop with system animations off | owner 12-07 chose the look; values Bale's |
 | TM-16 | [scaled] Grid prefetch depth | per platform: Xbox ask for the next page when the rows left past the focused or last visible row are ≤ max(4, rows focus covers in 1.5 s), capped at one page of rows; one request at a time; the Bale mark shows only while focus sits on the last loaded row | 1.5 s covers a remote page read (~0.5–1 s, estimate) plus the idle slowdown; owner 12-08 (fast browse stalled) |
 | TM-17 | Toast (ui-components B.3 item 6) | shown 4 s; fade in and out 150 ms | 12-17; 4 s is what the Requests toast used |
+| TM-18 | Wait for a slow logo on Detail before the title shows as text (ui-pages B.1 "Title slot on Detail") | 700 ms | owner 12-22; the page's value before 12-17 |
 
 ## 12. Platform input maps
 

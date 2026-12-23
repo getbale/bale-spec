@@ -63,6 +63,12 @@ usual; "…" leaves out the playback rows (Audio, Subtitles, Edition, Version), 
 menus on an audiobook (behavior-spec card menu, ui-components hold menu) leave out Play, Resume and Play from the
 beginning the same way. Every other page and route treats audiobooks as before.
 
+Title slot on Detail (owner 12-22, decision 48; also Request Detail): the title's logo, once its picture is decoded.
+With no logo, or one that can't be read, the title as text (ui-tokens.md: Inter Tight Black, at most 2 lines). A logo that
+isn't there yet TM-18 after the page shows the title's content: the title as text until the logo arrives, which then
+takes its place at once. So the slot is empty for at most TM-18, and a logo from the cache never shows text first. The
+player's start screen keeps its own rule (PL-7: no text while the logo loads).
+
 Other item types (owner 12-17, C# Detail page deleted): every title's Detail is the same page. A title opened
 without a known type shows Detail's skeleton while it loads, then takes its type's layout. Series, seasons and
 episodes keep their layouts; every other type (movie, audiobook, video, music, books or a type Bale doesn't know)
