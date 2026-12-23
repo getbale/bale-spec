@@ -219,9 +219,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      picker): right-aligned on the content's right edge, top one S under the pill (the strip line, Xbox 107); B.3
      item 3's bottom-level-with-the-button placement leaves no room for three rows under the top bar here.
    - **Day grid** (owner 12-05, render g-grid): only the selected day's releases, as a grid of the standard wide
-     card (slots `wide`: 4 per row, 201×113 on Xbox, as Home's wide rows); title + caption ("S03E05 · 9:00 PM", episode code as everywhere, `EpisodeCode.Format`; a movie's
-     caption is its release kind). Card art (owner 12-05), first that exists: (1) an episode's own still; (2) the
-     series' (a movie's own) wide art; (3) the title's logo (the series' for an episode) centred over its
+     card (slots `wide`: 4 per row, 201×113 on Xbox, as Home's wide rows); title + caption ("S03E05 · 9:00 PM", episode code as everywhere, `EpisodeCode.Format`; a whole
+     season, which the server lists as `season_premiere` while its first episode has no date, is "Season 2 · 9:00 PM",
+     upstream string `web.calendar.event.season`; a movie's caption is its release kind; any other type shows only
+     its time). Card art (owner 12-05), first that exists: (1) an episode's own still; (2) the
+     series' (a movie's own) wide art; (3) the title's logo (the series' for an episode or a season) centred over its
      portrait poster, the poster filling the card blurred 16 px and dimmed to 40 % (render B; full-day render with
      real art approved by the owner 12-05); (4) a logo
      but no poster: the logo centred on the card's rest fill (render A); (5) the whole poster, centred at the
