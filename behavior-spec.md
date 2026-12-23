@@ -444,6 +444,10 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   title text first, then a swap; owner 12-08: the logo is usually cached from the page just left); the title text shows
   only when the title has no logo or the logo fails to load. The start screen keeps the art it first showed until it
   fades out; its logo is not released by the playback memory teardown.
+- **PL-8 Leaving the app** (the platform's Home, or another app in front) ends the viewing, as on Apple TV and
+  Android TV: the position is saved, the session ends and the player closes. Back in the app the viewer is on the page
+  the player was opened from, which comes back as after Back (RT-5); never on an error, and nothing plays by itself.
+  What only lies over the app (the Xbox Guide) changes nothing: the film plays on. (12-23)
 
 ## 11. Timing
 

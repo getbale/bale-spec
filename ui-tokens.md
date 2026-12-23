@@ -169,8 +169,8 @@ destructive red and card badges never take the accent.
    always built before focus moves to it; the row's scroll position is set and animated by the app, so nothing
    moves without input (behavior-spec FR-6 / FR-7). The row's full extent is count × pitch, known exactly, never
    estimated. How a platform builds this is its own choice (§2.5): the rule is only that no layout number is read
-   back from the toolkit. Keep the rail's model (positions, extent, offsets, visible indexes, focus moves, the
-   focus-memory store) separate from the views that draw it, so it can be written once and tested without a UI.
+   back from the toolkit. Keep the rail's model (positions, extent, offsets, visible indexes, focus moves, the focus
+   it remembers) separate from the views that draw it, so it can be written once and tested without a UI.
 
 8. **Separators in a line** (owner 12-11). Every " · " joining parts of one line (the metadata line, the details
    line, captions such as "S03E05 · 9:00 PM") has the same gap on both sides, whatever its neighbours are:
