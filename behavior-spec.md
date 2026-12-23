@@ -365,6 +365,8 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
 - **RT-4 Changed data:** item moved in its row → follow the id, keep its slot where possible; item gone → its
   neighbour at the old index; row gone → the nearest row below, else above; rows added above → the remembered row
   keeps the anchor line. An item is never followed into a different row.
+  History, Watchlist and Favorites are read again on every return, behind the cards already shown: only a changed
+  list is drawn again. (Android TV refreshes them on every resume; 12-23)
 - **RT-5 Return targets:** from Detail → the card that opened it; from a row's grid → Explore all; from a person
   page → the cast card; from the player → the page that started playback, on the same item, with its data re-read
   (Continue Watching updated; Deviation: Home re-reads its rows during playback, owner 11-29).
