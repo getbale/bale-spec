@@ -220,8 +220,9 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   action expands when it takes focus and collapses when focus leaves, the row re-laid from Play (`ui-spec.md` B.1
   Action row). The remembered action (PM-Movie-1) is restored expanded. (owner 12-06)
 - **PM-Series-5 After an episode finishes,** Back from the player focuses the next episode, crossing into the next
-  season when it was the season's last; Specials never come next. A partly watched episode keeps focus.
-  (owner 12-03; Roku l.1797)
+  season when it was the season's last; Specials never come next. A partly watched episode keeps focus. It is finished
+  once its credits or its end were reached, or when playback stopped past 90 % of its length, where the server counts it
+  as watched by default. (owner 12-03; Roku l.1797; tvOS `reachesWatched`)
 - **PM-Series-8 Episode rail on touch** (touch screens only; the focus rules above are unchanged; owner 12-15 via Mobale,
   as Silo's iOS and Android phone apps do). A tap on an episode chooses it: Play, the synopsis ("N. Title" and the
   episode's overview) and More's "Play from the start" (shown only when the episode is started) follow the chosen episode. A tap on the chosen episode plays
