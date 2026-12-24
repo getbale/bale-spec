@@ -174,6 +174,16 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
 - **PM-Home-3** Each row ends with Explore all (when the row has more); Select opens the row's grid; Back from
   that grid returns to the Explore all card. Continue Watching and In Progress drop it only when they already show
   their whole list; Next Up and every other row keep it (tvOS `SectionRow.swift` showsWholeSection; owner 2026-12-04).
+- **PM-Home-4** A card has the same card menu on Home and on a library's landing: Play or Resume on Continue Watching,
+  Remove on the progress rows (Continue Watching, In Progress, Next Up), then the usual entries. A removed title leaves
+  every progress row of the page. The rows are read again after a change that moves other cards (watched, removed) and on
+  each return from a title's page or the player; focus stays on the card or takes its nearest neighbour. (Android TV
+  `tvSectionCardActions`)
+- **PM-Home-5 A title opens in the library it was picked from:** any card of a library's landing, Browse, collections or
+  Explore all, and any card of a Home row that is about one library (the server names it). The page then shows what the
+  server has for that library: its language and, where the administrator chose so, only its versions. The series and
+  seasons reached from the page, Play and the next episode stay in it. A title without a file in that library shows every
+  version it has. Search, For You, Calendar, Person, the saved lists and More like this belong to no library.
 
 ### Detail (movie)
 - **PM-Movie-1** synopsis [when it has text] → actions [remembered, else Play] → sections in order: Cast,
