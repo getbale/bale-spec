@@ -228,8 +228,10 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   rail's place, at the rail's height, and Play keeps its episode. A neighbour season (PM-Series-6) that fails shows no skeletons
   and doesn't hold up the one on the other side; another press at that end of the rail reads it again.
 - **PM-Series-10 Whom the hero shows:** the series, until a season is picked or an episode takes focus; from then on
-  that season's remembered episode. "Show Series Info" in "…" brings the series back, and with it the season, the rail's
-  place and Play's episode the page would open with; focus stays on "…". (Android TV)
+  that season's remembered episode. A page opened on an episode (the Calendar) or on a season ("Go to Season") shows that
+  episode, or the season's, from the start: it is what the viewer chose (12-23). "Show Series Info" in "…" brings the
+  series back, and with it the season, the rail's place and Play's episode the page would open with; focus stays on "…".
+  (Android TV)
 - **PM-Detail-Actions** (movie and series): Left/Right move along the action row and stop at its ends; a secondary
   action expands when it takes focus and collapses when focus leaves, the row re-laid from Play (`ui-spec.md` B.1
   Action row). The remembered action (PM-Movie-1) is restored expanded. (owner 12-06)
@@ -452,6 +454,13 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   return as the controls go (160 ms each way). A line with its place elsewhere, at the top of the picture or over a
   sign in it, stays; it makes room only where a raised line would touch it, and no line leaves the picture. This holds
   for every kind of subtitle. Under the Options shelf and on the start screen no subtitles show. (12-23)
+- **PL-10 [scaled] Resume:** a title resumes a little before where the viewer stopped, so that they find back into the
+  story: 7 s before (one stopped within its first 30 s goes on exactly there). Where a picture can only come at once from a
+  keyframe, the player starts on the last keyframe between 12 and 4 s before the stop when the title has one there; any
+  other place has to be decoded from the keyframe before it first. Without one it starts 7 s before. Start Over, a place
+  chosen in the app and a jump while playing land exactly (AV1, which the Xbox app decodes itself: on the keyframe before
+  the place). A play left before its first picture changes nothing: the title stays where the viewer had stopped.
+  (Deviation, 12-23)
 
 ## 11. Timing
 
@@ -507,6 +516,7 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 | ui-spec §2.2 | per-profile accent override in Settings | server accent only | 12-05 |
 | PM-Movie-2 | synopsis reader on Up (any text) | tvOS dropped its reader | 12-02 |
 | PL-1, PL-2 | directions reveal controls; triggers skip | Left/Right skip with hidden controls | owner player map |
+| PL-10 | a resume starts on a keyframe 4 to 12 s before the stop, else 7 s before it | always 7 s before, adjustable ("Rewind on resume") | proposed 12-23 |
 | RT-5 | Home re-reads its rows during playback | re-read after return | 11-29 |
 | BK-1.4 | Back from a landing page goes to Home | same as Roku (tab content → tab → Home) | 12-02 |
 

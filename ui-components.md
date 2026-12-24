@@ -26,7 +26,8 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    edge one M gap right of the card (or its right edge one M gap left of the card when that side has no room inside
    the content edges), its top level with the card's top, moved up only as far as needed to end on the safe bottom,
    and capped like any menu. Reader facts use the hero's metadata formatter; parts the card lacks (e.g. season
-   count) come from the item detail when the reader loaded it.
+   count) come from the item detail when the reader loaded it. A choice shows on the card at once (Watched: its tick),
+   while focus, scroll and picture stay; when the server refuses it, the card goes back to what it showed (12-23).
    On touch screens press and hold on a card opens it (a tap opens the item), with Play or Resume, Play from the
    start (when started) and Go to movie/series above the usual rows. The watchlist is title-level (as Silo's web app,
    `MediaItemMenu.tsx` canAddToPersonalLists): an episode offers no "Add to watchlist"; an episode already on the list
