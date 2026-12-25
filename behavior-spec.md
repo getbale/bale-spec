@@ -362,6 +362,9 @@ Layout: `ui-spec.md` B.2 item 6.
 - **PM-Settings-5** When a panel or confirm dialog closes, focus returns to the row that opened it (RT-1). An action
   row (speed test, reset) shows its result under the row; a destructive one confirms first, focus on Cancel
   (PM-Overlay-1).
+- **PM-Settings-7** A setting the server decides by (the audio language: the server names each file's track) is stored on
+  the server, for this device or for the profile, never only in the app; otherwise it has no effect. A change of it drops the
+  titles read before, so that the next page shows the new choice. (12-24)
 
 ### Overlays
 - **PM-Overlay-1** One zone [first safe action; a destructive dialog defaults to Cancel]. Directions never leave it.
@@ -471,6 +474,11 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   chosen in the app and a jump while playing land exactly (AV1, which the Xbox app decodes itself: on the keyframe before
   the place). A play left before its first picture changes nothing: the title stays where the viewer had stopped.
   (Deviation, 12-23)
+- **PL-11 Next episode** (Settings, owner 12-24): *Auto-play* opens the Next up prompt before the end and starts the next
+  episode when its countdown is over; *Ask* opens it without a countdown and waits; *Off* opens nothing by itself, and the
+  player closes at the end as after Back (PM-Series-5). With Off, the player's own Next Up button still opens the prompt,
+  without a countdown; the player closes at the end all the same. "Auto-play next" in the Options shelf reads Off with
+  both Ask and Off; Select there turns auto-play on, and from auto-play goes to Ask.
 
 ## 11. Timing
 

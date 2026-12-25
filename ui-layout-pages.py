@@ -501,7 +501,7 @@ def settings_custom(focus=(6, 2), stored="#14B8A6"):
 
 
 # ---------- Settings → choice rows: panel (PM-Settings-6, owner 12-07); cycle kept as the rejected comparison ----------
-PLAYBACK_ROWS = [("Max resolution", "Auto"), ("Max bitrate", "40 Mbps"), ("Auto-play next episode", "On"),
+PLAYBACK_ROWS = [("Max resolution", "Auto"), ("Max bitrate", "40 Mbps"), ("Next episode", "Auto-play"),
                  ("Skip intros", "Ask"), ("Skip credits", "Off")]
 BITRATES = ["Auto", "120 Mbps", "80 Mbps", "40 Mbps", "20 Mbps", "10 Mbps", "4 Mbps"]
 

@@ -309,6 +309,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      one, one or two plain sentences on what the row does and what its values mean (e.g. "Titles always stay in
      their original language."). It shows for the focused row, secondary text, caption size, at most two lines
      (sized for the worst-case language, principle 8). On a locked row it says why and what unlocks it.
+   - **Choices an older server doesn't know** (Off under Next episode, Original language) are left out there, from the list
+     and from the description.
    - **Locked rows** (PM-Settings-4): 40 % opacity, 55 % with focus, so focus reads but the row still looks
      locked. **Destructive rows** (Sign out, Reset look): label in the
      Destructive colour (§2.2 table: #FF6B78 on the dark row, #D22F3F on the focused white row), confirm first.
@@ -321,10 +323,12 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    - **Playback:** *Quality* Max resolution ›, Max bitrate ›, Buffering quality ›, Reset learned connection speed
      (both only once the server has a value, as tvOS); *Connection* Test speed (result under the row); *Video*
      Match display resolution (Bale only), HDR, Dolby Vision, Hardware decoding, SDR brightness ›; *Streaming*
-     Buffer ahead ›, Deinterlacing ›, Deinterlaced frame rate ›; *Episodes* Auto-play next ›, Ask if still watching
-     after… ›, Next up ›, Skip intros ›, Skip credits › (Auto-play next and Skip credits: Use profile setting / On /
-     Off; with the first, the value reads the effective one, e.g. "Profile setting · On"); *Skip buttons* Back ›, Forward ›.
-   - **Audio:** Audio language ›, Lossless audio, TrueHD / Atmos; Dolby and DTS sound › (owner 12-16, from Mobale:
+     Buffer ahead ›, Deinterlacing ›, Deinterlaced frame rate ›; *Episodes* Next episode › (Use profile setting /
+     Auto-play / Ask / Off; owner 12-24), Ask if still watching after… ›, Next up prompt › (locked while Next episode is
+     Off), Skip intros ›, Skip credits › (Use profile setting / On / Off). While Next episode or Skip credits follows the
+     profile, its value reads the effective one, e.g. "Profile setting · Auto-play"; *Skip buttons* Back ›, Forward ›.
+   - **Audio:** Audio language › (Profile setting / Original language / the languages; owner 12-24), Lossless audio,
+     TrueHD / Atmos; Dolby and DTS sound › (owner 12-16, from Mobale:
      values "On this phone" (default; the platform's word for the device) / "On the server", description "Phones
      can't play Dolby or DTS sound, so it's converted. Choose where."; per device, not synced to the profile; shown
      only where the app can't decode Dolby and DTS itself, so they have to be converted somewhere; Bale on Xbox

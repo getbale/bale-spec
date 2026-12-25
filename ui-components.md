@@ -52,7 +52,8 @@ Generator: `docs/ui/ui-layout-overlays.py`.
      refresh once a second.
    - **Video, Audio, Subtitles:** one row of pills (§B.4 Pills), the playing track (or the setting's value) selected;
      the row scrolls sideways with focus and fades at the right content edge when more follow. Video's pill shows its
-     value ("Auto-play next · On"; Select toggles it) with a one-line caption hint beside it.
+     value ("Auto-play next · On"; "Off" for Ask and Off, behavior-spec PL-11; Select toggles it) with a one-line caption
+     hint beside it.
    - **Chapters:** one row of 16:9 thumbnails 56u wide (Silo's chapter images; a plain tile without one), number and
      start time on a bottom gradient of the art, focus ring as on cards; Select seeks and closes the shelf.
    Keys as before: Left/Right walk the tabs and stop at the ends, Down from a tab lands on the selected item, Up from
