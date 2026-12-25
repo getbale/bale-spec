@@ -242,6 +242,19 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   episode, or the season's, from the start: it is what the viewer chose (12-23). "Show Series Info" in "…" brings the
   series back, and with it the season, the rail's place and Play's episode the page would open with; focus stays on "…".
   (Android TV)
+- **PM-Series-11 Upcoming and missing episodes** (owner 12-25; look: `ui-components.md` B.4). Where the server names a
+  season's episodes that have no file, the rail shows them among the season's own, each at its number's place. One
+  that airs today or later is upcoming, one that aired before today is missing, by the date where the viewer is; an
+  episode without an air date isn't shown, nor one the rail has already. More than three missing with nothing between
+  them are one card ("6 missing"); Select on it puts its episodes in its place, the first of them with focus, and they
+  stay until the page is opened again. These cards take focus like any other, and the season tab follows them
+  (PM-Series-4), but Select on an episode that isn't here does nothing, none of them has a card menu, and Play keeps
+  its episode. The hero shows an upcoming or missing episode only while it has focus, so that it says what Play plays
+  wherever Play is in reach; for a "6 missing" card it shows Play's episode. A season picked by its tab starts with
+  its missing episodes on screen. Everything else knows only the episodes that are here: the tabs' counts, the episode
+  a page opens on, what plays next, and a season without any (PM-Series-9). They are read with the season's episodes,
+  so a season arrives whole; a read that fails, or a server that doesn't name them, leaves the season as it is without
+  them.
 - **PM-Detail-Actions** (movie and series): Left/Right move along the action row and stop at its ends; a secondary
   action expands when it takes focus and collapses when focus leaves, the row re-laid from Play (`ui-spec.md` B.1
   Action row). The remembered action (PM-Movie-1) is restored expanded. (owner 12-06)

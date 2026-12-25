@@ -122,6 +122,17 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
   without the logo (the series' wide art alone, still blurred 16 px and dimmed to 40 %, so it never reads as a
   still or repeats the backdrop sharp; owner 12-12, render ep-art C) and 3–4 are skipped.
   Trailer and extras rows keep their own stills.
+- **Upcoming and missing episodes** (owner 12-25, decision 61; renders of two styles, option B; which and when:
+  behavior-spec PM-Series-11). In the rail on Detail, an episode card with its date in the middle of a darkened
+  picture. Picture: the episode's own still at 33 % brightness; without one, or hidden by the profile's spoiler
+  setting, the series' wide art (else its poster) blurred 2u (a Gaussian's standard deviation) and at 50 %, without
+  the logo; neither: the card's rest fill. A missing episode's picture is gray. Over it, centred, two lines 1u apart:
+  a heading in white and a body line in the secondary ink. Upcoming: "Today", "Tomorrow" or "In 7 days" over "Fri, Jan
+  1" (with the year from a year ahead on). Missing: "Missing" over "Aired Oct 4, 2024". A run: "6 missing" over "Oct
+  18 – Nov 22, 2024", on its first episode's picture. A line that doesn't fit ends in "…". The caption is every
+  episode's ("5  The Last Dance"); a run's is "4–9  Show all". No watched mark and no progress bar. In the hero such
+  an episode has "Airs Jan 1, 2027 · In 7 days", or "Aired Oct 4, 2024 · Missing", for its metadata line, without
+  scores, and "Title · overview" for its synopsis.
 - **Watched mark** (owner 12-22, decision 47; render of four marks, option B). A watched poster shows a green circle
   (#00BC7D, a white 35 % outline 0.5u wide inside it) with a white Lucide `check` in its top-right corner; a watched
   episode in the rail on Detail shows the same green mark: `watch_badge_size` across, its edges one gap M from the
