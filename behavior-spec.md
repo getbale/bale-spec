@@ -489,7 +489,7 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 | TM-3 | Held-direction pace in rails | 250 ms default, adapts 80–600 ms to how long a move takes to draw | Bale; no official value |
 | TM-4 | Menu preview dwell on a tab | 250 ms | tvOS/Roku |
 | TM-5 | Hero and prefetch settle (focus rest before the hero changes art / prefetch plans) | 150 ms | Roku l.848 |
-| TM-6 | Page transition (input dropped, FR-9) | the page fade (`ui-spec.md` motion) | |
+| TM-6 | Page transition (input dropped, FR-9) | the page fade: 300 ms, both pages crossfading, cubic-bezier (0.4, 0, 0.2, 1) | owner 12-25 (decision 60); was Android TV's 500 ms |
 | TM-7 | Caption marquee start delay / rest at end | 1 s / 1 s | |
 | TM-8 | Player trigger hold → steady seek | 250 ms | owner map; Roku 300 ms |
 | TM-9 | Player controls auto-hide | 5 s | |
