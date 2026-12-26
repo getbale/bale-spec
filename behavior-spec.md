@@ -459,14 +459,15 @@ The player keeps its own input handling; only Back and overlay rules come from t
 from Roku/tvOS where Left/Right skip with hidden controls)
 
 - **PL-1** Controls hidden: any direction or Select reveals the controls with Play/Pause focused; Select never
-  pauses or resumes on its own (owner 12-08), so pausing is a second Select on Play/Pause. Exception: while the timed skip-intro pill shows,
-  Select presses it. Media Play/Pause keys, and Space on clean playback, still toggle at once.
+  pauses or resumes on its own (owner 12-08), so pausing is a second Select on Play/Pause. Exception: while a timed skip button
+  shows (PL-12), Select presses it. Media Play/Pause keys, and Space on clean playback, still toggle at once.
 - **PL-2** Triggers: tap = 10 s back / 30 s forward, applied on release; hold longer than TM-8 = steady
   rewind/fast-forward.
 - **PL-3** Shoulders: previous/next chapter.
 - **PL-4** Controls hide after TM-9 without input.
 - **PL-5** Media-remote keys keep the platform's standard mapping.
-- **PL-6 Back order:** close an open panel or menu → hide the controls → stop and leave (RT-5).
+- **PL-6 Back order:** close an open panel or menu → take down a timed skip button (PL-12) → hide the controls → stop and
+  leave (RT-5).
 - **PL-7 Start screen** (owner 12-08): until the first frame plays, only Back (or the media Stop key) acts; no
   controls, transport or Options open. While the title's logo loads, the logo slot stays empty (no
   title text first, then a swap; owner 12-08: the logo is usually cached from the page just left); the title text shows
@@ -492,6 +493,12 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   player closes at the end as after Back (PM-Series-5). With Off, the player's own Next Up button still opens the prompt,
   without a countdown; the player closes at the end all the same. "Auto-play next" in the Options shelf reads Off with
   both Ask and Off; Select there turns auto-play on, and from auto-play goes to Ask.
+- **PL-12 Skip buttons** (owner 12-26): Skip Intro, Skip Recap and Skip Credits each show for 10 s once playback runs into
+  their part, and so does Watch Intro after an intro that was skipped by itself. The button has focus as it appears, so one
+  Select skips; Back takes it down for good. A pause holds its time. When the time runs out nothing is decided: going back
+  into the part shows it again, and while the controls are up it is there without a time, reached by Up from the bar. One
+  button at a time: the intro's before the others, and Next up before Skip Recap and Skip Credits. "Skip intros" set to
+  Never or Always says nothing about recaps and credits, which always ask, unless "Skip credits" is on.
 
 ## 11. Timing
 
