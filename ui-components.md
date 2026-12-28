@@ -41,6 +41,7 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    (caption size, capitals, tracked; the open tab white with a 1u underline, the others tertiary) ends with its
    underline one M above the content's top, plus the focus ring's reach when the content's items have a ring (found in the
    console check 12-16 on .165: a closer line touched the chapter ring). Tabs Info · Stats · Video · Audio · Subtitles · Chapters, empty ones hidden.
+   Subtitles is there whenever the Subtitles button is, with Off alone when the title has none (owner 12-28, decision 63).
    - **Info:** the title block itself (eyebrow, title), then one facts line (length · resolution · route · codecs ·
      audio · subtitles) and "Ends at" in caption tertiary.
    - **Stats:** a three-column label/value grid, three rows of 12u (label tertiary, value right-aligned with tabular
