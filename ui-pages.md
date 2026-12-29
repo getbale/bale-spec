@@ -540,8 +540,7 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
     - **Touch screens** (phones; owner 12-28 via Mobale, getbale/mobale 86e32af, mockup `docs/mockups/requests.png`):
       no hero. The page opens like History: back button, page title, then the rows, over the accent gradient, as every
       page without a backdrop of its own. A card of "Your requests" carries the request's status as a caption line under
-      the title: the status alone, without "Requested" and without a reason ("Pending", "On the way", "Declined");
-      Declined in Destructive (open: whether a failed request is too; the mockup shows none). The other rows keep one
-      title line. Press and hold on one of your requests opens its request actions (behavior-spec PM-ReqList-2) under the
+      the title: the status alone, without "Requested" and without a reason ("Pending", "On the way", "Declined",
+      "Failed"); Declined and Failed in Destructive (Failed: owner 12-29). The other rows keep one title line. Press and hold on one of your requests opens its request actions (behavior-spec PM-ReqList-2) under the
       title's name, and the request facts are the menu's last line, in caption size, as there is no hero to carry them:
       "Requested <day> · <status> · <quality summary>" ("Requested Dec 14 · Pending · 1080p").
