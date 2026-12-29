@@ -453,6 +453,11 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   Home, where the app starts, also reads again by itself 1, 2 and 4 s after a failed first load, behind the error, when
   the failure can pass (no answer, a busy server or its own fault); content that comes takes its place, another failure
   changes nothing on screen. A Retry that fails starts the tries anew. (owner 12-29)
+  **Phones: failed pages load by themselves** (owner 12-29, via Mobale; the TV's answer is open). When the server answers
+  again after it didn't, or the app comes back on the screen, every page with an error that can pass reads again as if
+  Retry were pressed, once each time, so that a page that keeps failing isn't asked without end. So do Home's rows kept
+  from before when their read failed, and parts missing in a long list on screen. What the server refused stays as it is.
+  A load that got no answer asks at once whether the server is there, so the offline pill comes with the error.
 - **ST-3** A row that fails to load is left out; the other rows stay usable.
 - **ST-4** Loading spinners never take focus and never trap it.
 - **ST-5 A placeholder is seen or not shown.** A page skeleton or loading card appears on the first frame the page is
