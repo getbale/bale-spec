@@ -461,6 +461,9 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   film starts by itself. Focus stays in the top bar or in a text field when it is there; else it goes where Retry leads.
   A load that got no answer asks at once whether the server is there, so the offline pill comes with the error. When the
   server is there after all, that counts as its return, at most once a minute (parent, for the TV; phones may).
+  **Phones** (owner 12-17, via Mobale): one player error does pass by itself. A film that failed because the phone lost
+  its connection goes on where it stopped once the phone is back online. It waits until the player can be seen, so nothing
+  starts on a locked phone (Mobale). Every other player error waits for Try again.
 - **ST-3** A row that fails to load is left out; the other rows stay usable.
 - **ST-4** Loading spinners never take focus and never trap it.
 - **ST-5 A placeholder is seen or not shown.** A page skeleton or loading card appears on the first frame the page is
