@@ -197,6 +197,24 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    when it fits), results grid with the grid pages' rows. The People rail, when there is one, sits between the
    header and the results and scrolls away with them (it fades out at the header stop like any grid content), after
    which result rows rest on the grid pages' two lines.
+   **Titles to request** (owner 12-29, "Go ahead"; renders x-search-request, -rail, -end, -people, -none, -filter;
+   generator `ui-layout-search.py`; decision 69). Only where the profile menu has Requests; elsewhere the page is as
+   above.
+   - **Rail "Available to request"**, under All, Movies and Series: one poster rail under the last row of results, with
+     the landing row heading and the row-end fade. It holds what the request search finds and the library doesn't
+     have, of the chosen filter's kind. Its heading is S under the line above it (a card's title line, or the room of
+     the People rail's names). With focus on it, it rests where a landing's row does (heading on the first-row line),
+     with the last row of results right above it.
+   - **Cards:** as on Requests (item 12): no file badges, one title line. A title the viewer has requested carries the
+     clock mark while the request is under way: Lucide `clock`, white, in a circle of black 72 %, with the watched
+     mark's place and sizes (`ui-components.md` B.4). For a screen reader the status follows the title
+     ("Requested · Pending").
+   - **No results:** the rail rests on its place from the start, and between the header and its heading are the empty
+     state's two lines, centred: "No matches for “…”" and "You can request a title below." With people and no titles
+     there is no message, as before.
+   - **Filter "Request"**, the last pill: these titles alone, movies and series, as the grid, with the next pages. The
+     count reads "16 to request" ("40+ to request" while there are more), "None to request" without any; empty: "No
+     matches for “…”", "Try a shorter title or a different filter."; error with Retry (ST-2). No People rail.
 6. **Calendar** (day view, owner 12-05; renders: e-busy, e-few with the safe lines, the picker open, and the
    worst cases Bulgarian, Czech, Arabic, Latvian, Japanese). Focus and data: behavior-spec PM-Cal.
    **Provisional** (owner 12-05): the page layout is still being explored against the

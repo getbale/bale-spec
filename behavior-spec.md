@@ -362,6 +362,17 @@ Layout: `ui-spec.md` B.2 item 6.
 ### Search
 - **PM-Search-1** field → filters → People rail → results grid. Empty results: focus stays in the field; a failed
   search focuses Retry, except while focus is in the field (typing never loses focus).
+- **PM-Search-2 Titles to request** (owner 12-29; `ui-pages.md` B.2 item 5): the results grid → the rail "Available to
+  request" [remembered, first at the start]. Down from the last row of results goes to it, also where no card is right
+  above it; Up goes back to the result that had focus, without results to the People rail, else to the filters.
+  Left/Right as on any rail. Select opens the title: its Request Detail, or its Detail page when the library has it by
+  then (as PM-ReqList-2); Back returns to the card (RT-5), whose clock mark shows what was done there. Hold Select and
+  Menu do nothing on these cards.
+- **PM-Search-3 When it comes:** the request search starts with the library's, from two characters on, once per pause
+  in typing. The rail appears when the last page of results is there, so nothing on screen moves for it. While it is
+  read, and when it fails or finds nothing, there is no rail and no message: the library's results are the page's
+  answer. Only with no results in the library the page waits for both before it says "No matches". The filter
+  "Request" reads its own pages and says it when that fails.
 
 ### Settings
 - **PM-Settings-1** category rail [selected] ↔ content rows: Right enters the content, Left returns to the rail

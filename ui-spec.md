@@ -23,6 +23,7 @@ approved. Pending = waiting on an owner decision. Open questions, known gaps and
 | §2.4 What each surface decides, §2.5 Porting notes | Reference notes; §2.5 has one open check |
 | B.1 Hero and rows | Approved, built |
 | B.2 items 1, 2, 4, 5 (header, grid pages, empty states, Search) | Approved (12-04), built |
+| B.2 item 5 Titles to request (rail and filter in Search) | Approved (12-29, renders); to build |
 | B.2 item 3 A–Z column | Approved (12-04), built; All as grid glyph built, console-checked 12-05 |
 | B.2 item 6 Calendar (day view, sliding strip, month picker) | Approved 12-05 as **provisional** (upstream calendar unsettled); generators updated and renders approved (12-05); built, day dwell TM-14 console-checked 12-07 |
 | B.2 item 7 Person | Concept approved (12-02); on v2 behind the preview (12-07) |
