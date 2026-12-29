@@ -460,7 +460,8 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   returned to does the same with what it lacks. What the server refused stays as it is. Focus stays in the top bar or in a
   text field when it is there; else it goes where Retry leads.
   A load that got no answer asks at once whether the server is there, so the offline pill comes with the error. When the
-  server is there after all, that counts as its return, at most once a minute (parent, for the TV; phones may).
+  server is there after all, that counts as its return, at most once a minute and three times in a row; what failed again
+  within the minute has its turn after it (parent, for the TV; phones may).
 - **ST-2a A film goes on by itself after a lost connection** (owner 12-29 for the TV; 12-17 for phones, via Mobale). A film
   that stopped because the server or the network was gone goes on where it stopped once the server answers again, and stays
   paused if the viewer had paused it. So does one that couldn't start for that reason. Every other player error waits for
