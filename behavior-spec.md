@@ -450,8 +450,9 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
 - **ST-1 Every page has a focus owner from its first frame.** While content loads, focus sits on something that can
   hold it (the bar, a placeholder or the page's first control); Up from there reaches the bar on landing pages.
 - **ST-2** An empty page or zone offers an action (Refresh, Back); an error offers Retry. Focus goes to that action.
-  Home, where the app starts, also reads again by itself 1, 2 and 4 s after a failed first load, behind the error;
-  content that comes takes its place, another failure changes nothing on screen. (owner 12-29)
+  Home, where the app starts, also reads again by itself 1, 2 and 4 s after a failed first load, behind the error, when
+  the failure can pass (no answer, a busy server or its own fault); content that comes takes its place, another failure
+  changes nothing on screen. A Retry that fails starts the tries anew. (owner 12-29)
 - **ST-3** A row that fails to load is left out; the other rows stay usable.
 - **ST-4** Loading spinners never take focus and never trap it.
 - **ST-5 A placeholder is seen or not shown.** A page skeleton or loading card appears on the first frame the page is
