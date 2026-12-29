@@ -325,10 +325,10 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      Match display resolution (Bale only), HDR, Dolby Vision, Hardware decoding, SDR brightness ›; *Streaming*
      Buffer ahead ›, Deinterlacing ›, Deinterlaced frame rate ›; *Episodes* Next episode › (Use profile setting /
      Auto-play / Ask / Off; owner 12-24), Ask if still watching after… ›, Next up prompt › (locked while Next episode is
-     Off), Skip intros ›, Skip credits › (Use profile setting / On / Off). While Next episode or Skip credits follows the
-     profile, its value reads the effective one, e.g. "Profile setting · Auto-play" (on phones Skip intros too, "Profile
-     setting · Ask"; owner 12-29 via Mobale, getbale/mobale b565459, mockup `docs/mockups/settings-episodes.png`);
-     *Skip buttons* Back ›, Forward ›.
+     Off), Skip intros ›, Skip credits › (Use profile setting / On / Off). While Next episode, Skip intros (owner 12-29) or
+     Skip credits follows the profile, its value reads the effective one, e.g. "Profile setting · Auto-play", "Profile
+     setting · Ask to skip" (on phones "Ask"; mockup getbale/mobale `docs/mockups/settings-episodes.png`); with a value of
+     this device's own it reads that value alone; *Skip buttons* Back ›, Forward ›.
    - **Audio:** Audio language › (Profile setting / Original language / the languages; owner 12-24), Lossless audio,
      TrueHD / Atmos; Dolby and DTS sound › (owner 12-16, from Mobale:
      values "On this phone" (default; the platform's word for the device) / "On the server", description "Phones
