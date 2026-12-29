@@ -215,6 +215,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    - **Filter "Request"**, the last pill: these titles alone, movies and series, as the grid, with the next pages. The
      count reads "16 to request" ("40+ to request" while there are more), "None to request" without any; empty: "No
      matches for “…”", "Try a shorter title or a different filter."; error with Retry (ST-2). No People rail.
+   - **Touch screens** (phones; owner 12-29 via Mobale, getbale/mobale 5edd998, mockup
+     `docs/mockups/search-request.png`): without results the two lines start right under the filters, where the first
+     heading would be, and the rail follows one gap L below them, so that its posters stay in view above the phone's
+     keyboard. The filter "Request" has no count by the field: its grid carries the heading "Available to request" with
+     the count beside it, as "Titles" has ("16", "40+" while there are more).
 6. **Calendar** (day view, owner 12-05; renders: e-busy, e-few with the safe lines, the picker open, and the
    worst cases Bulgarian, Czech, Arabic, Latvian, Japanese). Focus and data: behavior-spec PM-Cal.
    **Provisional** (owner 12-05): the page layout is still being explored against the
