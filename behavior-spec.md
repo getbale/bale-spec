@@ -613,3 +613,7 @@ window still doesn't fit.
 - **SR-3 A card says its place** (owner 12-29): "Continue Watching, Big Buck Bunny, 1 of 16". A card counts within
   its row (Explore all counts as one), an episode within its season, a card of a grid among all titles of the list as
   soon as the server has said how many there are, else among those that are loaded.
+- **SR-4 A page that opens is heard once** (owner 12-29, after a series page said its name twice). Its name is said together
+  with the first thing that has the focus, not before. Play on a series is called by its episode ("Play S01E01"): while
+  that is still being read, the page waits up to 1 s with what it says, and then goes by "Play". A move of the viewer's
+  ends the wait.
