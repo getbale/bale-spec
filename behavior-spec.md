@@ -453,11 +453,14 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   Home, where the app starts, also reads again by itself 1, 2 and 4 s after a failed first load, behind the error, when
   the failure can pass (no answer, a busy server or its own fault); content that comes takes its place, another failure
   changes nothing on screen. A Retry that fails starts the tries anew. (owner 12-29)
-  **Phones: failed pages load by themselves** (owner 12-29, via Mobale; the TV's answer is open). When the server answers
-  again after it didn't, or the app comes back on the screen, every page with an error that can pass reads again as if
-  Retry were pressed, once each time, so that a page that keeps failing isn't asked without end. So do Home's rows kept
-  from before when their read failed, and parts missing in a long list on screen. What the server refused stays as it is.
-  A load that got no answer asks at once whether the server is there, so the offline pill comes with the error.
+  **Failed pages load by themselves** (owner 12-29, phones via Mobale and the TV). When the server answers again after it
+  didn't, or the app comes back on the screen, the page on screen reads again what failed for a reason that can pass, as
+  if Retry were pressed, once each time, so that a page that keeps failing isn't asked without end. So do Home's rows
+  kept from before when their read failed, and parts missing on a page or in a long list on screen. A page that is
+  returned to does the same with what it lacks. What the server refused stays as it is, and so does the player's error: no
+  film starts by itself. Focus stays in the top bar or in a text field when it is there; else it goes where Retry leads.
+  A load that got no answer asks at once whether the server is there, so the offline pill comes with the error. When the
+  server is there after all, that counts as its return, at most once a minute (parent, for the TV; phones may).
 - **ST-3** A row that fails to load is left out; the other rows stay usable.
 - **ST-4** Loading spinners never take focus and never trap it.
 - **ST-5 A placeholder is seen or not shown.** A page skeleton or loading card appears on the first frame the page is
