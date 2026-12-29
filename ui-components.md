@@ -119,6 +119,11 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    (behavior-spec TM-17), never takes focus and offers no action: the app looks for the server again by itself, and the
    pill goes when it answers. A toast (item 6) has the same place: the pill is away while one shows and comes back after
    it.
+   - **Phones** (owner 12-29, via Mobale; picture `offline.png`, A, in getbale/mobale's docs/mockups): its right edge
+     stands gap M left of the bar's own buttons (Search and the profile), where a phone's toasts are too. A tap on it asks
+     the server at once, as in Silo's phone app; when there is still no answer, the toast "Can't reach the server." takes
+     its place, and then the pill comes back. Where the words don't fit whole (phones narrower than about 354 epx), the
+     icon stands alone in a circle as high as a tab, instead of words that end in "…".
 
 ## B.4 Components
 

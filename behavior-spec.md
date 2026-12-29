@@ -622,6 +622,8 @@ window still doesn't fit.
 
 ## 17. Screen readers
 
+For the TV and console apps. The phone app has none planned (owner 12-29, via Mobale).
+
 - **SR-1 Every move is heard** (owner 12-29). Whatever takes the focus is said by its name, once for each move, also when
   the same title stands in two rows, or something else takes the place of what had the focus. Nothing is said while the
   focus rests and only what is around it changes.
