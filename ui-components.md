@@ -19,6 +19,7 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    audio, subtitles, quality): a panel 128u wide, right-anchored on the content edge, as tall as its rows, bottom level with the button
    that opened it; capped so it never rises past the safe top from there (long lists must not take the screen), showing whole rows plus a faded half row as the more-above/below hint; the header shows the count;
    focus scrolls the list row by row, rows 24u in two lines, the choice on top (body) and its details below (caption, tertiary colour, never cut off unless longer than the row) or one line 20u when a row has no details, with › or ✓ on the right; a focused row's corner radius is half its height, like every pill, drill-in with a "‹ Title" header, 40% scrim.
+   The scrim covers the whole screen, the top bar too (written down 12-29).
    A menu opened from a header pill (the grid pages' Sort and Filter, the Calendar's filter) hangs below it instead:
    right edge on the content edge, top one S under the pill line, capped at the safe bottom the same way (owner 12-15,
    decision 31: the grid pages' Sort and Filter panels are plain menus; no centred library panel, eyebrow or one-line values).
@@ -107,7 +108,13 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    figures; 8 epx under the chip the controls' resting timeline (rail and played part, 28 epx row) at the target
    position; under that the elapsed clock left and "−remaining · Ends {local time}" right as on the controls
    (the "Ends" part left out when nothing remains). Shows for 1.2 s after the last press; taps in a row merge into
-   one change and keep it up. Narrator: silent (the position is read on the controls).
+   one change and keep it up. After a scan the chip keeps its label ("Fast-forward", "Rewind") until it goes, never a
+   change of nothing ("+0s"; owner 12-29). Narrator: silent (the position is read on the controls).
+8. **Offline pill** (written down 12-29 from the app): while the server doesn't answer, over every page of the
+   signed-in app but the player:
+   "Offline mode", white, semibold (Xbox 15.48 on an 18.92 line), padding 22 × 10 epx, full radius, #3A1F22 at 94 % with a
+   1 epx outline of white 16 %, centred on the screen, its top 92 epx from the screen's top, at most 460 epx wide. It never
+   takes focus and offers no action: the app looks for the server again by itself, and the pill goes when it answers.
 
 ## B.4 Components
 

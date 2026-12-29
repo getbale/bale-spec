@@ -194,7 +194,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    the details line; a title page: in the details line's place, since the playback parts leave it no room), and the
    viewer retries by acting again. The next action removes it.
 5. **Search.** Field (half width) and type filters on one line (the result count as caption text after the field
-   when it fits), results grid with the grid pages' rows. The People rail, when there is one, sits between the
+   when it fits; like every count in the app with the language's thousands separators, owner 12-29), results grid with
+   the grid pages' rows. The People rail, when there is one, sits between the
    header and the results and scrolls away with them (it fades out at the header stop like any grid content), after
    which result rows rest on the grid pages' two lines.
    **Titles to request** (owner 12-29, "Go ahead"; renders x-search-request, -rail, -end, -people, -none, -filter;
@@ -352,7 +353,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      Skip credits follows the profile, its value reads the effective one, e.g. "Profile setting · Auto-play", "Profile
      setting · Ask to skip" (on phones "Ask"; mockup getbale/mobale `docs/mockups/settings-episodes.png`); with a value of
      this device's own it reads that value alone; *Skip buttons* Back ›, Forward ›.
-   - **Audio:** Audio language › (Profile setting / Original language / the languages; owner 12-24), Lossless audio,
+   - **Audio:** Audio language › (Use profile setting / Original language / the languages; owner 12-24; as everywhere the
+     choice says "Use profile setting" and the row's value "Profile setting", owner 12-29), Lossless audio,
      TrueHD / Atmos; Dolby and DTS sound › (owner 12-16, from Mobale:
      values "On this phone" (default; the platform's word for the device) / "On the server", description "Phones
      can't play Dolby or DTS sound, so it's converted. Choose where."; per device, not synced to the profile; shown
@@ -366,7 +368,9 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      on), Reset look. Look panels show a sample line (PM-Settings-3).
    - **Appearance:** Accent colour ›; Home sections ›; *Top menu* Show audiobooks; *Cards* Poster size ›, Show age
      rating; *Title pages* Title art ›; Theme music, Loop; *Language* App language ›, Description language ›.
-   - **About:** App version (info); Diagnostics › (its own page; hidden in release builds, see below); Privacy policy ›; Licences ›. Each opens its link sheet (QR code and address) with two buttons side by side:
+   - **About:** App version (info); Diagnostics › (its own page; hidden in release builds, see below); Privacy policy ›; Licences ›. Each opens its link sheet, titled
+     as its row (owner 12-29): the sentence, right under it the QR code in its white frame, 10 epx, the address (written
+     down 12-29); then two buttons side by side:
      "Done" (focused first) and "Open in Edge", which launches the page in the system browser (Microsoft Edge on
      Xbox; the platform's browser elsewhere) and closes the sheet. Owner 12-08.
 
@@ -405,7 +409,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      ›), "Add an account on {server}" ›, and "Remove server" (destructive). After the servers: "Add a server" ›.
      No rename, no "Current" marker, no account dialog. Select on an account: one confirmation ("Sign out of
      {user}?", what leaves this Xbox, and that the server goes too when it is the server's only account;
-     Cancel focused first, Sign out destructive). Select on an account that needs signing in: "Sign in again",
+     Cancel focused first, Sign out destructive). A server that goes takes all its accounts along: the session of each
+     is ended on the server too, and one that can't be reached still leaves this Xbox (owner 12-29). Select on an account that needs signing in: "Sign in again",
      "Sign out" (destructive), Cancel. Remove server confirms first, naming the accounts it signs out of. The
      tvOS footer becomes the account rows' description ("Sign out of this account. It and its settings leave
      this Xbox; signing out of a server's only account removes the server too."); every row has one. Up/Down
@@ -483,7 +488,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      that is open, or was until Switch profile closed it, else on the first one. (tvOS; 12-23)
    - **Manage profiles**: the same page; title "Manage profiles", "Choose a profile to change it." (secondary), a
      round `pencil` badge (15u, panel surface; white with dark icon on focus) on each picture's lower right, no Add
-     profile, one button "Done" (`check`). Select opens the editor. Back does the same as Done.
+     profile, one button "Done" (`check`). Select opens the editor. Back does the same as Done. Managing goes on until
+     then, whatever was opened, saved or cancelled before it or during it (owner 12-29).
    - **New profile / Edit profile**: item 9's two parts, all on one screen. Left column: title; Name (item 9's
      field, `user` icon; focused first on New); rows S apart, button-height pills with rest fill, label left, value
      (quaternary) and › right, focused as a Settings row: "PIN" Off/On ›, "Kids profile" Off/On (Select toggles),

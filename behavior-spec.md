@@ -95,8 +95,8 @@ Username, Password (sign-in), the profile name, the Search query.
 - **TI-1** Focus on a field makes it the one that types: keys typed (a keyboard, the on-screen keyboard) edit it.
   The page opens with its first field active when focus starts there.
 - **TI-2** Select (A, Enter) on a field opens the on-screen keyboard (input scope: URL for the address, name for
-  Username and the profile name, password for Password, search for Search). A busy page (connecting, signing in,
-  saving) doesn't open it.
+  the profile name, a user name's for Username, which starts in lower case (owner 12-29), password for Password, search
+  for Search). A busy page (connecting, signing in, saving) doesn't open it.
 - **TI-3** Enter while the keyboard is up: address → Connect; Username → Password; Password → sign in; profile
   name → the keyboard closes, the name stays as typed; Search → nothing (results already follow typing; §14).
   From Username to Password the on-screen keyboard stays up if the controller opened it, and closes if it was opened
@@ -285,7 +285,8 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   input until the server answers, then the row is rebuilt from the answer and focus stays in its place (the status
   pill being unfocusable, focus moves to the next focusable action, else the rail, as PM-Req-1). Cancel and Notify
   act at once, without a dialog (as tvOS `RequestDetailView`); a failure leaves the row unchanged and shows its message (B.2
-  item 11) until the next action.
+  item 11) until the next action. An answer moves focus only within the row: where the viewer has gone elsewhere
+  meanwhile (the back bar, the synopsis, the rail), focus stays there. (owner 12-29)
 - **PM-Req-4** Select on a rail card opens that title: its Detail page when it is in the library, else its Request
   Detail (pushed; Back returns to the card). The rail never scrolls the page (B.2 item 11).
 
@@ -413,8 +414,8 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
 - **RT-4 Changed data:** item moved in its row → follow the id, keep its slot where possible; item gone → its
   neighbour at the old index; row gone → the nearest row below, else above; rows added above → the remembered row
   keeps the anchor line. An item is never followed into a different row.
-  History, Watchlist and Favorites are read again on every return, behind the cards already shown: only a changed
-  list is drawn again. (Android TV refreshes them on every resume; 12-23)
+  History, Watchlist, Favorites and For You's rows (owner 12-29) are read again on every return, behind the cards
+  already shown: only a changed list is drawn again. (Android TV refreshes them on every resume; 12-23)
 - **RT-5 Return targets:** from Detail → the card that opened it; from a row's grid → Explore all; from a person
   page → the cast card; from the player → the page that started playback, on the same item, with its data re-read
   (Continue Watching updated; Deviation: Home re-reads its rows during playback, owner 11-29).
@@ -437,6 +438,8 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
 - **OV-1 Opening** an overlay remembers its opener, makes everything behind it unfocusable, and focuses its entry
   item (PM-Overlay-1).
 - **OV-2** While open, it is the only zone (FR-2 and FR-5 apply inside it).
+- **OV-4 Levels of a menu:** Left goes back one level like Back, in every menu with levels ("…" on a title page, Filter);
+  on the first level Left does nothing, unless the menu opened beside its button, which it closes onto. (owner 12-29)
 - **OV-3 Closing** (Back, a choice, or Cancel) returns focus to the opener; if the opener is gone, FR-7 applies on
   the page. (Android D §2; tvOS l.174)
 
@@ -445,6 +448,8 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
 - **ST-1 Every page has a focus owner from its first frame.** While content loads, focus sits on something that can
   hold it (the bar, a placeholder or the page's first control); Up from there reaches the bar on landing pages.
 - **ST-2** An empty page or zone offers an action (Refresh, Back); an error offers Retry. Focus goes to that action.
+  Home, where the app starts, also reads again by itself 1, 2 and 4 s after a failed first load, behind the error;
+  content that comes takes its place, another failure changes nothing on screen. (owner 12-29)
 - **ST-3** A row that fails to load is left out; the other rows stay usable.
 - **ST-4** Loading spinners never take focus and never trap it.
 - **ST-5 A placeholder is seen or not shown.** A page skeleton or loading card appears on the first frame the page is
@@ -468,6 +473,8 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   the failure is logged; Back still leaves the player and saves progress as usual. The next press that would show
   the layer tries again. A start that fails for a playback reason still shows the player's error state. No second
   copy of the controls is kept as a fallback.
+- **ST-7 A press always has an answer:** when what it opens can't be found (a cast member the server has no page for),
+  the toast "This couldn't open" says so and focus stays where it is. (owner 12-29)
 
 ## 10. Player
 
@@ -481,7 +488,8 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   rewind/fast-forward.
 - **PL-3** Shoulders: previous/next chapter.
 - **PL-4** Controls hide after TM-9 without input.
-- **PL-5** Media-remote keys keep the platform's standard mapping.
+- **PL-5** Media-remote keys keep the platform's standard mapping. A remote's Select acts as Select on every part of the
+  player, however the platform names the key (on Xbox also "navigation accept"). (owner 12-29)
 - **PL-6 Back order:** close an open panel or menu → take down a timed skip button (PL-12) → hide the controls → stop and
   leave (RT-5).
 - **PL-7 Start screen** (owner 12-08): until the first frame plays, only Back (or the media Stop key) acts; no
@@ -511,12 +519,19 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   player closes at the end as after Back (PM-Series-5). With Off, the player's own Next Up button still opens the prompt,
   without a countdown; the player closes at the end all the same. "Auto-play next" in the Options shelf reads Off with
   both Ask and Off; Select there turns auto-play on, and from auto-play goes to Ask.
+  **Back while the next episode is on its way** (chosen, or its countdown over, and not on screen yet) stops it, as Hide
+  does: nothing starts, and this episode plays on; when it has ended, the player closes. **An episode that ends before
+  the next one is known** (Auto-play and Ask) stays on its last picture with the waiting mark for at most 5 s, asking
+  again when the first question failed; then the prompt comes as at any end, or the player closes when there is none.
+  Back closes it at once. (owner 12-29; Android TV also asks again at the end)
 - **PL-12 Skip buttons** (owner 12-26): Skip Intro, Skip Recap and Skip Credits each show for 10 s once playback runs into
   their part, and so does Watch Intro after an intro that was skipped by itself. The button has focus as it appears, so one
   Select skips; Back takes it down for good. A pause holds its time. When the time runs out nothing is decided: going back
   into the part shows it again, and while the controls are up it is there without a time, reached by Up from the bar. One
   button at a time: the intro's before the others, and Next up before Skip Recap and Skip Credits. "Skip intros" set to
   Never or Always says nothing about recaps and credits, which always ask, unless "Skip credits" is on.
+- **PL-13 Subtitles that can't be loaded** are asked for once more after 10 s, text and picture subtitles alike, while
+  the same track is still chosen. (owner 12-29)
 
 ## 11. Timing
 
