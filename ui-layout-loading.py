@@ -237,7 +237,7 @@ def use_grid_more():
             if r == 1: continue
             item = PG.GRID[(r + 1)*n + c]
             rows.append(C.artwork(item.get("image"), f"left:{xs[c]}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;object-fit:cover", "a ring" if (r, c) == (0, 3) else "a"))
-            rows.append(f"<div class='a t' style='left:{xs[c]}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if (r, c) == (0, 3) else f'color:{C.TERTIARY}'}'>{E(item['title'])}</div>")
+            rows.append(f"<div class='a t' style='left:{xs[c]}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if (r, c) == (0, 3) else f'color:{C.CARD_TITLE}'}'>{E(item['title'])}</div>")
     C.masked(o, rows, C.grid_mask(C.T + C.BAR_H, C.T + C.BAR_H + C.G_L))
     next_top = top + pitch
     o.append(mark(MARK_ZONE, centre=(C.W/2, min(next_top + h/2, (next_top + C.B)/2 + MARK_ZONE/2))))

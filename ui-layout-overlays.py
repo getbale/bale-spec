@@ -115,7 +115,7 @@ def panel(header,rows,focus=0,back=False,first=0):
         yy=vt; k=0
         for r in rows:
             if r is None:
-                o.append(f"<div class=a style='left:{MENU_PAD+C.G_S}px;top:{yy+C.G_S/2-0.5}px;width:{iw-2*C.G_S}px;height:1px;background:{C.PILL_FILL}'></div>"); yy+=C.G_S; continue
+                o.append(f"<div class=a style='left:{MENU_PAD+C.G_S}px;top:{yy+C.G_S/2-C.u/4}px;width:{iw-2*C.G_S}px;height:{C.u/2}px;background:{C.fill('hairline')}'></div>"); yy+=C.G_S; continue
             html,h=menu_row(r, k==focus, MENU_PAD, yy, iw); o.append(html); yy+=h; k+=1
         o.append("</div>"); return "".join(o), fit, None
     win=menu_window(heights, fit['rows'], first, focus)

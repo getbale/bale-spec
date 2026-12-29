@@ -103,6 +103,7 @@ BTN_H,TAB_H,BAR_H = (TOK[key] for key in ("button_height", "tab_height", "top_ba
 RAD,POSTER_RAD = (TOK["radius"][key] for key in ("card", "poster"))
 RING_OFF,RING_W = TOK["focus"]["offset"], TOK["focus"]["line"]
 PROGRESS_TINT = color("progress_tint")
+PROGRESS_TRACK, CARD_TITLE = fill("card_progress_track"), fill("card_title_rest")
 PAGE_BG, WHITE, INK = (color(key) for key in ("page_background", "text.primary", "fill.focused_text"))
 SECONDARY, TERTIARY, QUATERNARY = (color(f"text.{key}") for key in ("secondary", "tertiary", "quaternary"))
 FOCUSED_FILL = color("fill.focused")
@@ -474,10 +475,10 @@ def cards(o,kind,heading,items,y,focus=None,prog=None,checks=(),numbered=False,r
             if not continue_badges:
                 o.append(f"<div class=a style='left:{x+ins}px;top:{y+ins}px;display:flex;flex-direction:column;gap:{u}px;align-items:flex-start'>{''.join(chip(t) for t in top)}</div>")
                 if bot: o.append(f"<div class=a style='left:{x+ins}px;top:{y+h-ins-ch}px'>{chip(bot)}</div>")
-        if prog and prog[i%len(prog)]: o.append(f"<div class=a style='left:{x+G_M}px;top:{y+h-G_M-float(TOK["card_progress_height"])}px;width:{w-2*G_M}px;height:{float(TOK["card_progress_height"])}px;border-radius:{u}px;background:rgba(255,255,255,.3)'><div style='width:{prog[i%len(prog)]*100:.0f}%;height:100%;background:{ACC['mark']};border-radius:{u}px'></div></div>")
+        if prog and prog[i%len(prog)]: o.append(f"<div class=a style='left:{x+G_M}px;top:{y+h-G_M-float(TOK["card_progress_height"])}px;width:{w-2*G_M}px;height:{float(TOK["card_progress_height"])}px;border-radius:{u}px;background:{PROGRESS_TRACK}'><div style='width:{prog[i%len(prog)]*100:.0f}%;height:100%;background:{ACC['mark']};border-radius:{u}px'></div></div>")
         if i in checks: o.append(f"<div class=a style='left:{x+w-G_M-TOK["watch_badge_size"]}px;top:{y+G_M}px;width:{float(TOK["watch_badge_size"])}px;height:{float(TOK["watch_badge_size"])}px;border-radius:50%;background:#00BC7D;box-shadow:inset 0 0 0 {u/2}px rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center'>{ico('check',float(P["card_progress"]["check_size"]))}</div>")
         t=caption(i)
-        o.append(f"<div class='a t' style='left:{x}px;top:{y+h+G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if focus==j else f"color:{TERTIARY}"}'>{t}</div>")
+        o.append(f"<div class='a t' style='left:{x}px;top:{y+h+G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if focus==j else f"color:{CARD_TITLE}"}'>{t}</div>")
     masked(row, o, row_mask())
     return y+h+G_S+TXT['body'][1]
 def guides(o):

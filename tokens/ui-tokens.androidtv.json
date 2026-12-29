@@ -62,6 +62,14 @@
       "picker_origin_alpha": 0.07,
       "weekday_alpha": 0.75
     },
+    "card_progress_track": {
+      "alpha": 0.3,
+      "color": "#FFFFFF"
+    },
+    "card_title_rest": {
+      "alpha": 0.78,
+      "color": "#FFFFFF"
+    },
     "destructive": {
       "dark": "#FF6B78",
       "light": "#D22F3F"

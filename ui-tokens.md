@@ -61,10 +61,11 @@ The BALE wordmark is artwork, not UI text. Mixed-case labels next to icons use t
 |---|---|
 | Page background | #0C0D10 |
 | Text primary / secondary / tertiary (also picker details) / quaternary | #FFFFFF / #D6D6D6 / #C8CCD2 / #8A8E96 |
+| Card title at rest (12-28) | white 78 % over the page (a neutral grey, about #CACACA); focused white. The same for a count beside a heading or a tab's name on the page, and for the player shelf's quiet text. The tertiary colour stays for text on panels, dialogs and Settings |
 | Accent | the server's accent, derived per use (below); #E3B54B when the server sets none |
 | Destructive | #D22F3F on light, #FF6B78 on dark |
 | Surfaces: dialog / panel | #1B1D22 / #1C1E23 |
-| Floating-surface shadow (dialog card, menu panel; as in the approved renders) | black 50 %, offset 6u down, 20u blur (Xbox 12 / 40 epx) |
+| Floating-surface shadow (dialog card, every menu panel, the libraries' menus too; as in the approved renders) | black 50 %, offset 6u down, 20u blur (Xbox 12 / 40 epx) |
 | Text on artwork shadow (owner 12-08; one layer since 12-11) | black 45 %, offset 0.5u down, 1.5u blur, one layer (owner 12-11 chose it over the earlier soft 25 % shadow plus a 17.5 % contact shadow: as readable, half the layers). On every text and icon drawn straight on artwork or video with no surface of its own (hero and Detail lines, headings on the backdrop fade, top bar tabs and initial over a backdrop, player overlay text and the player start status). Not on surfaces (Settings, dialogs, menus, panels, pills, buttons). Stronger own rules stay: hero title, wordmark, card badges, subtitles |
 | Rating boxes (owner 12-08) | colors.rating: each known source's fill and ink (two-stop ink for TMDB and Letterboxd), outline in its contrast colour; unknown sources `other` |
 | Grid section dim (Collections shelves, owner 12-08) | rows of the sections other than the focused card's at 35 % opacity, only while focus is in the grid |
@@ -73,7 +74,8 @@ The BALE wordmark is artwork, not UI text. Mixed-case labels next to icons use t
 | Top bar (B.4) | #2A2C31 pills 35 % / 70 % (focus in the page / in the bar), the current page's 45 % / 90 %; icons white, other tabs' 35 % at rest; focus = white outline 1u inside the pill; the current page's accent bar (accent mark) is the bar's only colour |
 | Accent gradient (owner 12-10) | accent backdrop at 40 %, radial: centre 30 % W / 10 % H, radii 120 % W × 90 % H, to clear at 70 % of the radius, over the page background; dithered; still and never animated. On every page with no backdrop of its own: sign-in pages, Who's watching, profile editor, Change account, Settings and its sub-pages (Accounts, Customize Home), the poster pages (grids, Search, Calendar, Person), and the empty and error states of pages that otherwise have a backdrop (Home, library landings, title pages, Requests; owner 12-11). It stays still while the page scrolls over it |
 | Progress tint (watched share inside the white primary button) | #C9CCD2 |
-| Hairline (12-17) | white 12 % (#1FFFFFFF), 1 physical px at every scale. Between rows that share one surface: the Detail Details rows (B.1) and, on touch screens that group Settings rows into one panel, between those rows (no line above the first or below the last). Bale's TV Settings rows are separate pills with a gap and have none |
+| Card progress track: the part of a card's progress bar not yet watched (12-28) | white 30 %; the watched part is the accent mark |
+| Hairline (12-17) | white 12 % (#1FFFFFFF), 1 physical px at every scale. Between rows that share one surface: the Detail Details rows (B.1) and, on touch screens that group Settings rows into one panel, between those rows (no line above the first or below the last). Between the groups of a menu it has the same colour and is 0.5u thick (12-28). Bale's TV Settings rows are separate pills with a gap and have none |
 | Scrims: dialog / menu | black 62 % / 40 % |
 | Badge ground | the style's own fill; bare-text styles get the edge scrim (black 85 % → 60 % → 0 over 3 badge heights) |
 | Edge fade | one fixed mask per row/grid (§2.3 rule 4): opaque inside the safe area, linear to 0 across the margin to every screen edge, the same on all four sides; a capped menu's hint is half of the row it cuts, fading linearly from opaque to 0 |

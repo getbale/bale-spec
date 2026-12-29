@@ -55,7 +55,7 @@ def grid(o,items,rows=None,badges=True,focus=0,fade=True):
             if badges:
                 top_b,bot=C.PB[i%len(C.PB)]
                 C.badges(o, x, y, w, h, [C.E(t) for t in top_b], C.E(bot))
-            o.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if i==focus else f"color:{C.TERTIARY}"}'>{C.E(items[i%len(items)]["title"])}</div>")
+            o.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if i==focus else f"color:{C.CARD_TITLE}"}'>{C.E(items[i%len(items)]["title"])}</div>")
     C.masked(g, o, C.grid_mask(C.IB["logo"][1], GRID_ROW1) if fade else "")
     return GRID_ROW1,n,w
 def empty_state(o,heading,hint):
@@ -159,7 +159,7 @@ def library_collections_shelves():
         for c, i in enumerate(cells):
             f = r == focus_row and c == 0; it = items[i % len(items)]; y = GRID_ROW1 + r * pitch
             part.append(C.artwork(it.get("image"), f"left:{xs[c]}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;object-fit:cover", f"a{' ring' if f else ''}"))
-            part.append(f"<div class='a t' style='left:{xs[c]}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if f else f'color:{C.TERTIARY}'}'>{C.E(it['title'])}</div>")
+            part.append(f"<div class='a t' style='left:{xs[c]}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if f else f'color:{C.CARD_TITLE}'}'>{C.E(it['title'])}</div>")
         dim = '' if sec == rows[focus_row][0] else f'opacity:{SECTION_DIM};'
         g.append(f"<div class=a style='left:0;top:0;{dim}'>{''.join(part)}</div>")
     C.masked(o, g, C.grid_mask(C.IB["logo"][1], GRID_ROW1))
@@ -303,7 +303,7 @@ def person():
     n,w,xs=C.fit('poster'); h=C.height("poster"); y=C.LINE+C.D["heading_to_art"]
     for i,(src,t,pos) in enumerate(PERSON["library"]):
         o.append(f"{C.artwork(src, f"left:{xs[i]}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;object-fit:cover;object-position:{C.E(pos)}", f"a{' ring' if i==0 else ''}")}")
-        o.append(f"<div class='a t' style='left:{xs[i]}px;top:{y+h+C.G_S}px;width:{w}px;{'' if i==0 else f"color:{C.TERTIARY}"}'>{C.E(t)}</div>")
+        o.append(f"<div class='a t' style='left:{xs[i]}px;top:{y+h+C.G_S}px;width:{w}px;{'' if i==0 else f"color:{C.CARD_TITLE}"}'>{C.E(t)}</div>")
     page("".join(o),'x-person')
 # ---------- Calendar day view (B.2 item 6) ----------
 CALENDAR_TODAY = date(2026, 12, 5)
@@ -611,7 +611,7 @@ def person2():
         x=xs[i]
         if src: o.append(f"{C.artwork(src, f"left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;object-fit:cover;object-position:{C.E(pos)}", f"a{' ring' if i==0 else ''}")}")
         else: o.append(f"<div class=a style='left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;background:rgba(255,255,255,.06);border:{C.u/2}px dashed rgba(255,255,255,.14);display:flex;flex-direction:column;justify-content:flex-end;padding:{C.G_S}px'><div class=t style='font-weight:600;color:#c8ccd2;line-height:{C.TXT['body'][1]}px'>{C.E(t)}</div></div>")
-        o.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if i==0 else f"color:{C.TERTIARY}" if src else f"color:{C.QUATERNARY}"}'>{C.E(t) if src else C.E(yr)}</div>")
+        o.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if i==0 else f"color:{C.CARD_TITLE}" if src else f"color:{C.QUATERNARY}"}'>{C.E(t) if src else C.E(yr)}</div>")
     page("".join(o),'x-person2')
 # ---------- Calendar alternatives ----------
 # ---------- Person options (library-only filmography, as Silo returns it) ----------
@@ -631,7 +631,7 @@ def works_row(o,items,filters):
     for i,(src,t,pos) in enumerate(items[:n+1]):   # the next card sits in its slot past the content edge
         x=xs[0]+i*C.pitch("poster")
         row.append(f"{C.artwork(src, f"left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-radius:{C.POSTER_RAD}px;object-fit:cover;object-position:{C.E(pos)}", f"a{' ring' if i==0 else ''}")}")
-        row.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if i==0 else f"color:{C.TERTIARY}"}'>{C.E(t)}</div>")
+        row.append(f"<div class='a t' style='left:{x}px;top:{y+h+C.G_S}px;width:{w}px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;{'' if i==0 else f"color:{C.CARD_TITLE}"}'>{C.E(t)}</div>")
     C.masked(o, row, C.row_mask())
 DJ = PERSON["library"]
 def personP1():
