@@ -110,11 +110,15 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    (the "Ends" part left out when nothing remains). Shows for 1.2 s after the last press; taps in a row merge into
    one change and keep it up. After a scan the chip keeps its label ("Fast-forward", "Rewind") until it goes, never a
    change of nothing ("+0s"; owner 12-29). Narrator: silent (the position is read on the controls).
-8. **Offline pill** (written down 12-29 from the app): while the server doesn't answer, over every page of the
-   signed-in app but the player:
-   "Offline mode", white, semibold (Xbox 15.48 on an 18.92 line), padding 22 × 10 epx, full radius, #3A1F22 at 94 % with a
-   1 epx outline of white 16 %, centred on the screen, its top 92 epx from the screen's top, at most 460 epx wide. It never
-   takes focus and offers no action: the app looks for the server again by itself, and the pill goes when it answers.
+8. **Offline pill** (owner 12-29, decision 72): while the server doesn't answer, on the pages with the top bar (a title
+   page says itself what it couldn't load): Lucide `cloud-off` (B.4 Icons) and "Offline mode" in the top bar's row, as high
+   as a tab and centred on the bar, its right edge gap M left of the profile button. Inside: the icon 5u from the left
+   edge at a tab's icon size, 3u gap, the words (body, semibold, on their optical centre like a button's label), 6u
+   right padding; all white on #3A1F22 at 94 %, full radius, a 1 epx outline of white 16 %. It never reaches nearer than
+   gap M to the last tab at its widest; words that don't fit end in "…". It fades in and out over 150 ms
+   (behavior-spec TM-17), never takes focus and offers no action: the app looks for the server again by itself, and the
+   pill goes when it answers. A toast (item 6) has the same place: the pill is away while one shows and comes back after
+   it.
 
 ## B.4 Components
 
