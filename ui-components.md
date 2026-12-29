@@ -93,6 +93,8 @@ Generator: `docs/ui/ui-layout-overlays.py`.
    Shows 4 s, fades in and out over 150 ms (behavior-spec TM-17); a new toast replaces the one showing. Narrator
    reads it once as a polite live region. The old styles (the blue pill at the bottom centre, the dark box at the
    bottom left, the player's blue box at top left from Android TV) go.
+   - **Touch screens** (phone player; via Mobale 12-29): the player's top bar has buttons in the top-right corner, and a
+     toast never covers a control, so the card's top edge sits S below that bar, its right edge on the content edge.
 7. **Player skip feedback** (12-18, decision 45; written down from the shipped look at the Rust port): passive
    feedback for a skip, chapter jump or steady scan (behavior-spec PL-2, PL-3) while the on-screen controls are hidden;
    never focusable, never shown while the controls are up (their own timeline shows the position). Along the bottom:

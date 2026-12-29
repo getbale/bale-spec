@@ -244,6 +244,9 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   episode, or the season's, from the start: it is what the viewer chose (12-23). "Show Series Info" in "…" brings the
   series back, and with it the season, the rail's place and Play's episode the page would open with; focus stays on "…".
   (Android TV)
+  **Touch screens** (via Mobale 12-29, as in PM-Series-8's mockup, panel 1): the page opens with the episode Play names
+  already chosen (PM-Series-8), so Play, the synopsis and the details line are that episode's from the start; the title
+  and the metadata line stay the series'. "…" has no "Show Series Info" there.
 - **PM-Series-11 Upcoming and missing episodes** (owner 12-25; look: `ui-components.md` B.4). Where the server names a
   season's episodes that have no file, the rail shows them among the season's own, each at its number's place. One
   that airs today or later is upcoming, one that aired before today is missing, by the date where the viewer is; an
@@ -479,6 +482,8 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   Android TV: the position is saved, the session ends and the player closes. Back in the app the viewer is on the page
   the player was opened from, which comes back as after Back (RT-5); never on an error, and nothing plays by itself.
   What only lies over the app (the Xbox Guide) changes nothing: the film plays on. (12-23)
+  **Phones** (via Mobale 12-29): leaving the app doesn't end the viewing. The film goes on in picture in picture or in
+  the background, as in Silo's phone apps.
 - **PL-9 Subtitles and the controls:** while the controls are up, the lines they would cover stand above them, and
   return as the controls go (160 ms each way). A line with its place elsewhere, at the top of the picture or over a
   sign in it, stays; it makes room only where a raised line would touch it, and no line leaves the picture. This holds
