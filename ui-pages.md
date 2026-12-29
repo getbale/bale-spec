@@ -519,6 +519,9 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
     - **Loading and errors:** Detail's skeleton until the title loads; a failed load shows the standard error with
       Retry (ST-2); a failed Request, Cancel or Follow leaves the row as it was
       and puts its message (Destructive) last in the details line until the next action.
+    - **Touch screens** (phones; owner 12-28 via Mobale, getbale/mobale 86e32af, mockup
+      `docs/mockups/request-detail.png`): the two places are stacked, each at the full content width: the second
+      (Cancel request, Notify me when available / Stop notifying me) below the first. Labels, icons and fills as above.
 12. **Requests** (owner 12-16, "build it as rendered"; renders x-requests-new, -pending; generator
     `ui-layout-requests.py`; decisions #35). The page the profile menu's Requests opens. It is a library landing (B.1:
     top bar, backdrop and scrims, info box, rows); nothing else is its own.
@@ -534,3 +537,11 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
       one title line under each card (no year line). Rows scroll as a landing's.
     - **Loading, empty, error:** the landing skeleton; empty: the standard empty state ("Nothing here yet", hint "Use
       Search to find a movie or series to request"); error with Retry (ST-2).
+    - **Touch screens** (phones; owner 12-28 via Mobale, getbale/mobale 86e32af, mockup `docs/mockups/requests.png`):
+      no hero. The page opens like History: back button, page title, then the rows, over the accent gradient, as every
+      page without a backdrop of its own. A card of "Your requests" carries the request's status as a caption line under
+      the title: the status alone, without "Requested" and without a reason ("Pending", "On the way", "Declined");
+      Declined in Destructive (open: whether a failed request is too; the mockup shows none). The other rows keep one
+      title line. Press and hold on one of your requests opens its request actions (behavior-spec PM-ReqList-2) under the
+      title's name, and the request facts are the menu's last line, in caption size, as there is no hero to carry them:
+      "Requested <day> · <status> · <quality summary>" ("Requested Dec 14 · Pending · 1080p").
