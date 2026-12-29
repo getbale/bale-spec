@@ -295,7 +295,9 @@ Zones top to bottom. Entry rule in brackets. Edges not listed are `stop` (Left/R
   the first row. The rows carry no Explore all card. The hero follows the focused card after the landing dwell.
 - **PM-ReqList-2** Select on a card opens it: its Detail page when the title is in the library, else its Request Detail
   (pushed; Back returns to the card). Hold Select (500 ms) or Menu opens the card's request actions (the standard
-  action dialog). Back goes to Home (BK-1).
+  action dialog). An answer to an action moves focus only while the page has it: a viewer who has gone to the top bar
+  meanwhile stays there, and Down enters the page beside the card that went (RT-4). (owner 12-29) Back goes to Home
+  (BK-1).
 
 ### Calendar (day view; sliding strip and picker, owner 12-05; provisional, see `ui-spec.md` B.2 item 6)
 Layout: `ui-spec.md` B.2 item 6.
