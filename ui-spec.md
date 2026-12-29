@@ -52,7 +52,7 @@ table below when it changes a section's status.
 
 ## 0. How to change the UI (owner rule 2026-12-02)
 
-1. **Spec first.** A UI change starts here: change a token or rule, never a number in XAML.
+1. **Spec first.** A UI change starts here: change a token or rule, never a number in the code.
 2. **Render.** Re-render with the generators (`docs/ui/ui-layout-gen.py` for Home, library and Detail,
    `docs/ui/ui-layout-pages.py` for the other pages, `docs/ui/ui-layout-overlays.py` for dialogs and menus, `docs/ui/ui-layout-accent.py` for the accent sheet (`BALE_ACCENT=#rrggbb`);
    `uv run python -I docs/ui/ui-layout-gen.py xbox|tvos|roku [peek]`, with Python 3.12 or later). The generators
@@ -61,13 +61,13 @@ table below when it changes a section's status.
    Keep the data and renders containing it out of Git. With the variable unset, the scripts draw neutral
    placeholders. The default renders show the row-end fade and put Pill badges (the server-setting look) on every poster.
 3. **Approve.** The owner approves the render.
-4. **Build.** Code reads every size from `LayoutTokens` (Bale.Core), computed from the platform inputs with
+4. **Build.** Code reads every size from the token module (Bale: `native/bale-core/src/layout_tokens.rs`), computed from the platform inputs with
    the same formulas; tests compare it with the generator's numbers.
 
 **Token file.** Change numeric tokens and formulas in `docs/ui/ui-tokens.yaml` and record the design rules and reasons
 here. Run `uv run docs/ui/ui-tokens.py all` to refresh the committed platform JSON (`docs/ui/tokens/`), then re-render
-the affected pages for approval. The generators read that JSON, and Bale.Core tests (`UiTokensSpecTests`) check that
-the corresponding C# values match. `uv run docs/ui/ui-tokens.py --check` verifies that the committed JSON is current;
+the affected pages for approval. The generators read that JSON, and the tests of bale-core and bale-ui
+(`layout_tokens/spec_tests.rs`, `layout/spec_tests.rs`) check that the code's values match. `uv run docs/ui/ui-tokens.py --check` verifies that the committed JSON is current;
 the pre-push hook runs it when token files change.
 
 Units: epx (effective pixels, 960 × 540 canvas at 1080p). Sources: an owner decision (dated), platform guidance, or
@@ -103,7 +103,7 @@ Why each rule is what it is (dates, renders compared, rejected options, the owne
 
 ## B.6 Migration status
 
-`LayoutTokens` (Bale.Core) computes every token and derived value above from the platform inputs, with tests that
+The token module (Bale: `native/bale-core/src/layout_tokens.rs`) computes every token and derived value above from the platform inputs, with tests that
 match the generator's numbers for Xbox, tvOS and Roku. Every page now runs on layout v2: the v1 code and the debug
 switch between the two were deleted on 12-07 (0.2.988). The v1 rules stay in `docs/ui/archive/ui-spec-v1.md` for
 reading only.
@@ -122,8 +122,6 @@ reading only.
 
 Loading (B.4 Loading, approved 12-07): built, no platform rings left. Player buffering shows the bar on the timeline's line
 (console-checked 0.2.990, with and without the controls up). Request Detail uses Detail's skeleton (ui-pages B.2 item 11).
-
-Once every page reads `LayoutTokens`, a build check fails on literal layout sizes in XAML.
 
 ## Input, focus and motion
 

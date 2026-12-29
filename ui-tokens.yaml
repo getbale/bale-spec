@@ -51,7 +51,7 @@ tokens:
   aspect: {poster: "2 / 3", wide: "16 / 9", cast: "1"}
   count: {synopsis_lines: "2", card_caption_lines: "1"}
   badge_reference_width: "185" # From the server overlay contract (§2.3 rule 5).
-  # Inter Variable's bundled font tables. LayoutTokensTests checks these against the font.
+  # Inter Variable's bundled font tables. A test of bale-ui (`font_tests.rs`) checks these against the font.
   inter: {units_per_em: "2048", cap_height: "1490", x_height: "1118", ascent: "1984", descent: "494"}
   # Approved A–Z column sizes (B.2.3).
   az_width: 20

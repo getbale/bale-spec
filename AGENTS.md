@@ -20,7 +20,6 @@ This repository (getbale/bale-spec) holds the UI specification and its tools. Ba
 - `archive/ui-spec-v1.md`: the v1 rules that pages not yet on layout v2 still follow (`ui-spec.md` §B.6), and the
   old section numbers. **Never take rules, numbers or decisions from the archive**; when a page moves to v2, its
   v1 material there is history only. The full pre-cleanup spec is the Git tag `ui-spec-v1-final`.
-- `focus-building-blocks.md`: the shared focus building blocks pages must use.
 
 ## Workflow
 
@@ -31,7 +30,7 @@ This repository (getbale/bale-spec) holds the UI specification and its tools. Ba
    the state after a value changes (owner 12-08: three console bugs showed only in states no render had drawn).
    Check that the rule text and the render say the same thing before asking for approval.
 3. **Approve.** The owner approves the render.
-4. **Build.** Code reads every size from the token module (Bale: `LayoutTokens` in Bale.Core), computed from the
+4. **Build.** Code reads every size from the token module (Bale: `native/bale-core/src/layout_tokens.rs`), computed from the
    platform inputs with the same formulas; tests compare it with the generators' numbers.
 
 ## Who writes what

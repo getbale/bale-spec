@@ -107,10 +107,8 @@ Generator: `docs/ui/ui-layout-overlays.py`.
 
 ## B.4 Components
 
-Shared components: a fix in one place fixes every screen (§1 rule 5). Code: MediaCard (`Themes/MediaCards.xaml`),
-MediaRail (`Controls/MediaRail.xaml`), MediaGrid (`Services/MediaGrid*.cs`), SkylineModalDialog,
-SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; player chrome in
-`docs/player-controls.md`.
+Shared components: a fix in one place fixes every screen (§1 rule 5). Code: `native/bale-ui/src`; the
+player's controls are described in Bale's `docs/player-controls.md`.
 
 - **Wide card art** (owner 12-06; renders: Continue Watching before/after, a series' episode rail with three
   still-less episodes, today vs the series' wide art vs its logo over that art). Every wide card that shows a title
@@ -266,8 +264,8 @@ SettingsPickerSheet, SettingsValueRow, DetailActionPopover, EmptyStateView; play
   Scrolling content under the back bar (Detail's info box and rows, Person's header and grid) fades out between
   the bar's bottom and the info box's logo top, so at rest nothing is faded; the backdrop stays still and unmasked
   (owner 12-07).
-- **Icons** (owner 12-05): Lucide (`lucide-static`, ISC licence; note it in THIRD_PARTY_NOTICES when built),
-  replacing Segoe MDL2 glyphs app-wide as pages move. Drawn from their SVG paths (XAML `Path`, 24-unit grid scaled),
+- **Icons** (owner 12-05): Lucide (`lucide-static`, ISC licence, in THIRD_PARTY_NOTICES).
+  Drawn from their SVG paths (24-unit grid scaled),
   stroke 2 at the 24 grid by default, round caps and joins; large icons (empty states) may use 1.5. Fill only for a
   simple "on" state (filled play, filled heart). Icons come in at 8u in the top bar and the label's size elsewhere.
   Mapping of today's glyphs (check each in a render when its page moves):

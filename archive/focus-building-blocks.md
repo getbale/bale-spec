@@ -1,3 +1,5 @@
+<!-- History (12-28): these rules named the parts of the C# app, which is gone. Today's rules are in behavior-spec.md
+(focus, keys, Back) and in the code of native/bale-ui. Never take rules from this file. -->
 <!-- Moved verbatim from AGENTS.md on 2026-12-03. Its rules are binding for anyone changing page focus code. -->
 
 ### Focus building blocks (use them on every page)

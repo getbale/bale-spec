@@ -54,7 +54,7 @@ def dialog(title,body_html,buttons,focus=0):
 # a row without is one 20u line. A focused row is a pill (radius half its height). The panel is right-anchored on the content
 # edge with its bottom level with the opener, capped so it never rises past the safe top: then it shows whole rows plus, at
 # each end that can still scroll, a hint that is half of the row it cuts, fading linearly from opaque to 0. The capping math
-# mirrors Bale.Core's OverlayMenuLayout (OverlayLayoutTests checks the numbers printed below).
+# mirrors bale-core's (`layout_helpers.rs`; its tests check the numbers printed below).
 ROW1, ROW2 = (C.TOK[key] for key in ("menu_row_height", "menu_detail_row_height"))
 MENU_PAD, MENU_HDR = MENU["padding"], MENU["header_height"]
 HINTS = {ROW1: MENU["one_line_hint"], ROW2: MENU["two_line_hint"]}

@@ -15,7 +15,6 @@ written so that other clients and platforms can use it too.
 | `ui-tokens.md`, `ui-pages.md`, `ui-components.md`, `ui-architecture.md` | The spec's parts (§2, B.1–B.2, B.3–B.4, B.5/B.7) |
 | `behavior-spec.md` | What happens on input: focus, Back, returns, timing |
 | `decisions.md` | Why the rules are what they are: decisions with dates, compared renders, rejected options |
-| `focus-building-blocks.md` | The shared focus building blocks pages use |
 | `ui-tokens.yaml`, `ui-tokens.py`, `tokens/` | Token source, the generator, and the generated per-platform token files |
 | `ui-layout-*.py` | Render generators that draw the pages from the tokens and formulas |
 | `icons/`, `fonts/` | Lucide icons and the two typefaces the renders use (Inter, Plus Jakarta Sans; SIL OFL 1.1) |
