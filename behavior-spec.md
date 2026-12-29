@@ -600,3 +600,16 @@ when a client for it is planned; its tier is set from measured limits, never gue
 
 Roku shows the order to follow: shrink the **[scaled]** value first; take a fallback form only when the smallest
 window still doesn't fit.
+
+## 17. Screen readers
+
+- **SR-1 Every move is heard** (owner 12-29). Whatever takes the focus is said by its name, once for each move, also when
+  the same title stands in two rows, or something else takes the place of what had the focus. Nothing is said while the
+  focus rests and only what is around it changes.
+- **SR-2 First where, then what** (owner 12-29). When a move leads into another row, page, bar, menu or dialog, its name
+  comes first and what has the focus after it; a move inside it says only what has the focus. A row is called by its
+  heading, a rail of episodes by the season of the card, a page without rows and everything outside a row by the page's
+  name.
+- **SR-3 A card says its place** (owner 12-29): "Continue Watching, Big Buck Bunny, 1 of 16". A card counts within
+  its row (Explore all counts as one), an episode within its season, a card of a grid among all titles of the list as
+  soon as the server has said how many there are, else among those that are loaded.
