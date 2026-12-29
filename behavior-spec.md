@@ -520,10 +520,11 @@ from Roku/tvOS where Left/Right skip with hidden controls)
   without a countdown; the player closes at the end all the same. "Auto-play next" in the Options shelf reads Off with
   both Ask and Off; Select there turns auto-play on, and from auto-play goes to Ask.
   **Back while the next episode is on its way** (chosen, or its countdown over, and not on screen yet) stops it, as Hide
-  does: nothing starts, and this episode plays on; when it has ended, the player closes. **An episode that ends before
-  the next one is known** (Auto-play and Ask) stays on its last picture with the waiting mark for at most 5 s, asking
-  again when the first question failed; then the prompt comes as at any end, or the player closes when there is none.
-  Back closes it at once. (owner 12-29; Android TV also asks again at the end)
+  does: nothing starts, and this episode plays on; when it has ended, the player closes. In the last moment, when this
+  episode is already closing for the next one, it can't play on: Back then closes the player, as when the episode has
+  ended. **An episode that ends before the next one is known** (Auto-play and Ask) stays on its last picture with the
+  waiting mark for at most 5 s, asking again when the first question failed; then the prompt comes as at any end, or the
+  player closes when there is none. Back closes it at once. (owner 12-29; Android TV also asks again at the end)
 - **PL-12 Skip buttons** (owner 12-26): Skip Intro, Skip Recap and Skip Credits each show for 10 s once playback runs into
   their part, and so does Watch Intro after an intro that was skipped by itself. The button has focus as it appears, so one
   Select skips; Back takes it down for good. A pause holds its time. When the time runs out nothing is decided: going back
