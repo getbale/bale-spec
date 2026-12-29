@@ -77,6 +77,8 @@ Generator: `docs/ui/ui-layout-overlays.py`.
      - Menus: no card and no dimming of the whole picture: a shade from clear on the picture side to 82 % black (the
        Options shelf's value), touch size + 2·L wide in landscape, touch size + L in portrait; the controls and
        subtitles hide while a menu is open.
+     - "Auto-play next" and "Skip intros" in the More menu change this device's setting, the one Settings shows (owner
+       12-29 via Mobale, mockup `docs/mockups/settings-episodes.png`).
 
 6. **Toasts** (owner 12-17, decision 37): a short message that needs no answer (request sent, a trailer
    that can't open, "Press Back again to exit", the new-version notice, buffering notices). One style everywhere: a
