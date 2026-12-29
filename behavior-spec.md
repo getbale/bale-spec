@@ -99,6 +99,8 @@ Username, Password (sign-in), the profile name, the Search query.
   saving) doesn't open it.
 - **TI-3** Enter while the keyboard is up: address → Connect; Username → Password; Password → sign in; profile
   name → the keyboard closes, the name stays as typed; Search → nothing (results already follow typing; §14).
+  From Username to Password the on-screen keyboard stays up if the controller opened it, and closes if it was opened
+  any other way, such as with the Enter key of a real keyboard: who has one goes on typing there (owner 12-28).
 - **TI-4** Back while the keyboard is up closes only the keyboard; a second Back within 400 ms is dropped.
 - **TI-5** While the keyboard is up it owns the gamepad; the page moves no focus.
 - **TI-6** Caret: Search always shows it; sign-in fields and the profile name show it only while the keyboard is up.
