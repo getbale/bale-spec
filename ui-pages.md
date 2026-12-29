@@ -369,8 +369,8 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
    - **Appearance:** Accent colour ›; Home sections ›; *Top menu* Show audiobooks; *Cards* Poster size ›, Show age
      rating; *Title pages* Title art ›; Theme music, Loop; *Language* App language ›, Description language ›.
    - **About:** App version (info); Diagnostics › (its own page; hidden in release builds, see below); Privacy policy ›; Licences ›. Each opens its link sheet, titled
-     as its row (owner 12-29): the sentence, right under it the QR code in its white frame, 10 epx, the address (written
-     down 12-29); then two buttons side by side:
+     as its row (owner 12-29): the sentence, centred, the QR code in its white frame with 10 epx above and below it, the
+     address, centred (decision 75; a trailer's sheet is the same); then two buttons side by side:
      "Done" (focused first) and "Open in Edge", which launches the page in the system browser (Microsoft Edge on
      Xbox; the platform's browser elsewhere) and closes the sheet. Owner 12-08.
 

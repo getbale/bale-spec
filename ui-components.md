@@ -10,7 +10,7 @@ Generator: `docs/ui/ui-layout-overlays.py`.
 
 1. While an overlay is open, the page behind shows no focus ring.
 2. **Dialogs** (reader, confirmations): 62% scrim, card half the content width, centred on the safe area, padding L,
-   corner 8u, title 10u on a 12u line, body text left-aligned for long text; buttons split the inner width (a single
+   corner 8u, title 10u on a 12u line, body text left-aligned for long text (centred over a QR code, decision 75); buttons split the inner width (a single
    button is half of it, centred) (Xbox: inner width 426 − 2L = 378, so one button is 189 epx; two are (378 − M) / 2 = 181), the safe choice focused first, destructive text red. Reader = title, facts line,
    tagline (italic, when Silo has one, as Android TV shows it), full synopsis, Close. The synopsis gets the height left
    in the safe area after both L pads, the title, facts line, tagline and the action row with its L gap; longer text
