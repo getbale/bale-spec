@@ -457,13 +457,16 @@ What comes back when the viewer returns to a page (Back, end of playback, closin
   didn't, or the app comes back on the screen, the page on screen reads again what failed for a reason that can pass, as
   if Retry were pressed, once each time, so that a page that keeps failing isn't asked without end. So do Home's rows
   kept from before when their read failed, and parts missing on a page or in a long list on screen. A page that is
-  returned to does the same with what it lacks. What the server refused stays as it is, and so does the player's error: no
-  film starts by itself. Focus stays in the top bar or in a text field when it is there; else it goes where Retry leads.
+  returned to does the same with what it lacks. What the server refused stays as it is. Focus stays in the top bar or in a
+  text field when it is there; else it goes where Retry leads.
   A load that got no answer asks at once whether the server is there, so the offline pill comes with the error. When the
   server is there after all, that counts as its return, at most once a minute (parent, for the TV; phones may).
-  **Phones** (owner 12-17, via Mobale): one player error does pass by itself. A film that failed because the phone lost
-  its connection goes on where it stopped once the phone is back online. It waits until the player can be seen, so nothing
-  starts on a locked phone (Mobale). Every other player error waits for Try again.
+- **ST-2a A film goes on by itself after a lost connection** (owner 12-29 for the TV; 12-17 for phones, via Mobale). A film
+  that stopped because the server or the network was gone goes on where it stopped once the server answers again, and stays
+  paused if the viewer had paused it. So does one that couldn't start for that reason. Every other player error waits for
+  Retry. **TV:** only within TM-19 of the error, so that no film starts in an empty room later, and at most three times
+  until the film has come a minute further, so that one that keeps failing comes to rest (parent). **Phones:** not before
+  the player can be seen, so that nothing starts on a locked phone (Mobale).
 - **ST-3** A row that fails to load is left out; the other rows stay usable.
 - **ST-4** Loading spinners never take focus and never trap it.
 - **ST-5 A placeholder is seen or not shown.** A page skeleton or loading card appears on the first frame the page is
@@ -570,6 +573,7 @@ from Roku/tvOS where Left/Right skip with hidden controls)
 | TM-16 | [scaled] Grid prefetch depth | per platform: Xbox ask for the next page when the rows left past the focused or last visible row are ≤ max(4, rows focus covers in 1.5 s), capped at one page of rows; one request at a time; the Bale mark shows only while focus sits on the last loaded row | 1.5 s covers a remote page read (~0.5–1 s, estimate) plus the idle slowdown; owner 12-08 (fast browse stalled) |
 | TM-17 | Toast (ui-components B.3 item 6) | shown 4 s; fade in and out 150 ms | 12-17; 4 s is what the Requests toast used |
 | TM-18 | Wait for a slow logo on Detail before the title shows as text (ui-pages B.1 "Title slot on Detail") | 700 ms | owner 12-22; the page's value before 12-17 |
+| TM-19 | How long after its error a film may still go on by itself (ST-2a, TV) | 5 min | owner 12-29 |
 
 ## 12. Platform input maps
 
