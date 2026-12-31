@@ -461,8 +461,9 @@ Generator: `docs/ui/ui-layout-pages.py` (imports the tokens).
      padding, 12 corner), the code (page-title size, bold, 3 epx tracking), {host}/activate (tertiary), and the
      status line (inline Bale mark + quaternary text). A code problem replaces the QR with its icon and adds
      "Show a new code" as the first button.
-   - **Password**: the same title; "Enter your username and password, or scan the code with your phone."; Username
-     (focused first), Password with a round show/hide button; "Sign in", "Change server". **The card stays the
+   - **Password**: the same title; "Enter your username and password, or scan the code with your phone."; the username
+     (focused first; its field says "Username or email", as the server takes either; decision 76), Password with a
+     round show/hide button; "Sign in", "Change server". **The card stays the
      live code**: both ways work at once and either one signs in, so there is no "Use your phone instead" button.
      A server without code sign-in has no card and says "This server only supports password sign-in." When
      the server names a sign-in provider, a quaternary line under the fields says "If you sign in with {provider},

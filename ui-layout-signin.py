@@ -51,7 +51,7 @@ def signin():
 def password():
     o=[];bg(o);top(o,True)
     col(o,[title('Sign in to Cabin'),p('Enter your username and password, or scan the code with your phone.'),
-      field('user','Username',True,mt=C.G_L),
+      field('user','Username or email',True,mt=C.G_L),
       f"<div style='display:flex;gap:{C.G_S}px;width:{FW}px'>"+field('lock','Password',w=FW-C.BTN_H-C.G_S)+f"<div style='margin-top:{C.G_S}px;width:{C.BTN_H}px;height:{C.BTN_H}px;border-radius:50%;background:{C.PILL_FILL};display:flex;align-items:center;justify-content:center'>{ic('eye',14,'#fff')}</div></div>",
       btns(btn('Sign in','off'),btn('Change server'))]); code(o); return o
 def server():
